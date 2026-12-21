@@ -22,7 +22,7 @@
 ![License](https://img.shields.io/badge/License-MIT-F5A623?style=flat)
 ![Pages](https://img.shields.io/badge/Pages-60+-purple)
 ![A11y](https://img.shields.io/badge/axe--core-0_violations-2ECC71)
-![Recipes](https://img.shields.io/badge/Recipes-51+-orange)
+![Recipes](https://img.shields.io/badge/Recipes-114-orange)
 
 </div>
 
@@ -54,14 +54,14 @@
 
 ## 🎯 功能總覽
 
-MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析引擎**與**互動式學習系統**，涵蓋 **50+ 頁面**、**51+ 經典配方**、**121 種原料**，提供從入門到進階的完整調酒體驗。
+MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析引擎**與**互動式學習系統**，涵蓋 **50+ 頁面**、**114 道經典配方**、**207 種原料**，提供從入門到進階的完整調酒體驗。
 
 ### 🧪 核心功能
 
 | 功能 | 說明 |
 |------|------|
 | **智慧風味引擎** | 15 維風味向量 + Sigmoid 平衡模型，AI 生成創意配方 |
-| **配方庫** | 51+ 經典配方，支援進階篩選、風味評分、替代原料建議 |
+| **配方庫** | 114 道經典配方（含 IBA 官方酒譜與出處），支援進階篩選、風味評分、替代原料建議 |
 | **配方比較器** | Radar Chart 多配方視覺化對比 |
 | **批量計算器** | 派對規模批量配方換算 |
 | **隨機配方** | 命運轉盤式隨機推薦 |
@@ -96,8 +96,8 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 | 模組 | 說明 |
 |------|------|
 | **葡萄酒百科** | 8 分頁完整葡萄酒知識 |
-| **烈酒百科** | 六大基酒與世界烈酒 |
-| **調酒技法** | 10 種經典技法教學 |
+| **烈酒百科** | 16 類酒款：六大基酒、苦艾酒、卡莎薩、卡爾瓦多斯、皮斯可、格拉帕、阿夸維特、白酒與高粱、燒酎、利口酒、香艾酒 |
+| **調酒技法** | 13 種經典技法教學 |
 | **分子調酒** | 8 種分子料理技術 |
 | **冰塊百科** | 8 種冰塊型態與應用 |
 | **杯具指南** | 16 種經典杯型 |
@@ -122,7 +122,7 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 | **名人堂** | 15 位傳奇調酒師 |
 | **世界名吧** | 20 間傳奇酒吧 |
 | **知識測驗** | 40 題互動問答 |
-| **調酒辭典** | 109 個術語（中／英／日三語） |
+| **調酒辭典** | 157 個術語（中／英／日三語） |
 | **容錯搜尋** | 打錯字仍找得到，依相關性排序；靜態版於瀏覽器端比對 |
 | **公開配方目錄** | 瀏覽他人發布的原創配方，可依評分與名稱排序 |
 | **追蹤創作者** | 追蹤喜歡的作者，動態牆只顯示其公開作品 |
@@ -139,7 +139,7 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 ### ⚙️ 系統功能
 
 - 🌐 **三語支援** — 繁體中文 `zh-TW`、English `en`、日本語 `ja`；
-  51 道配方的步驟、裝飾、筆記與典故皆有英文譯本
+  所有配方的步驟、裝飾、筆記與典故皆有英文版本
 - 🎨 **雙主題切換** — 暗色 Cyberpunk Speakeasy ／ 亮色 Luxury Lounge
 - ♿ **無障礙** — axe-core 全站 52 頁 0 違規（深淺兩主題皆是）；
   文字色階符合 WCAG AA、可見焦點樣式、跳至主要內容、尊重減少動態效果
@@ -166,7 +166,7 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 │   NumPy · Pydantic · SQLAlchemy              │
 ├─────────────────────────────────────────────┤
 │                   Data                        │
-│   Static JSON (51 recipes · 121 ingredients)  │
+│  Static JSON (114 recipes · 207 ingredients)  │
 │   Knowledge Bases (spirits · wine)            │
 │   PostgreSQL 16 (Phase 2)                     │
 └─────────────────────────────────────────────┘
@@ -220,8 +220,8 @@ Mix_Master/
 │   │   ├── flavor_wheel.py       # 15 維風味向量引擎
 │   │   └── name_generator.py     # 雙語配方命名器
 │   ├── data/                 # 靜態資料
-│   │   ├── classic_recipes.json  # 51 經典配方
-│   │   ├── ingredients.json      # 121 原料資料庫
+│   │   ├── classic_recipes.json  # 114 經典配方
+│   │   ├── ingredients.json      # 207 原料資料庫
 │   │   ├── prep_recipes.json     # 18 備料配方
 │   │   ├── flavor_wheel.json     # 風味輪定義
 │   │   ├── spirits_knowledge.json
@@ -412,13 +412,13 @@ npx next dev -H 0.0.0.0 -p 6880
 
 | 資料集 | 數量 | 說明 |
 |--------|------|------|
-| 經典配方 | 51+ | 完整配方含步驟、風味評分、杯具、裝飾 |
-| 原料資料庫 | 121 | 12 類別：基酒、利口酒、果汁、糖漿、苦精、Mixer… |
+| 經典配方 | 114 | 完整配方含步驟、風味評分、杯具、裝飾；出處見 [資料來源](docs/DATA_SOURCES.md) |
+| 原料資料庫 | 207 | 11 類別：基酒、利口酒、果汁、糖漿、苦精、Mixer… |
 | 備料配方 | 18 | 自製糖漿、苦精、浸漬液 |
 | 風味維度 | 15 | citrus, tropical, berry, stone_fruit, herbal, floral, spicy, earthy, smoky, nutty, vanilla, caramel, bitter, umami, oak |
 | Mocktail 配方 | 20 | 無酒精調飲 |
 | 知識測驗 | 40 題 | 多選互動題庫 |
-| 術語辭典 | 109 | 中／英／日三語對照 |
+| 術語辭典 | 157 | 中／英／日三語對照 |
 | 世界產區 | 28 | 全球烈酒與葡萄酒產區 |
 | 歷史事件 | 32 | 雞尾酒發展時間軸 |
 | 名人堂 | 15 | 傳奇調酒師 |
@@ -521,7 +521,7 @@ MixMaster 支援三種語言，透過 `I18nProvider` 實現客戶端國際化：
 | 🇺🇸 English | `en` | ✅ 完整支援 |
 | 🇯🇵 日本語 | `ja` | ✅ 完整支援 |
 
-語言包位於 `frontend/lib/locales/`，涵蓋 100+ 翻譯鍵值。調酒辭典額外提供 109 個術語的三語對照。
+語言包位於 `frontend/lib/locales/`，涵蓋 100+ 翻譯鍵值。調酒辭典額外提供 157 個術語的三語對照。
 
 ---
 
@@ -552,7 +552,7 @@ MixMaster 是完整的 Progressive Web App：
 |------|------|------|
 | `/` | 首頁 | 動態 Hero、粒子背景、每日之選、季節推薦 |
 | `/engine` | 風味引擎 | AI 配方生成器 |
-| `/recipes` | 配方庫 | 51+ 配方、進階篩選 |
+| `/recipes` | 配方庫 | 114 道配方、進階篩選 |
 | `/recipes/[slug]` | 配方詳情 | 風味評分、替代原料、食物搭配 |
 | `/prep` | 備料工坊 | 糖漿、苦精、浸漬液 |
 | `/prep/[slug]` | 備料詳情 | 步驟教學 |
@@ -590,7 +590,7 @@ MixMaster 是完整的 Progressive Web App：
 | `/academy` | 學院首頁 | 知識模組入口 |
 | `/academy/wine` | 葡萄酒百科 | 8 分頁 |
 | `/academy/spirits` | 烈酒百科 | 世界烈酒知識 |
-| `/academy/techniques` | 調酒技法 | 10 種技法 |
+| `/academy/techniques` | 調酒技法 | 13 種技法 |
 | `/academy/molecular` | 分子調酒 | 8 種技術 |
 | `/academy/ice` | 冰塊百科 | 8 種冰型 |
 | `/academy/glassware` | 杯具指南 | 16 種杯型 |
@@ -617,7 +617,7 @@ MixMaster 是完整的 Progressive Web App：
 | `/hall-of-fame` | 名人堂 | 15 位傳奇 |
 | `/famous-bars` | 世界名吧 | 20 間酒吧 |
 | `/quiz` | 知識測驗 | 40 題問答 |
-| `/glossary` | 調酒辭典 | 109 術語（三語） |
+| `/glossary` | 調酒辭典 | 157 術語（三語） |
 
 ---
 
@@ -788,7 +788,7 @@ JWT，效期 7 天。登入失敗時不區分「帳號不存在」與「密碼�
 
 | 形態 | 平台 | 網址 | 功能 | 現況 |
 |---|---|---|---|---|
-| 公開展示版 | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 51 道配方、學院、搜尋、各項計算器 | ✅ 已上線 |
+| 公開展示版 | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 114 道配方、學院、搜尋、各項計算器 | ✅ 已上線 |
 | 完整版 | Vercel + Render + Neon | — | 全部（含帳號與同步） | ⬜ 設定已備妥，待上線 |
 
 展示版為靜態站台，帳號、同步、分享、社群與智慧配方引擎需要後端，
@@ -894,8 +894,9 @@ SQLAlchemy 連線池也會在每次冷啟動重建，兩者都不適合 serverle
 
 ### 發布流程
 
-1. 更新三處版本號並確認一致：`backend/config.py` 的 `app_version`、
-   `package.json`、`frontend/package.json`
+1. 更新版本號並確認一致：`backend/config.py` 的 `app_version`、
+   `package.json`、`frontend/package.json`（含 `package-lock.json`）、
+   `frontend/lib/version.ts`（頁面顯示用）與本節的「目前版本」
 2. 於 `CHANGELOG.md` 新增該版本區塊
 3. 提交後建立標註式 tag 並推送：
 
@@ -915,7 +916,7 @@ gh release create v2.6.1 --title "v2.6.1 — 簡述" --notes-file <(...)
 > 既有版本的 tag 與 Release 均已建立，可於
 > [Releases](https://github.com/Sid-EN/Mix_Master_Sid/releases) 檢視。
 
-**目前版本：`2.9.3`**
+**目前版本：`2.10.0`**
 
 ---
 

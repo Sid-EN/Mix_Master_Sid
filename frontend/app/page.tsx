@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { getIngredients, getClassicRecipes } from '../lib/staticData'
 import { IS_STATIC } from '../lib/staticMode'
+import { RECIPE_COUNT } from '../lib/counts'
+import { APP_VERSION } from '../lib/version'
 import HomeRecommendations from '../components/HomeRecommendations'
 import PersonalRecommendations from '../components/PersonalRecommendations'
 import CocktailOfTheDay from '../components/CocktailOfTheDay'
@@ -18,7 +20,7 @@ const STATS = {
 /* ── Quick Access feature grid data ─────────────────────── */
 const FEATURES = [
   { icon: '🧪', title: '智慧配方引擎', desc: 'AI 計算最佳酸甜比，動態調配 ABV，生成專屬簽名調酒', href: '/engine', accent: 'amber' },
-  { icon: '📚', title: '配方庫', desc: '51+ 經典 IBA 配方與 AI 獨家創意配方，完整風味結構記錄', href: '/recipes', accent: 'cyan' },
+  { icon: '📚', title: '配方庫', desc: `${RECIPE_COUNT} 道經典配方，含 IBA 官方酒譜出處與完整風味結構`, href: '/recipes', accent: 'cyan' },
   { icon: '🎓', title: '調酒學院', desc: '五級學習路徑，從新手到大師工匠，涵蓋器材手法與風土百科', href: '/academy', accent: 'purple' },
   { icon: '🗺️', title: '產地互動地圖', desc: '探索全球酒類產區，了解風土與經典在地調酒文化', href: '/world-map', accent: 'cyan' },
   { icon: '🎲', title: '隨機配方轉盤', desc: '不知道喝什麼？讓命運之輪為你選一杯驚喜調酒', href: '/random', accent: 'amber' },
@@ -321,11 +323,11 @@ export default function HomePage() {
             </p>
             <div className="flex items-center gap-4">
               <span className="font-mono text-[10px] text-charcoal-600 tracking-wider">
-                Next.js 14 + FastAPI + Tailwind CSS
+                Next.js + FastAPI + Tailwind CSS
               </span>
               <span className="text-charcoal-700">|</span>
               <span className="font-mono text-[10px] text-charcoal-600 tracking-widest uppercase">
-                v1.0.0-alpha · Phase 1.5
+                v{APP_VERSION}
               </span>
             </div>
           </div>

@@ -12,6 +12,8 @@ import { useI18n } from '../I18nContext'
 import { useTheme } from '../ThemeContext'
 import { LOCALES, LOCALE_META } from '@/lib/i18n'
 import { IS_STATIC } from '@/lib/staticMode'
+import { RECIPE_COUNT } from '@/lib/counts'
+import { APP_VERSION } from '@/lib/version'
 
 /* ── All nav items (used by mobile + mega menu) ─────────── */
 const NAV_ITEMS = [
@@ -37,7 +39,7 @@ const MEGA_COLUMNS = [
     color: 'text-neon-amber',
     items: [
       { href: '/engine',   icon: '🧪', label: '智慧配方引擎', desc: 'AI 驅動風味配對' },
-      { href: '/recipes',  icon: '📚', label: '配方庫',       desc: '51+ 經典與創意酒譜' },
+      { href: '/recipes',  icon: '📚', label: '配方庫',       desc: `${RECIPE_COUNT} 道經典與創意酒譜` },
       { href: '/prep',     icon: '🫙', label: '備料工坊',     desc: '糖漿・苦精・浸泡酒' },
       { href: '/compare',  icon: '📊', label: '配方比較器',   desc: '雷達圖並排比較' },
       { href: '/random',   icon: '🎲', label: '隨機轉盤',     desc: '命運之輪選配方' },
@@ -104,7 +106,7 @@ const MEGA_COLUMNS = [
       { href: '/famous-bars',   icon: '🏪', label: '經典酒吧', desc: '20 間世界傳奇酒吧' },
       { href: '/quiz',          icon: '❓', label: '知識測驗', desc: '40 題挑戰你的實力' },
       { href: '/personality',  icon: '🎭', label: '調酒人格', desc: '發現你的風格' },
-      { href: '/glossary',      icon: '💬', label: '術語辭典', desc: '100+ 中英日對照術語' },
+      { href: '/glossary',      icon: '💬', label: '術語辭典', desc: '150+ 中英日對照術語' },
     ],
   },
 ]
@@ -197,7 +199,7 @@ function MegaMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void })
             )}
           </div>
           <p className="font-mono text-[10px] text-charcoal-600 tracking-widest">
-            MIXMASTER v1.0 · PHASE 1.5
+            MIXMASTER v{APP_VERSION}
           </p>
         </div>
       </div>
@@ -318,7 +320,7 @@ export default function Navbar() {
               MixMaster
             </span>
             <span className="hidden sm:inline lg:hidden xl:inline font-mono text-[10px] text-charcoal-600 tracking-widest">
-              v1.0
+              v{APP_VERSION}
             </span>
           </Link>
 
