@@ -14,8 +14,8 @@
 *從認識一瓶酒，到掌握一杯酒的藝術*
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-16.3-black?logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.168-009688?logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-16.4-black?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
@@ -157,14 +157,13 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 ```
 ┌─────────────────────────────────────────────┐
 │                   Client                     │
-│   Next.js 14 · React 18 · TypeScript 5.4    │
-│   Tailwind CSS 3.4 · Recharts · Zustand     │
-│   TanStack Query · React Hook Form + Zod    │
-│   Lucide Icons · PWA (Service Worker)        │
+│   Next.js 16 · React 19 · TypeScript 5.4     │
+│   Tailwind CSS 3.4 · Recharts                │
+│   PWA (Service Worker)                       │
 ├─────────────────────────────────────────────┤
 │                 API Gateway                   │
-│   FastAPI 0.109 · Uvicorn · Python 3.12      │
-│   NumPy · SciPy · Pydantic · SQLAlchemy      │
+│   FastAPI · Uvicorn · Python 3.12            │
+│   NumPy · Pydantic · SQLAlchemy              │
 ├─────────────────────────────────────────────┤
 │                   Data                        │
 │   Static JSON (51 recipes · 121 ingredients)  │
@@ -177,24 +176,22 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 
 | 類別 | 套件 |
 |------|------|
-| 框架 | Next.js `14.2.3`, React `18.3.1`, TypeScript `5.4.5` |
+| 框架 | Next.js `16.4.6`, React `19.2.8`, TypeScript `5.4.5` |
 | 樣式 | Tailwind CSS `3.4.3`, @tailwindcss/forms, @tailwindcss/typography |
-| 狀態管理 | Zustand `4.5.2`, @tanstack/react-query `5.35.5` |
-| 圖表 | Recharts `2.12.4` |
-| 表單 | React Hook Form `7.51.3`, Zod `3.23.4` |
-| UI 元件 | Lucide React, @radix-ui/react-dialog, react-select, react-slider |
-| 測試 | Jest `29.7.0`, @testing-library/react `15.0.6` |
+| 圖表 | Recharts `3.10.1` |
+| 字型 | @fontsource（Playfair Display、Inter、Fira Code） |
+| 測試 | Jest `29.7.0`, @testing-library/react `16.3.3` |
 
 ### Backend 依賴
 
 | 類別 | 套件 |
 |------|------|
-| Web 框架 | FastAPI `0.109.2`, Uvicorn `0.27.1`, Starlette |
-| 數值運算 | NumPy `1.26.4`, SciPy `1.12.0` |
-| 資料驗證 | Pydantic `2.6.4` |
+| Web 框架 | FastAPI `0.168.3`, Uvicorn `0.27.1`, Starlette `1.11.2` |
+| 數值運算 | NumPy `1.26.4` |
+| 資料驗證 | Pydantic `2.14.4` |
 | ORM | SQLAlchemy `2.0.27`, Alembic `1.13.1` |
-| 序列化 | orjson `3.9.15`, ujson `5.9.0` |
-| 日誌 | Loguru `0.7.2`, Sentry SDK |
+| 身份驗證 | PyJWT `2.15.1`, passlib（bcrypt） |
+| 速率限制 | limits `3.9.0` |
 | 開發工具 | Ruff, Black, mypy, pytest |
 
 ---
@@ -792,7 +789,7 @@ JWT，效期 7 天。登入失敗時不區分「帳號不存在」與「密碼�
 | 形態 | 平台 | 網址 | 功能 | 現況 |
 |---|---|---|---|---|
 | 公開展示版 | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 51 道配方、學院、搜尋、各項計算器 | ✅ 已上線 |
-| 完整版 | 待定，見下方三條路 | — | 全部（含帳號與同步） | ⬜ 待部署 |
+| 完整版 | Vercel + Render + Neon | — | 全部（含帳號與同步） | ⬜ 設定已備妥，待上線 |
 
 展示版為靜態站台，帳號、同步、分享、社群與智慧配方引擎需要後端，
 於該版本停用並改顯示說明。搜尋與離線瀏覽在展示版仍可使用：
@@ -817,17 +814,17 @@ cd frontend && NEXT_PUBLIC_BASE_PATH=/Mix_Master_Sid npm run build:static
 | Fly.io | ✅ | ✅ | ✅（需自管，且要求 Dockerfile） |
 | Neon／Supabase | — | — | ✅ 專職 |
 
-「△」不建議的原因：後端的限流器是[記憶體儲存](backend/main.py)，
+「△」不建議的原因：後端的限流器是[記憶體儲存](backend/rate_limit.py)，
 SQLAlchemy 連線池也會在每次冷啟動重建，兩者都不適合 serverless。
 
 ### 三條路
 
-**A. 接受休眠（免費）**
+**A. 接受休眠（免費）← 目前採用**
 
-後端放 Render 免費方案，資料庫用 Neon。閒置後後端停機，冷啟動數十秒。
+後端放 Render 免費方案，資料庫用 Neon。閒置後後端停機，喚醒約需一分鐘。
 
-前端不受影響，且伺服器端取值已加上逾時保護（見 `lib/api.ts`），
-首頁 3 秒、內容頁 8 秒就會回應並退回預設內容，不會整頁卡死。
+配方、學院與搜尋使用建置期產生的檔案，不受休眠影響；帳號、同步與分享
+需等後端醒來，前端進站時會先送出喚醒請求。
 ⚠️ 資料庫不要放 Render——其免費 PostgreSQL 有存活期限，到期會刪除。
 
 **B. 後端付費常駐（每月數美元量級）**
@@ -866,7 +863,8 @@ SQLAlchemy 連線池也會在每次冷啟動重建，兩者都不適合 serverle
    `ENVIRONMENT=production` 且仍為預設值時會拒絕啟動，這是刻意的保護
 2. 接上寄信服務，否則使用者忘記密碼後沒有任何自助途徑
 3. 資料庫備份
-4. `ALLOWED_ORIGINS` 填實際前端網域；填 `["*"]` 會讓後端關閉 credentials，登入失效
+4. 瀏覽器只經由前端網域存取 API，`ALLOWED_ORIGINS` 維持 `[]` 即可；
+   只有要讓其他網域直接呼叫後端時才需列出
 
 ---
 
@@ -917,7 +915,7 @@ gh release create v2.6.1 --title "v2.6.1 — 簡述" --notes-file <(...)
 > 既有版本的 tag 與 Release 均已建立，可於
 > [Releases](https://github.com/Sid-EN/Mix_Master_Sid/releases) 檢視。
 
-**目前版本：`2.9.2`**
+**目前版本：`2.9.3`**
 
 ---
 
@@ -959,7 +957,7 @@ chore:    建構工具或輔助變更
 
 Copyright © 2026 MixMaster Project Contributors
 
-第三方授權聲明：FastAPI, SQLAlchemy, Pydantic, NumPy, Next.js, Tailwind CSS, Recharts, Zustand, TanStack Query。字型授權：Playfair Display, Inter, Fira Code (SIL OFL 1.1)。
+第三方授權聲明：FastAPI, SQLAlchemy, Pydantic, NumPy, Next.js, Tailwind CSS, Recharts。字型授權：Playfair Display, Inter, Fira Code (SIL OFL 1.1)。
 
 ---
 
