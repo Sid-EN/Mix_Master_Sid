@@ -126,6 +126,16 @@ async function inspect(page, url) {
 const app = await installed.newPage()
 for (const url of pages) await inspect(app, url)
 
+// 字型沒載入時瀏覽器會默默改用系統字型，不會有任何錯誤
+await app.goto(`${site}/`, { waitUntil: 'load' }).catch(() => undefined)
+const loaded = await app.evaluate(async () => {
+  await document.fonts.ready
+  return [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family.replace(/["']/g, ''))
+}).catch(() => [])
+for (const font of ['Playfair Display', 'Inter', 'Fira Code']) {
+  if (!loaded.includes(font)) problems.push(`字型未載入：${font}`)
+}
+
 // 站內點擊：資料請求失敗後，Next 必須退回整頁載入
 try {
   await app.goto(`${site}/`, { waitUntil: 'load' })

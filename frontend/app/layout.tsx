@@ -6,6 +6,7 @@ import { OG_IMAGE, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from '.
  * Next 不會替 metadata 中的路徑加上 basePath，寫死斜線開頭會全部 404。
  */
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
+import '../styles/fonts.css'
 import '../styles/globals.css'
 import Navbar from '../components/layout/Navbar'
 import { AuthProvider } from '../components/AuthContext'

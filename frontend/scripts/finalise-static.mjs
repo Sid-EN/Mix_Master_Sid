@@ -35,7 +35,8 @@ console.log('已建立 .nojekyll')
  * .txt 是站內換頁的預載資料，佔總量一半；離線時 Next 會改為整頁載入，不需要它。
  */
 const SKIP = [
-  /\.(txt|xml|map)$/,
+  // .woff 是給不支援 woff2 的舊瀏覽器，本站支援的瀏覽器都用不到
+  /\.(txt|xml|map|woff)$/,
   /^(sw\.js|404\.html|\.nojekyll|precache-manifest\.json)$/,
   /^(404|_not-found)\//,
   /^(opengraph|twitter)-image/,

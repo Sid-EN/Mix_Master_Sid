@@ -1,0 +1,25 @@
+/* ============================================================
+   設計系統字型（見 README「字型」）
+
+   隨站台一起提供，不從 Google Fonts 載入：先前寫在 globals.css 的
+   外部 @import 會在建置時被捨棄且沒有任何錯誤，指定的字型從未生效。
+   自行提供也讓離線與連不上 Google 的地區都能正常顯示。
+
+   只取拉丁字母；中文由各裝置的系統字型顯示。
+   ============================================================ */
+
+/* 標題、品牌名稱 */
+@import '@fontsource/playfair-display/latin-400.css';
+@import '@fontsource/playfair-display/latin-400-italic.css';
+@import '@fontsource/playfair-display/latin-600.css';
+@import '@fontsource/playfair-display/latin-700.css';
+
+/* 內文、UI */
+@import '@fontsource/inter/latin-300.css';
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+@import '@fontsource/inter/latin-600.css';
+
+/* 數據、配方比例 */
+@import '@fontsource/fira-code/latin-400.css';
+@import '@fontsource/fira-code/latin-500.css';

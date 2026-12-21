@@ -7,7 +7,10 @@ import FlavorPreference from '../FlavorPreference'
 import XPBar from '../XPBar'
 import LanguageSwitcher from '../LanguageSwitcher'
 import AccountLink from '../AccountLink'
+import { useAuth } from '../AuthContext'
+import { useI18n } from '../I18nContext'
 import { useTheme } from '../ThemeContext'
+import { LOCALES, LOCALE_META } from '@/lib/i18n'
 import { IS_STATIC } from '@/lib/staticMode'
 
 /* ── All nav items (used by mobile + mega menu) ─────────── */
@@ -215,10 +218,12 @@ function MobileMenu({
   onPref: () => void
 }) {
   const { theme, toggleTheme } = useTheme()
+  const { locale, setLocale, t } = useI18n()
+  const { user } = useAuth()
   if (!isOpen) return null
 
   return (
-    <div className="md:hidden border-b border-charcoal-800 animate-fade-in max-h-[80vh] overflow-y-auto"
+    <div className="lg:hidden border-b border-charcoal-800 animate-fade-in max-h-[80vh] overflow-y-auto"
          style={{ backgroundColor: 'var(--color-bg-secondary, #111118)' }}>
       {/* Search */}
       <button
@@ -262,6 +267,24 @@ function MobileMenu({
           <span>{theme === 'dark' ? '☀️' : '🌙'}</span>
           {theme === 'dark' ? '切換淺色模式' : '切換深色模式'}
         </button>
+        <Link href="/account" onClick={onClose}
+              className="flex items-center gap-3 px-6 py-3.5 text-sm text-text-secondary
+                         hover:text-neon-amber hover:bg-bg-tertiary transition-colors">
+          <span>👤</span> {user ? `帳號：${user.displayName || user.email}` : '登入'}
+        </Link>
+        <div role="group" aria-label={t('lang_switch')}
+             className="flex flex-wrap items-center gap-2 px-6 py-3.5 text-sm text-text-secondary">
+          <span className="mr-1">🌐</span>
+          {LOCALES.map(l => (
+            <button key={l} onClick={() => setLocale(l)} aria-pressed={l === locale}
+                    className={`px-3 py-2 border rounded-sm text-xs transition-colors
+                      ${l === locale
+                        ? 'border-neon-amber text-neon-amber'
+                        : 'border-charcoal-700 hover:border-neon-amber hover:text-neon-amber'}`}>
+              {LOCALE_META[l].labelNative}
+            </button>
+          ))}
+        </div>
         {!IS_STATIC && (
           <a href="/docs" target="_blank" rel="noopener noreferrer"
              className="flex items-center gap-3 px-6 py-3.5 text-sm text-text-secondary
@@ -294,13 +317,17 @@ export default function Navbar() {
             <span className="font-display text-lg text-neon-amber text-neon-glow-amber tracking-wider">
               MixMaster
             </span>
-            <span className="hidden sm:inline font-mono text-[10px] text-charcoal-600 tracking-widest">
+            <span className="hidden sm:inline lg:hidden xl:inline font-mono text-[10px] text-charcoal-600 tracking-widest">
               v1.0
             </span>
           </Link>
 
-          {/* Desktop Nav — clean row with key links + mega trigger */}
-          <div className="hidden md:flex items-center gap-0.5">
+          {/*
+            Desktop Nav — clean row with key links + mega trigger
+            這一列約需 1000px；平板直向放不下時右側的主題、語言、登入會被
+            推出畫面，而 fixed 的導覽列無法橫向捲動，因此 lg 以下改用 ☰ 選單。
+          */}
+          <div className="hidden lg:flex items-center gap-0.5 whitespace-nowrap">
             {/* Primary quick links */}
             {[
               { href: '/engine',  icon: '🧪', en: 'ENGINE' },
@@ -309,7 +336,7 @@ export default function Navbar() {
               { href: '/academy', icon: '🎓', en: 'ACADEMY' },
             ].map(link => (
               <Link key={link.href} href={link.href}
-                 className="px-3 py-2 font-mono text-[11px] tracking-[0.15em] text-charcoal-500
+                 className="px-2 xl:px-3 py-2 font-mono text-[11px] tracking-[0.15em] text-charcoal-500
                             hover:text-neon-amber transition-colors duration-200 uppercase">
                 <span className="mr-1">{link.icon}</span>{link.en}
               </Link>
@@ -321,7 +348,7 @@ export default function Navbar() {
             {/* Mega menu trigger */}
             <button
               onClick={() => setMegaOpen(v => !v)}
-              className={`px-3 py-2 font-mono text-[11px] tracking-[0.15em] uppercase transition-all duration-200
+              className={`px-2 xl:px-3 py-2 font-mono text-[11px] tracking-[0.15em] uppercase transition-all duration-200
                 flex items-center gap-1.5 rounded-md
                 ${megaOpen
                   ? 'text-neon-amber bg-neon-amber/10'
@@ -372,7 +399,7 @@ export default function Navbar() {
 
             {!IS_STATIC && (
               <a href="/docs" target="_blank" rel="noopener noreferrer"
-                 className="ml-1 px-2.5 py-1 border border-charcoal-700 font-mono text-[10px]
+                 className="hidden xl:inline-block ml-1 px-2.5 py-1 border border-charcoal-700 font-mono text-[10px]
                             text-charcoal-500 hover:border-neon-cyan hover:text-neon-cyan
                             transition-colors tracking-widest rounded-sm">
                 API ↗
@@ -382,7 +409,7 @@ export default function Navbar() {
 
           {/* Mobile Toggle */}
           <button onClick={() => setMobileOpen(!mobileOpen)}
-                  className="md:hidden text-charcoal-500 hover:text-neon-amber p-2 text-lg">
+                  className="lg:hidden text-charcoal-500 hover:text-neon-amber p-2 text-lg">
             {mobileOpen ? '✕' : '☰'}
           </button>
         </div>
