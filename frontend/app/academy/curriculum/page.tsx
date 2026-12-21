@@ -97,7 +97,7 @@ const levels: Level[] = [
       },
       {
         title: 'Vermouth 的世界',
-        desc: '苦艾酒（Vermouth）是加烈葡萄酒（Fortified Wine）的一種，以植物（Wormwood 艾草為核心）浸泡調味。Dry Vermouth（法式，如 Noilly Prat、Dolin Dry）——草本花香，用於 Martini；Sweet Vermouth（義式，如 Carpano Antica Formula、Cocchi di Torino）——焦糖草本甜潤，用於 Manhattan 與 Negroni；Blanc/Bianco——甜但色淺。Vermouth 開瓶後必須冷藏，兩週內用完。',
+        desc: '香艾酒（Vermouth）是加烈葡萄酒（Fortified Wine）的一種，以植物（Wormwood 艾草為核心）浸泡調味。Dry Vermouth（法式，如 Noilly Prat、Dolin Dry）——草本花香，用於 Martini；Sweet Vermouth（義式，如 Carpano Antica Formula、Cocchi di Torino）——焦糖草本甜潤，用於 Manhattan 與 Negroni；Blanc/Bianco——甜但色淺。Vermouth 開瓶後必須冷藏，兩週內用完。',
       },
       {
         title: 'Negroni 三位一體',

@@ -60,8 +60,8 @@ const TIMELINE: TimelineEvent[] = [
   { year: '1806', title: '"Cocktail" 一詞首次出現', description: '紐約《The Balance and Columbian Repository》報紙首次定義 Cocktail：「一種由烈酒、糖、水和苦精 (Bitters) 組成的刺激性飲料。」這是調酒歷史的里程碑。', era: 'birth', icon: '📰' },
   { year: '1830s', title: '調酒師 Jerry Thomas 開始執業', description: '被譽為「調酒之父」的 Jerry Thomas 開始在美國各地酒吧執業。他以華麗的調酒表演和創新配方聞名，將調酒師提升為受人尊敬的專業職業。', era: 'birth', icon: '🎩' },
   { year: '1862', title: '《How to Mix Drinks》出版', description: 'Jerry Thomas 出版了《How to Mix Drinks; or, The Bon Vivant\'s Companion》，這是史上第一本調酒配方書，收錄了包括 Blue Blazer 在內的經典配方，被譽為調酒界的聖經。', era: 'birth', icon: '📖' },
-  { year: '1870s', title: 'Dry Martini 原型出現', description: 'Martini 的原型開始出現，最初可能源自舊金山的 Martinez 或紐約的 Knickerbocker Hotel。早期版本使用甜苦艾酒，逐漸演變為今日以不甜苦艾酒為主的 Dry Martini。', era: 'birth', icon: '🍸' },
-  { year: '1880s', title: 'Manhattan 調酒誕生', description: '傳說 Manhattan 誕生於紐約曼哈頓俱樂部的一場宴會，由威士忌、甜苦艾酒和苦精調製而成。它與 Martini 並列為最具影響力的經典調酒之一。', era: 'birth', icon: '🗽' },
+  { year: '1870s', title: 'Dry Martini 原型出現', description: 'Martini 的原型開始出現，最初可能源自舊金山的 Martinez 或紐約的 Knickerbocker Hotel。早期版本使用甜香艾酒，逐漸演變為今日以不甜香艾酒為主的 Dry Martini。', era: 'birth', icon: '🍸' },
+  { year: '1880s', title: 'Manhattan 調酒誕生', description: '傳說 Manhattan 誕生於紐約曼哈頓俱樂部的一場宴會，由威士忌、甜香艾酒和苦精調製而成。它與 Martini 並列為最具影響力的經典調酒之一。', era: 'birth', icon: '🗽' },
   { year: '1888', title: '第一台商用製冰機改變調酒', description: '商用製冰機的發明讓冰塊不再是奢侈品。調酒師終於能夠穩定取得大量冰塊，搖盪 (Shaking) 和攪拌 (Stirring) 技法從此成為調酒的標準程序。', era: 'birth', icon: '🧊' },
 
   // ── Prohibition ──

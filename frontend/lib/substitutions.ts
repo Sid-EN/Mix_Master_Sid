@@ -24,7 +24,7 @@ export const substitutionMap: Record<string, Substitution['substitutes']> = {
   gin: [
     { name: 'Aquavit', nameZh: '阿夸維特', similarity: 0.65, note: '北歐蒸餾酒，以蒔蘿與葛縷子取代杜松子風味' },
     { name: 'Vodka + Juniper', nameZh: '伏特加＋杜松子', similarity: 0.55, note: '以伏特加浸泡杜松子模擬琴酒風味' },
-    { name: 'Dry Vermouth', nameZh: '不甜苦艾酒', similarity: 0.4, note: '酒精度較低但草本風味相近，用量需調整' },
+    { name: 'Dry Vermouth', nameZh: '不甜香艾酒', similarity: 0.4, note: '酒精度較低但草本風味相近，用量需調整' },
   ],
   'light rum': [
     { name: 'Cachaça', nameZh: '卡夏莎', similarity: 0.8, note: '巴西甘蔗蒸餾酒，風味最為接近' },
@@ -292,8 +292,8 @@ export const substitutionMap: Record<string, Substitution['substitutes']> = {
 
   /* ── Fortified Wines / Vermouth ───────────────────────────── */
   'sweet vermouth': [
-    { name: 'Dry Vermouth + Simple Syrup', nameZh: '不甜苦艾酒＋簡糖', similarity: 0.6, note: '5:1混合模擬甜苦艾酒' },
-    { name: 'Punt e Mes', nameZh: '一又二分之一', similarity: 0.85, note: '苦甜比更高的義式苦艾酒' },
+    { name: 'Dry Vermouth + Simple Syrup', nameZh: '不甜香艾酒＋簡糖', similarity: 0.6, note: '5:1混合模擬甜香艾酒' },
+    { name: 'Punt e Mes', nameZh: '一又二分之一', similarity: 0.85, note: '苦味更重的義式香艾酒' },
     { name: 'Amaro Montenegro', nameZh: '蒙特內哥羅苦酒', similarity: 0.6, note: '用量減半，帶有草本苦甜' },
   ],
   'dry vermouth': [
@@ -303,12 +303,12 @@ export const substitutionMap: Record<string, Substitution['substitutes']> = {
   ],
   'lillet blanc': [
     { name: 'Cocchi Americano', nameZh: '可奇美式開胃酒', similarity: 0.85, note: '最接近的替代品，帶有奎寧苦味' },
-    { name: 'Dry Vermouth', nameZh: '不甜苦艾酒', similarity: 0.6, note: '草本風味更重，缺少果香' },
-    { name: 'Blanc Vermouth', nameZh: '白苦艾酒', similarity: 0.7, note: '介於甜與不甜之間的苦艾酒' },
+    { name: 'Dry Vermouth', nameZh: '不甜香艾酒', similarity: 0.6, note: '草本風味更重，缺少果香' },
+    { name: 'Blanc Vermouth', nameZh: '白香艾酒', similarity: 0.7, note: '介於甜與不甜之間的苦艾酒' },
   ],
   'cocchi americano': [
     { name: 'Lillet Blanc', nameZh: '麗葉白酒', similarity: 0.85, note: '最佳替代，缺少奎寧苦味' },
-    { name: 'Dry Vermouth + Orange Bitters', nameZh: '不甜苦艾酒＋橙皮苦精', similarity: 0.6, note: '混合模擬開胃酒風格' },
+    { name: 'Dry Vermouth + Orange Bitters', nameZh: '不甜香艾酒＋橙皮苦精', similarity: 0.6, note: '混合模擬開胃酒風格' },
     { name: 'Americano Bianco', nameZh: '白色美式開胃酒', similarity: 0.8, note: '同類型不同品牌' },
   ],
 

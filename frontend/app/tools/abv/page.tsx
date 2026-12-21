@@ -50,7 +50,7 @@ const PRESETS: Preset[] = [
     ingredients: [
       { name: 'Gin 琴酒', volume: 30, abv: 40 },
       { name: 'Campari 金巴利', volume: 30, abv: 25 },
-      { name: 'Sweet Vermouth 甜苦艾酒', volume: 30, abv: 16 },
+      { name: 'Sweet Vermouth 甜香艾酒', volume: 30, abv: 16 },
     ],
   },
   {
