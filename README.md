@@ -322,7 +322,7 @@ bash start.sh                    # 前後端一起
 帳號與跨裝置同步功能則需要 PostgreSQL，由 [`docker-compose.yml`](docker-compose.yml) 提供。
 
 只有資料庫進容器，前後端仍直接跑在主機上。這是刻意的取捨：本專案每次改動
-要跑 447 項 pytest、416 項 Jest 與 199 項 Playwright，把前後端也裝進容器
+要跑 447 項 pytest、420 項 Jest 與 199 項 Playwright，把前後端也裝進容器
 會讓每次改一行程式都得等重建。部署平台也都自行從原始碼建置，不需要映像。
 
 ```bash
@@ -631,11 +631,11 @@ MixMaster 是完整的 Progressive Web App：
 | 資料完整性 | `tests/data/` | 16 | 材料與配方資料的隱含契約：slug 可解析、單位已知、值域合理 |
 | 引擎單元 | `tests/backend/test_balance_model.py` 等 | — | 單位換算、酸度、風味總量、家族判定、評分、替代品排序 |
 | API 整合 | `tests/backend/` | — | 全端點狀態碼、分頁、limit 邊界、404、CRUD、速率限制 |
-| 前端單元 | `frontend/__tests__/` | 416 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
+| 前端單元 | `frontend/__tests__/` | 420 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
 | 端對端 | `tests/e2e/` | 168 | 全頁面冒煙（含 console error 與失敗請求）、關鍵旅程、離線、無障礙 |
 | 跨實作一致性 | `tests/fixtures/` | — | 搜尋規則、單位換算、QR 編碼各有一份對照基準，防止前後端悄悄分歧 |
 
-後端合計 447 項、前端 416 項、E2E 199 項。
+後端合計 447 項、前端 420 項、E2E 199 項。
 
 無障礙另以 axe-core 掃描（`tests/e2e/a11y.spec.ts`，20 頁）；
 文字對比可用 `python3 scripts/check_contrast.py` 驗算。
@@ -917,7 +917,7 @@ gh release create v2.6.1 --title "v2.6.1 — 簡述" --notes-file <(...)
 > 既有版本的 tag 與 Release 均已建立，可於
 > [Releases](https://github.com/Sid-EN/Mix_Master_Sid/releases) 檢視。
 
-**目前版本：`2.9.1`**
+**目前版本：`2.9.2`**
 
 ---
 
