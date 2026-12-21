@@ -17,6 +17,7 @@ import { ProgressProvider } from '../components/ProgressContext'
 import { ThemeProvider } from '../components/ThemeContext'
 import { I18nProvider } from '../components/I18nContext'
 import ServiceWorkerRegistration from '../components/ServiceWorkerRegistration'
+import BackendWarmup from '../components/BackendWarmup'
 import PageTransition from '../components/PageTransition'
 import AchievementChecker from '../components/AchievementChecker'
 
@@ -104,6 +105,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </ThemeProvider>
         </I18nProvider>
         <ServiceWorkerRegistration />
+        <BackendWarmup />
       </body>
     </html>
   )

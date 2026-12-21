@@ -1,0 +1,36 @@
+# Render Blueprint：後端部署設定。操作步驟見 docs/DEPLOYMENT.md。
+services:
+  - type: web
+    name: mixmaster-api
+    runtime: python
+    plan: free
+    # 與 Neon、Vercel 同在新加坡，減少每次查詢的往返時間
+    region: singapore
+    branch: main
+    # CI 全數通過才部署
+    autoDeployTrigger: checksPass
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m alembic upgrade head && python -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      # 未指定時 Render 採用較新的版本，numpy 等套件沒有對應的安裝檔
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: ENVIRONMENT
+        value: production
+      # 瀏覽器只透過前端網域存取 API（next.config.js 的 rewrites），不需開放跨來源
+      - key: ALLOWED_ORIGINS
+        value: "[]"
+      - key: RATE_LIMIT_ENABLED
+        value: "true"
+      # 平台寫入的使用者 IP，見 backend/rate_limit.py
+      - key: CLIENT_IP_HEADER
+        value: CF-Connecting-IP
+      - key: SECRET_KEY
+        generateValue: true
+      # 產生後複製到 Vercel 的同名變數
+      - key: PROXY_SECRET
+        generateValue: true
+      # 於 Render 後台填入 Neon 的連線字串，不可寫進 repo
+      - key: DATABASE_URL
+        sync: false

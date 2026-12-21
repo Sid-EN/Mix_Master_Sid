@@ -1,24 +1,29 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
+import BackendWaking from '../../../components/BackendWaking'
 import RecipeCommunity from '../../../components/RecipeCommunity'
 import PrintButton from '../../../components/PrintButton'
 
-/** 公開分享頁：憑不可猜測的權杖檢視，無需登入。撤銷後即回 404。 */
+/**
+ * 公開分享頁：憑不可猜測的權杖檢視，無需登入。撤銷後即回 404。
+ *
+ * 只有後端明確回答「沒有這份配方」才算不存在；連不上或逾時回傳 'unavailable'。
+ */
 async function getShared(token: string) {
   try {
     const res = await fetchWithTimeout(serverUrl(`/api/v1/recipes/shared/${token}`), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    if (!res.ok) return null
-    return await res.json()
+    if (res.status === 404) return null
+    return res.ok ? await res.json() : 'unavailable'
   } catch {
-    return null
+    return 'unavailable'
   }
 }
-
 export default async function SharedRecipePage({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params
   const r = await getShared(token)
   if (!r) notFound()
+  if (r === 'unavailable') return <BackendWaking />
 
   const ingredients = r.ingredients ?? []
   const steps = r.steps ?? []
