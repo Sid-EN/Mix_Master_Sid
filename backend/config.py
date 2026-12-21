@@ -2,6 +2,7 @@
 import os
 from functools import lru_cache
 
+from pydantic import field_validator
 from pydantic_settings import BaseSettings
 
 # .env 位於 backend/ 之下；以絕對路徑指定，避免因啟動時的工作目錄不同而讀不到
@@ -39,6 +40,18 @@ class Settings(BaseSettings):
     rate_limit_enabled: bool = True
     rate_limit_default: str = "100/minute"
     rate_limit_engine: str = "10/minute"
+    # 限流如何辨認使用者（見 rate_limit.py）；本機開發兩者皆留空
+    proxy_secret: str = ""       # 與前端相同的 PROXY_SECRET
+    client_ip_header: str = ""   # 平台寫入真實 IP 的標頭，Render 為 CF-Connecting-IP
+
+    @field_validator("database_url")
+    @classmethod
+    def _with_driver(cls, url: str) -> str:
+        """資料庫平台提供的連線字串沒有指定驅動，可直接貼上而不必手動改寫。"""
+        for scheme in ("postgres://", "postgresql://"):
+            if url.startswith(scheme):
+                return "postgresql+psycopg2://" + url[len(scheme):]
+        return url
 
     class Config:
         env_file = _ENV_FILE

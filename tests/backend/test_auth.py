@@ -117,14 +117,14 @@ class TestCurrentUser:
         assert auth_client.get("/api/v1/auth/me", headers=headers).status_code == 401
 
     def test_token_signed_with_other_secret_is_rejected(self, auth_client):
-        from jose import jwt
+        import jwt
         forged = jwt.encode({"sub": "1"}, "a-different-secret", algorithm="HS256")
         assert auth_client.get("/api/v1/auth/me", headers=auth(forged)).status_code == 401
 
     def test_expired_token_is_rejected(self, auth_client):
         from datetime import datetime, timedelta
 
-        from jose import jwt
+        import jwt
 
         from backend.config import get_settings
         s = get_settings()

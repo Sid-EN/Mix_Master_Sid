@@ -2,13 +2,10 @@
 main.py — MixMaster FastAPI 應用入口
 """
 
-from fastapi import FastAPI, Request
+import logging
+
+from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
-from slowapi import Limiter
-from slowapi.errors import RateLimitExceeded
-from slowapi.middleware import SlowAPIMiddleware
-from slowapi.util import get_remote_address
 
 from .api.routes_academy import router as academy_router
 from .api.routes_auth import router as auth_router
@@ -25,10 +22,17 @@ from .api.routes_recipes import router as recipes_router
 from .api.routes_search import router as search_router
 from .api.routes_sync import router as sync_router
 from .config import get_settings
+from .rate_limit import RateLimit
 
 settings = get_settings()
 
+# uvicorn 只設定自己的日誌；少了這段，本專案的 INFO 訊息會被直接丟棄，
+# 而未接寄信服務時，密碼重設連結只會出現在這裡
+logging.basicConfig(format="%(levelname)s %(name)s %(message)s")
+logging.getLogger("mixmaster").setLevel(logging.INFO)
+
 app = FastAPI(
+    dependencies=[Depends(RateLimit(settings.rate_limit_default))],
     title=settings.app_name,
     version=settings.app_version,
     description="🍹 MixMaster — 智慧風味平衡引擎 API",
@@ -48,30 +52,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-# 速率限制
-# config.py 早已定義限制值卻從未套用；此處接上 slowapi。
-# 以 RATE_LIMIT_ENABLED=false 關閉（開發與自動化測試使用），
-# 否則固定次數的測試會因限流而隨機失敗。
-limiter = Limiter(
-    key_func=get_remote_address,
-    default_limits=[settings.rate_limit_default],
-    enabled=settings.rate_limit_enabled,
-    headers_enabled=True,   # 回傳 X-RateLimit-* 供客戶端自行節流
-)
-app.state.limiter = limiter
-
-
-@app.exception_handler(RateLimitExceeded)
-async def _rate_limit_handler(request: Request, exc: RateLimitExceeded):
-    return JSONResponse(
-        status_code=429,
-        content={"detail": f"請求過於頻繁，請稍後再試（限制：{exc.detail}）"},
-    )
-
-
-if settings.rate_limit_enabled:
-    app.add_middleware(SlowAPIMiddleware)
 
 # 路由
 app.include_router(auth_router,        prefix="/api/v1")

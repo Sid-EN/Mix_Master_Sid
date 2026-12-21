@@ -8,9 +8,9 @@ import hashlib
 import secrets
 from datetime import UTC, datetime, timedelta
 
+import jwt
 from fastapi import Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordBearer
-from jose import JWTError, jwt
 from passlib.context import CryptContext
 from sqlalchemy.orm import Session
 
@@ -62,7 +62,7 @@ def decode_token(token: str) -> tuple[int, int]:
         if subject is None:
             raise CREDENTIALS_ERROR
         return int(subject), int(payload.get("ver", 0))
-    except (JWTError, ValueError, TypeError) as e:
+    except (jwt.InvalidTokenError, ValueError, TypeError) as e:
         raise CREDENTIALS_ERROR from e
 
 

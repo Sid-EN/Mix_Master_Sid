@@ -13,7 +13,8 @@ from backend.db import Base
 from backend.models import db_models  # noqa: F401  匯入以註冊模型至 metadata
 
 config = context.config
-config.set_main_option("sqlalchemy.url", get_settings().database_url)
+# 設定檔以 % 作為插值符號；密碼經網址編碼後常含 %，不跳脫會直接拋錯
+config.set_main_option("sqlalchemy.url", get_settings().database_url.replace("%", "%%"))
 
 if config.config_file_name is not None:
     fileConfig(config.config_file_name)
