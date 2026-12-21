@@ -3,9 +3,10 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import AcademyTracker from '../../../components/AcademyTracker'
+import SourceLinks, { type Source } from '../../../components/SourceLinks'
 
 /* ================================================================
-   Data — 基礎技法 (1-6) + 進階技法 (7-10)
+   Data — 基礎技法 (1-6) + 進階技法 (7-13)
    ================================================================ */
 
 interface Step {
@@ -28,6 +29,7 @@ interface Technique {
   mistakes: string[]
   recipes: string[]
   category: 'basic' | 'advanced'
+  sources?: Source[]
 }
 
 const techniques: Technique[] = [
@@ -554,7 +556,7 @@ const techniques: Technique[] = [
       },
       {
         title: '加入全脂牛奶',
-        desc: '在另一個容器中量取全脂牛奶（比例約為總酒液的 10–15%）。將酸性母液「緩慢」倒入牛奶中（不是反過來），讓牛奶蛋白遇酸自然凝結。',
+        desc: '在另一個容器中量取全脂牛奶（常見比例為牛奶占總量約 20%）。將酸性母液「緩慢」倒入牛奶中（不是反過來），讓牛奶蛋白遇酸自然凝結。',
         emoji: '🥛',
         tip: '一定是酒液倒入牛奶！反過來的話凝乳效果很差。',
       },
@@ -584,6 +586,99 @@ const techniques: Technique[] = [
     ],
     recipes: ['Clarified Milk Punch', 'Crystal Clear Margarita', 'Transparent Piña Colada'],
     category: 'advanced',
+    sources: [{ name: 'Wikipedia: Milk punch（牛奶比例、倒入順序）', url: 'https://en.wikipedia.org/wiki/Milk_punch' }],
+  },
+
+  /* ── 11. 轉攪法 Swizzle ───────────────────────────────────── */
+  {
+    id: 'swizzle',
+    icon: '🌀',
+    title: '轉攪法',
+    en: 'Swizzle',
+    difficulty: 2,
+    color: '#F5A623',
+    tools: [
+      { emoji: '🪵', name: '轉攪棒 Bois Lélé（可用吧叉匙代替）' },
+      { emoji: '🥃', name: 'Collins 杯' },
+      { emoji: '🧊', name: '碎冰' },
+    ],
+    intro:
+      '在裝有碎冰的杯中快速旋轉轉攪棒，同時完成混合、打入空氣與稀釋，並讓杯壁結霜。源自西印度群島拌麵糊等食材的方法，通常用於酸甜結構的蘭姆長飲，但任何基酒都適用。',
+    steps: [
+      { title: '冰杯並準備碎冰', desc: '使用冰鎮過的杯子。碎冰以剛從冷凍庫取出的乾冰塊敲碎，不要用製冰機的濕冰塊。', emoji: '❄️' },
+      { title: '倒入材料與半杯碎冰', desc: '直接在出杯用的杯子裡製作：把材料倒入杯中，再加碎冰到半滿。', emoji: '🧊' },
+      { title: '雙手搓轉', desc: '把轉攪棒的分岔端浸入酒中，棒身夾在兩手掌心之間，來回搓動讓它快速旋轉，並由杯底上下移動。', emoji: '🙌', tip: '初學先放慢，找到節奏後再加快。' },
+      { title: '補冰再攪', desc: '加滿碎冰，再轉攪一次，直到杯子外壁結出一層霜就完成。', emoji: '✨' },
+    ],
+    mistakes: ['使用大冰塊——轉攪棒放不進去，也轉不動；這個技法只適用於碎冰', '使用表面已融化的濕冰塊來做碎冰'],
+    recipes: ["Queen's Park Swizzle", 'Chartreuse Swizzle', 'Bermuda Rum Swizzle'],
+    category: 'advanced',
+    sources: [
+      { name: "Difford's Guide: Swizzles", url: 'https://www.diffordsguide.com/encyclopedia/317/cocktails/swizzles-and-how-to-swizzle-a-cocktail' },
+      { name: 'VinePair: How Do You Properly Swizzle a Cocktail?', url: 'https://vinepair.com/articles/swizzling-cocktail-mixing-technique-explainer/' },
+    ],
+  },
+
+  /* ── 12. 超級果汁 Super Juice ─────────────────────────────── */
+  {
+    id: 'super-juice',
+    icon: '🍋',
+    title: '超級果汁',
+    en: 'Super Juice',
+    difficulty: 3,
+    color: '#00FFFF',
+    tools: [
+      { emoji: '⚖️', name: '電子秤' },
+      { emoji: '🧪', name: '檸檬酸與蘋果酸粉' },
+      { emoji: '🌪️', name: '手持攪拌棒' },
+      { emoji: '🔧', name: '細目濾網' },
+    ],
+    intro:
+      '由調酒師 Nickle Morris 研發，以酸粉萃取果皮精油，再加水與原本的果汁，用同樣的水果做出更多、也放得更久的柑橘汁。產量說法不一：VinePair 稱約為直接榨汁的六倍，Punch 稱超過兩倍。',
+    steps: [
+      { title: '削皮並秤重', desc: '約 1 公升需要 8 顆萊姆或 6 顆檸檬。洗淨後削下果皮，避免帶到苦味的白色內皮，再秤果皮的重量。', emoji: '🍋' },
+      { title: '加入等重的酸粉', desc: '酸粉總重與果皮相同，檸檬酸與蘋果酸比例為 2:1。例如萊姆皮 13.57 克，配檸檬酸 9.05 克與蘋果酸 4.52 克。', emoji: '⚖️' },
+      { title: '輕壓並靜置', desc: '輕輕搗壓讓酸粉完全裹住果皮，靜置至少 1 小時，釋出精油形成「Oleo Citrate」。', emoji: '⏳' },
+      { title: '加果汁與水後攪打', desc: '把削皮後的水果榨汁，與果皮酸漿、約 4 杯水一起用攪拌棒攪打。', emoji: '🌪️', tip: '不要攪打太久——多 5 秒就可能味道過重。' },
+      { title: '過濾並冷藏', desc: '以細目濾網濾入瓶中，冷藏可放 1–2 週，之後會出現輕微的金屬味。', emoji: '🫙' },
+    ],
+    mistakes: ['削皮太厚，帶入苦味的白色內皮', '攪打過久，果皮碎屑穿過濾網使味道過重', '用於風味細緻的複雜調酒——它較適合 Daiquiri 這類簡單的配方'],
+    recipes: ['Daiquiri'],
+    category: 'advanced',
+    sources: [
+      { name: 'VinePair: Super Juice', url: 'https://vinepair.com/articles/what-is-super-juice-citrus/' },
+      { name: 'Punch: Super Juice', url: 'https://punchdrink.com/articles/super-juice-lime-daiquiri-recipe/' },
+    ],
+  },
+
+  /* ── 13. 定向冷凍 Directional Freezing ────────────────────── */
+  {
+    id: 'clear-ice',
+    icon: '🧊',
+    title: '定向冷凍（透明冰）',
+    en: 'Directional Freezing',
+    difficulty: 2,
+    color: '#A855F7',
+    tools: [
+      { emoji: '🧳', name: '硬殼保冷箱' },
+      { emoji: '❄️', name: '冷凍庫' },
+      { emoji: '🔪', name: '鋸齒刀與冰錐' },
+    ],
+    intro:
+      '一般製冰盒從四面往中心結冰，把空氣與雜質推到中央，所以冰塊中間會混濁。定向冷凍讓水只從一個方向結冰，雜質被推到最後結冰的一端，切掉後就是透明冰。此法由 Camper English 於 2009 年 12 月發表。',
+    steps: [
+      { title: '保冷箱裝水', desc: '選能放進冷凍庫的硬殼保冷箱，裝滿水。', emoji: '💧' },
+      { title: '開蓋冷凍', desc: '把蓋子打開放進冷凍庫。箱壁隔熱，水只會由上往下結冰。', emoji: '❄️' },
+      { title: '在完全結冰前取出', desc: '只有最後約 25% 會混濁；在那之前取出就能得到完全透明的冰。倒扣保冷箱，等冰塊自己滑出。', emoji: '🧊' },
+      { title: '切除混濁部分並分割', desc: '切掉底部混濁層。先用刀或鋸子劃出約 1 公分深的線，再以冰錐和鎚子沿線敲開。', emoji: '🔨' },
+    ],
+    mistakes: ['蓋上蓋子冷凍——English 試驗時放了兩天才剛開始結冰', '以為先把水煮沸就會透明——在他的實驗中沒有效'],
+    recipes: ['Old Fashioned', 'Negroni'],
+    category: 'advanced',
+    sources: [
+      { name: 'Alcademics: What is Directional Freezing?', url: 'https://alcademics.com/what-is-directional-freezing/' },
+      { name: 'Alcademics: Clear Ice Blocks at Home', url: 'https://alcademics.com/?p=3570' },
+    ],
   },
 ]
 
@@ -663,7 +758,7 @@ export default function TechniquesPage() {
                 : 'border-charcoal-700 text-charcoal-500 hover:text-text-warm hover:border-charcoal-500'
             }`}
           >
-            進階技法 Advanced（7–10）
+            進階技法 Advanced（7–13）
           </button>
         </div>
       </section>
@@ -849,6 +944,7 @@ export default function TechniquesPage() {
                           </span>
                         ))}
                       </div>
+                      <SourceLinks sources={t.sources} className="mt-4" />
                     </div>
                   </div>
                 )}

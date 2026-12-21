@@ -2,6 +2,7 @@ import Link from 'next/link'
 import SpiritTabs from './SpiritTabs'
 import { getSpiritsKnowledge } from '../../../lib/staticData'
 import AcademyTracker from '../../../components/AcademyTracker'
+import SourceLinks, { type Source } from '../../../components/SourceLinks'
 
 /* ── Types (matching spirits_knowledge.json) ─────────────── */
 
@@ -23,6 +24,7 @@ interface Spirit {
   classicCocktails?: string[]
   buyingGuide?: string
   funFacts?: string[]
+  sources?: Source[]
 }
 
 interface DistillationMethod {
@@ -92,7 +94,16 @@ const SPIRIT_ICONS: Record<string, string> = {
   'brandy-cognac': '🍇',
   vodka: '🧊',
   absinthe: '🟢',
-  cachaca: '🇧🇷',
+  /* 不用國旗：Windows 不支援國旗表情符號，只會顯示 BR、PE 等字母 */
+  cachaca: '🎋',
+  calvados: '🍎',
+  pisco: '🏺',
+  grappa: '☕',
+  aquavit: '🌿',
+  baijiu: '🌾',
+  'shochu-soju': '🍶',
+  liqueur: '🍒',
+  vermouth: '🍷',
 }
 
 /* ── Helpers ─────────────────────────────────────────────── */
@@ -304,6 +315,8 @@ function SpiritDetailSection({ spirit }: { spirit: Spirit }) {
           </ul>
         </div>
       )}
+
+      <SourceLinks sources={spirit.sources} />
     </div>
   )
 }
@@ -476,10 +489,10 @@ export default function SpiritsPage() {
             烈酒百科
           </h1>
           <p className="text-text-secondary max-w-3xl">
-            從穀物到杯中——{spirits.length} 大烈酒深度解析、蒸餾科學、橡木桶陳年與調酒家族公式。
+            從穀物到杯中——{spirits.length} 類酒款深度解析、蒸餾科學、橡木桶陳年與調酒家族公式。
           </p>
           <div className="flex flex-wrap gap-3 mt-4">
-            <span className="font-mono text-xs text-neon-amber">{spirits.length} 種烈酒</span>
+            <span className="font-mono text-xs text-neon-amber">{spirits.length} 類酒款</span>
             <span className="text-charcoal-600">·</span>
             <span className="font-mono text-xs text-neon-cyan">{distillation?.methods?.length ?? 0} 種蒸餾法</span>
             <span className="text-charcoal-600">·</span>

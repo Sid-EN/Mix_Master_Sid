@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import AcademyTracker from '../../../components/AcademyTracker'
+import SourceLinks, { type Source } from '../../../components/SourceLinks'
 
 /* ── Section A: 核心器材 ────────────────────────────────── */
 const essentialTools = [
@@ -68,7 +69,7 @@ const essentialTools = [
   },
 ]
 
-const advancedTools = [
+const advancedTools: { name: string; desc: string; sources?: Source[] }[] = [
   {
     name: 'iSi Siphon 奶油發泡器',
     desc: '利用 N₂O 氣彈將液體快速注入氣體，可製作泡沫（Foam）、快速浸漬（Rapid Infusion）及氮氣咖啡等。調酒中常用於製作風味泡沫，如柑橘泡沫或伯爵茶泡沫，為飲品增添輕盈的口感層次。',
@@ -80,6 +81,25 @@ const advancedTools = [
   {
     name: 'Centrifuge 離心機',
     desc: '利用高速旋轉分離液體中的固體微粒，可將混濁的果汁澄清為透明液體（Clarified Juice），保留風味但完全改變質感。這是分子調酒學（Molecular Mixology）的進階設備，代表性應用如澄清萊姆汁 Daiquiri。',
+  },
+  {
+    name: 'Atomizer 霧化噴瓶',
+    desc: '把苦艾酒或香艾酒噴成細霧，均勻附著在杯壁或酒面，比傳統的杯壁沖洗更省酒。以 Cocktail Kingdom 的款式為例，每按一下約噴出 0.06ml。',
+    sources: [
+      { name: "Difford's Guide: Atomizer", url: 'https://www.diffordsguide.com/bar-equipment-and-barware/248/cocktail-kingdom-atomizer' },
+    ],
+  },
+  {
+    name: 'Swizzle Stick 轉攪棒',
+    desc: '製作 Swizzle 類碎冰調酒的工具。傳統的 bois lélé 取自馬丁尼克的 Quararibea turbinata 樹，枝條末端自然分岔；粗糙的木質不容易從手中滑落，金屬款則通常較小、較難控制。',
+    sources: [
+      { name: 'VinePair: Swizzle', url: 'https://vinepair.com/articles/swizzling-cocktail-mixing-technique-explainer/' },
+    ],
+  },
+  {
+    name: 'Clear Ice Mold 透明冰製冰器',
+    desc: '利用隔熱外殼讓水由單一方向結冰，把空氣與雜質推到最後結冰的一端。硬殼保冷箱是最簡單的版本，做法見「調酒技法」的定向冷凍。',
+    sources: [{ name: 'Alcademics', url: 'https://alcademics.com/what-is-directional-freezing/' }],
   },
 ]
 
@@ -233,6 +253,7 @@ export default function ToolsPage() {
               >
                 <h4 className="text-text-warm font-medium mb-1">{tool.name}</h4>
                 <p className="text-text-secondary text-sm leading-relaxed">{tool.desc}</p>
+                <SourceLinks sources={tool.sources} className="mt-3" />
               </div>
             ))}
           </div>

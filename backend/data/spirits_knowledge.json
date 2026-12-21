@@ -445,6 +445,434 @@
         "Caipirinha 是巴西官方國家雞尾酒",
         "高品質卡夏莎使用銅壺蒸餾並僅取酒心（Coração）"
       ]
+    },
+    {
+      "id": "calvados",
+      "nameEn": "Calvados",
+      "nameZh": "卡爾瓦多斯",
+      "origin": "法國諾曼第",
+      "description": "以蘋果酒（Cider）或梨酒蒸餾、桶陳的白蘭地。諾曼第最早的蒸餾紀錄出自 1553 年的 Gilles de Gouberville，「Calvados」一名則在法國大革命後才出現。19 世紀末根瘤蚜蟲重創歐洲葡萄園時，卡爾瓦多斯迎來黃金時期。",
+      "abvRange": "歐盟規定蘋果酒蒸餾酒最低 37.5%",
+      "productionProcess": [
+        "採收並壓榨蘋果；可用品種超過 200 種，分甜、酸、苦三類，一家酒廠常混用上百種",
+        "發酵成不甜的蘋果酒",
+        "蒸餾：各產區法規不同，見下方分類",
+        "橡木桶陳年至少兩年"
+      ],
+      "styles": [
+        {
+          "name": "Calvados AOC",
+          "nameZh": "卡爾瓦多斯",
+          "description": "範圍最大的產區，通常以柱式蒸餾器單次蒸餾，橡木桶陳年至少兩年。"
+        },
+        {
+          "name": "Calvados Pays d'Auge AOC",
+          "nameZh": "奧日地區",
+          "description": "1942 年受保護。限定在卡爾瓦多斯省東端及鄰近地區，必須以壺式蒸餾器雙重蒸餾。"
+        },
+        {
+          "name": "Calvados Domfrontais AOC",
+          "nameZh": "棟夫隆地區",
+          "description": "1997 年設立，特色是使用 30% 的梨。"
+        }
+      ],
+      "classicCocktails": [
+        "Angel Face"
+      ],
+      "buyingGuide": "看產區標示：寫有 Pays d'Auge 代表雙重蒸餾；寫有 Domfrontais 代表含有梨。",
+      "funFacts": [
+        "諾曼第地區喝咖啡配卡爾瓦多斯的習慣稱為 café-calva",
+        "一次大戰期間，蘋果白蘭地因酒精含量高而被徵用製造炸藥"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Calvados (brandy)",
+          "url": "https://en.wikipedia.org/wiki/Calvados_(brandy)"
+        },
+        {
+          "name": "Regulation (EU) 2019/787, Annex I",
+          "url": "https://www.legislation.gov.uk/eur/2019/787/annex/I"
+        }
+      ]
+    },
+    {
+      "id": "pisco",
+      "nameEn": "Pisco",
+      "nameZh": "皮斯可",
+      "origin": "秘魯與智利的葡萄酒產區",
+      "description": "以葡萄汁發酵後蒸餾而成，無色或帶黃至琥珀色。16 世紀的西班牙移民為了取代從西班牙進口的果渣白蘭地而發展出來。秘魯與智利至今仍在爭奪原產地名稱，起源於哪一國尚有爭議。",
+      "abvRange": "智利分級由 30% 至 43% 以上",
+      "productionProcess": [
+        "釀酒葡萄壓榨取汁並發酵",
+        "以銅製壺式蒸餾器蒸餾（秘魯規定，不得使用連續式蒸餾器）"
+      ],
+      "styles": [
+        {
+          "name": "Puro",
+          "nameZh": "單一品種（秘魯）",
+          "description": "只用一種葡萄，多為 Quebranta，不得混合品種。"
+        },
+        {
+          "name": "Acholado",
+          "nameZh": "混合品種（秘魯）",
+          "description": "由多個葡萄品種的酒汁調和。"
+        },
+        {
+          "name": "Chilean grades",
+          "nameZh": "智利分級",
+          "description": "Corriente 30–35%、Especial 35–40%、Reservado 40%、Gran Pisco 43% 以上。"
+        }
+      ],
+      "classicCocktails": [
+        "Pisco Sour",
+        "Pisco Punch"
+      ],
+      "buyingGuide": "秘魯酒款看 Puro 或 Acholado，智利酒款看酒精度分級。",
+      "funFacts": [
+        "以「pisco」稱呼秘魯蒸餾酒的最早紀錄是 1764 年",
+        "名稱可能來自秘魯港口 Pisco，也有一說是克丘亞語的「鳥」"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Pisco",
+          "url": "https://en.wikipedia.org/wiki/Pisco"
+        }
+      ]
+    },
+    {
+      "id": "grappa",
+      "nameEn": "Grappa",
+      "nameZh": "格拉帕",
+      "origin": "義大利北部",
+      "description": "以釀酒剩下的葡萄果渣（皮、果肉、籽與梗）蒸餾的義大利烈酒，最初是為了不浪費壓榨後的原料。「Grappa」在歐盟是受保護的名稱。大多數不經桶陳、呈透明，桶陳款則帶黃色或紅棕色。",
+      "abvRange": "35%–60%（歐盟規定果渣蒸餾酒最低 37.5%）",
+      "productionProcess": [
+        "收集釀酒後的葡萄果渣並發酵",
+        "以水蒸氣或加水後蒸餾果渣，每次蒸餾的酒精度須低於 86%",
+        "直接裝瓶，或入桶陳年"
+      ],
+      "styles": [
+        {
+          "name": "Unaged",
+          "nameZh": "未陳年",
+          "description": "透明，多數格拉帕屬於此類。"
+        },
+        {
+          "name": "Aged",
+          "nameZh": "桶陳",
+          "description": "由木桶取得黃色或紅棕色，近年愈來愈常見。"
+        },
+        {
+          "name": "Acquavite d'uva",
+          "nameZh": "葡萄蒸餾酒",
+          "description": "以整顆葡萄的酒汁而非果渣蒸餾，是相近但不同的酒。"
+        }
+      ],
+      "classicCocktails": [
+        "Ve.N.To"
+      ],
+      "buyingGuide": "",
+      "funFacts": [
+        "加進濃縮咖啡就是 caffè corretto，意為「矯正過的咖啡」",
+        "威尼托地區有 resentin 的喝法：喝完濃縮咖啡後，在杯中倒幾滴格拉帕晃一晃再喝掉",
+        "烏拉圭有加蜂蜜的版本 grappamiel"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Grappa",
+          "url": "https://en.wikipedia.org/wiki/Grappa"
+        },
+        {
+          "name": "Regulation (EU) 2019/787, Annex I",
+          "url": "https://www.legislation.gov.uk/eur/2019/787/annex/I"
+        }
+      ]
+    },
+    {
+      "id": "aquavit",
+      "nameEn": "Akvavit / Aquavit",
+      "nameZh": "阿夸維特",
+      "origin": "斯堪地那維亞（15 世紀起）",
+      "description": "以穀物或馬鈴薯蒸餾、再加香料的北歐烈酒。歐盟規定主要風味必須來自葛縷子（Caraway）或蒔蘿（Dill）種子的蒸餾液，且不得使用精油。名稱來自拉丁文 aqua vitae，「生命之水」。",
+      "abvRange": "通常 40%；歐盟規定最低 37.5%",
+      "productionProcess": [
+        "以穀物或馬鈴薯製成農產酒精",
+        "加入葛縷子或蒔蘿種子的蒸餾液，可再搭配荳蔻、孜然、大茴香、芫荽等",
+        "直接裝瓶，或如多數挪威酒款入橡木桶熟成"
+      ],
+      "styles": [
+        {
+          "name": "Swedish",
+          "nameZh": "瑞典",
+          "description": "必須含有茴香（Fennel）。"
+        },
+        {
+          "name": "Norwegian",
+          "nameZh": "挪威",
+          "description": "多數經橡木桶熟成，以鬱金香杯在室溫下慢慢品飲。"
+        },
+        {
+          "name": "Danish",
+          "nameZh": "丹麥",
+          "description": "又稱 snaps，常在聖誕節與復活節的午餐搭配啤酒。"
+        }
+      ],
+      "classicCocktails": [],
+      "buyingGuide": "",
+      "funFacts": [
+        "瑞典人乾杯前會先唱一首 snapsvisa，最有名的是〈Helan Går〉",
+        "在芬蘭與瑞典，八月底的小龍蝦派對少不了它"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Akvavit",
+          "url": "https://en.wikipedia.org/wiki/Akvavit"
+        },
+        {
+          "name": "Regulation (EU) 2019/787, Annex I",
+          "url": "https://www.legislation.gov.uk/eur/2019/787/annex/I"
+        }
+      ]
+    },
+    {
+      "id": "baijiu",
+      "nameEn": "Baijiu / Kaoliang",
+      "nameZh": "白酒與高粱酒",
+      "origin": "中國；臺灣的金門與馬祖也有生產",
+      "description": "以穀物（多為高粱）加酒麴固態發酵後蒸餾的烈酒。酒麴讓糖化與發酵同時進行，是與西方穀物烈酒最大的不同。高粱酒屬於清香型白酒。",
+      "abvRange": "35%–60%（高粱酒約 38%–63%）",
+      "productionProcess": [
+        "以小麥等穀物製作酒麴（麴）",
+        "高粱蒸熟後拌入酒麴，進行固態發酵",
+        "固態蒸餾",
+        "陳放後裝瓶；馬祖酒廠的陳年高粱存放在八八坑道至少五年"
+      ],
+      "styles": [
+        {
+          "name": "Qingxiang (light aroma)",
+          "nameZh": "清香型",
+          "description": "高粱與大麥、豌豆等製成的麴一起在石製容器中發酵，以汾酒為代表，過去稱為汾香。"
+        },
+        {
+          "name": "Nongxiang (strong aroma)",
+          "nameZh": "濃香型",
+          "description": "瀘州老窖屬於此類。"
+        },
+        {
+          "name": "Mixiang (rice aroma)",
+          "nameZh": "米香型",
+          "description": "以米為原料。"
+        }
+      ],
+      "classicCocktails": [],
+      "buyingGuide": "臺灣高粱酒的標準規格是 58 度與 38 度。",
+      "funFacts": [
+        "金門的高粱酒產業源自國共內戰時期，胡璉將軍鼓勵農民種高粱釀酒，以減少自臺灣運酒的開支",
+        "2019 年澳洲出口的高粱約 78% 銷往中國，主要用於釀造白酒"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Baijiu",
+          "url": "https://en.wikipedia.org/wiki/Baijiu"
+        },
+        {
+          "name": "Wikipedia: Kaoliang liquor",
+          "url": "https://en.wikipedia.org/wiki/Kaoliang_liquor"
+        }
+      ]
+    },
+    {
+      "id": "shochu-soju",
+      "nameEn": "Shōchū / Awamori / Soju",
+      "nameZh": "燒酎、泡盛與韓國燒酒",
+      "origin": "日本、沖繩、韓國",
+      "description": "日本燒酎以米、大麥、地瓜、蕎麥或黑糖為原料；沖繩的泡盛以米和黑麴釀造，是日本最古老的蒸餾酒；韓國燒酒原本以米蒸餾，現在常見的是稀釋調味的版本。",
+      "abvRange": "燒酎約 25%；泡盛 30%–43%；韓國燒酒 12.5%–53%",
+      "productionProcess": [
+        "以麴菌將澱粉轉化為糖並發酵",
+        "單式蒸餾（保留原料風味）或連續式蒸餾（較中性）",
+        "泡盛以陶甕陳年；現代韓國燒酒多由 95% 酒精加水、甜味劑與香料製成"
+      ],
+      "styles": [
+        {
+          "name": "Honkaku / otsurui shōchū",
+          "nameZh": "單式蒸餾燒酎",
+          "description": "不使用連續式蒸餾機，酒精度 45% 以下，原料風味明顯。"
+        },
+        {
+          "name": "Kōrui shōchū",
+          "nameZh": "連續式蒸餾燒酎",
+          "description": "多次蒸餾，稀釋至 36% 以下，常用來調酒。"
+        },
+        {
+          "name": "Awamori",
+          "nameZh": "泡盛",
+          "description": "沖繩特產，多以泰國秈米釀造。"
+        },
+        {
+          "name": "Diluted soju",
+          "nameZh": "稀釋式燒酒",
+          "description": "1965 年韓國為紓解米糧短缺而禁止以米蒸餾，此類燒酒因此成為主流；2007 年起低於 20% 的最常見。"
+        }
+      ],
+      "classicCocktails": [],
+      "buyingGuide": "",
+      "funFacts": [
+        "韓國燒酒（소주、燒酒）字面意思是「燒出來的酒」，指蒸餾時的加熱",
+        "燒酎兌熱水稱為お湯割り（oyuwari），先倒熱水再加燒酎，不需要攪拌",
+        "Chūhai 就是燒酎高球：燒酎、蘇打水、冰塊加上檸檬等果味",
+        "日本酒、泡盛與燒酎的釀造技術於 2024 年 12 月列入聯合國教科文組織非物質文化遺產"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Shōchū",
+          "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dch%C5%AB"
+        },
+        {
+          "name": "Wikipedia: Awamori",
+          "url": "https://en.wikipedia.org/wiki/Awamori"
+        },
+        {
+          "name": "Wikipedia: Soju",
+          "url": "https://en.wikipedia.org/wiki/Soju"
+        }
+      ]
+    },
+    {
+      "id": "liqueur",
+      "nameEn": "Liqueur & Amaro",
+      "nameZh": "利口酒與苦酒",
+      "origin": "歐洲各地；Amaro 為義大利",
+      "description": "以烈酒加糖與水果、草本、香料等調味的甜酒。歐盟規定每公升至少含 100 克糖（全以櫻桃烈酒製成的櫻桃利口酒為 70 克，龍膽或苦艾類為 80 克）。義大利的苦甜草本利口酒稱為 Amaro，多在餐後飲用。",
+      "abvRange": "歐盟規定最低 15%（蛋黃利口酒 14%）；Amaro 約 16%–40%",
+      "productionProcess": [
+        "以浸泡或蒸餾取得水果、草本或香料的風味",
+        "與烈酒調和並加糖",
+        "部分酒款入桶或入瓶熟成"
+      ],
+      "styles": [
+        {
+          "name": "Crème de …",
+          "nameZh": "濃甜利口酒",
+          "description": "每公升至少 250 克糖，不含乳製品；Crème de cassis（黑醋栗）須超過 400 克。"
+        },
+        {
+          "name": "Maraschino",
+          "nameZh": "黑櫻桃利口酒",
+          "description": "以馬拉斯卡櫻桃蒸餾液調味的無色利口酒，至少 250 克糖、24%。"
+        },
+        {
+          "name": "Sloe gin",
+          "nameZh": "黑刺李琴酒",
+          "description": "以黑刺李浸泡琴酒製成，屬於利口酒，最低 25%。"
+        },
+        {
+          "name": "Amaro",
+          "nameZh": "義式苦酒",
+          "description": "以草本、根、花、樹皮與柑橘皮浸泡，再加焦糖糖漿。常見品牌有 Averna、Ramazzotti、Montenegro、Nonino。"
+        },
+        {
+          "name": "Fernet",
+          "nameZh": "費奈特",
+          "description": "苦味更重的一類，通常含沒藥、大黃、洋甘菊、荳蔻、蘆薈，特別是番紅花。"
+        },
+        {
+          "name": "Egg liqueur / Advocaat",
+          "nameZh": "蛋黃利口酒",
+          "description": "每公升至少 140 克蛋黃與 150 克糖或蜂蜜。"
+        }
+      ],
+      "classicCocktails": [
+        "Last Word",
+        "Paper Plane",
+        "Grasshopper",
+        "Hanky Panky",
+        "Fernandito"
+      ],
+      "buyingGuide": "酒標上的「Crème de」代表糖度高，不代表含有奶油；含奶油的是 Cream liqueur。",
+      "funFacts": [
+        "阿根廷喝掉全球超過 75% 的費奈特，多半兌可樂",
+        "Amaro 沒有正式定義，美國把以葡萄酒為底的歸類為加香葡萄酒，以烈酒為底的歸類為苦精"
+      ],
+      "sources": [
+        {
+          "name": "Regulation (EU) 2019/787, Annex I",
+          "url": "https://www.legislation.gov.uk/eur/2019/787/annex/I"
+        },
+        {
+          "name": "Wikipedia: Liqueur",
+          "url": "https://en.wikipedia.org/wiki/Liqueur"
+        },
+        {
+          "name": "Wikipedia: Amaro (liqueur)",
+          "url": "https://en.wikipedia.org/wiki/Amaro_(liqueur)"
+        },
+        {
+          "name": "Wikipedia: Fernet",
+          "url": "https://en.wikipedia.org/wiki/Fernet"
+        }
+      ]
+    },
+    {
+      "id": "vermouth",
+      "nameEn": "Vermouth & Aromatised Wine",
+      "nameZh": "香艾酒與加香葡萄酒",
+      "origin": "義大利都靈（18 世紀中後期）",
+      "description": "以葡萄酒為底，加入烈酒強化並以草本、根、樹皮與香料調味。名稱來自德文 Wermut，也就是苦艾（Wormwood）。香艾酒屬於葡萄酒而不是烈酒，也不是苦艾酒（Absinthe），但馬丁尼、曼哈頓與尼格羅尼都少不了它。",
+      "abvRange": "多數為 16%–18%",
+      "productionProcess": [
+        "準備葡萄酒基底",
+        "加入烈酒與草本、根、樹皮等香料，各廠配方保密",
+        "依風格以蔗糖或焦糖調整甜度"
+      ],
+      "styles": [
+        {
+          "name": "Sweet / Rosso",
+          "nameZh": "甜香艾酒",
+          "description": "含糖量通常為 10%–15%。"
+        },
+        {
+          "name": "Dry",
+          "nameZh": "不甜香艾酒",
+          "description": "含糖量通常不超過 4%，Dry Martini 使用。"
+        },
+        {
+          "name": "Bianco / Blanc",
+          "nameZh": "白色甜香艾酒",
+          "description": "白色而帶甜味，Blanc 風格源自法國香貝里（Chambéry）。"
+        },
+        {
+          "name": "Quinquina",
+          "nameZh": "金雞納酒",
+          "description": "以金雞納樹皮（奎寧來源）調味的加香葡萄酒，如 Lillet Blanc、Cocchi Americano、Dubonnet、Byrrh。"
+        }
+      ],
+      "classicCocktails": [
+        "Dry Martini",
+        "Manhattan",
+        "Negroni",
+        "Americano",
+        "Vesper"
+      ],
+      "buyingGuide": "",
+      "funFacts": [
+        "Lillet 以 85% 波爾多葡萄酒與 15% 利口酒（主要是柑橘）調和",
+        "《皇家夜總會》裡 Vesper 用的 Kina Lillet 在 1986 年停產"
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Vermouth",
+          "url": "https://en.wikipedia.org/wiki/Vermouth"
+        },
+        {
+          "name": "Wikipedia: Quinquina",
+          "url": "https://en.wikipedia.org/wiki/Quinquina"
+        },
+        {
+          "name": "Wikipedia: Lillet",
+          "url": "https://en.wikipedia.org/wiki/Lillet"
+        }
+      ]
     }
   ],
   "distillation": {

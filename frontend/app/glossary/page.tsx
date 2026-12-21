@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useRef, useCallback } from 'react';
 import Link from 'next/link';
+import SourceLinks, { type Source } from '../../components/SourceLinks';
 
 /* ------------------------------------------------------------------ */
 /*  Types                                                              */
@@ -12,6 +13,7 @@ interface GlossaryTerm {
   ja: string;
   category: string;
   definition: string;
+  source?: Source;
 }
 
 /* ------------------------------------------------------------------ */
@@ -94,7 +96,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
 
   // ─── 計量 Measurement (12) ────────────────────────────────────────
   { en: 'ABV (Alcohol By Volume)', zh: '酒精濃度', ja: 'アルコール度数', category: '計量', definition: '酒精體積百分比，表示酒液中酒精所佔比例。例如40% ABV表示100ml酒液含40ml純酒精。' },
-  { en: 'Proof', zh: '酒精標度', ja: 'プルーフ', category: '計量', definition: '美國制酒精標度等於ABV的兩倍。例如80 proof = 40% ABV。英國制歷史上使用不同計算方式。' },
+  { en: 'Proof', zh: '酒精標度', ja: 'プルーフ', category: '計量', definition: '美國制酒精標度等於ABV的兩倍。例如80 proof = 40% ABV。英國自 1816 年起的舊制約為 ABV 的 1.75 倍，1980 年改用 ABV。' },
   { en: 'Dash', zh: '少許', ja: 'ダッシュ', category: '計量', definition: '約0.6-0.9ml的微量計量單位，常用於苦精。快速倒出一下約為一dash。' },
   { en: 'Barspoon', zh: '吧匙量', ja: 'バースプーン', category: '計量', definition: '以吧匙為單位的計量，約等於5ml或1茶匙。常用於少量甜味劑或利口酒的添加。' },
   { en: 'Jigger (measure)', zh: '基格量', ja: 'ジガー', category: '計量', definition: '標準量酒單位，1 jigger = 1.5 oz = 約44ml。雙頭量酒器大端的容量。' },
@@ -115,7 +117,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
   { en: 'Tannin', zh: '單寧', ja: 'タンニン', category: '品飲', definition: '來自葡萄皮、種子和橡木桶的多酚化合物，產生收斂乾澀感。紅酒和木桶陳年烈酒的重要元素。' },
   { en: 'Acidity', zh: '酸度', ja: 'アシディティ', category: '品飲', definition: '酒中酸味的強度。適當的酸度帶來清新活力，是調酒平衡的關鍵因素之一。' },
   { en: 'Dry', zh: '乾/不甜', ja: 'ドライ', category: '品飲', definition: '指殘糖量低、不甜的口感。Dry Martini即以不甜著稱。在葡萄酒和調酒中都是重要的風味描述。' },
-  { en: 'Sweet', zh: '甜', ja: 'スウィート', category: '品飲', definition: '含糖量較高的甜潤口感。調酒中的甜味來源包括糖漿、利口酒、甜苦艾酒等。' },
+  { en: 'Sweet', zh: '甜', ja: 'スウィート', category: '品飲', definition: '含糖量較高的甜潤口感。調酒中的甜味來源包括糖漿、利口酒、甜香艾酒等。' },
   { en: 'Umami', zh: '鮮味', ja: '旨味', category: '品飲', definition: '第五種基本味覺，帶有鹹鮮豐厚的滋味。在調酒中可透過番茄汁、味噌或昆布等食材引入。' },
   { en: 'Terroir', zh: '風土', ja: 'テロワール', category: '品飲', definition: '產地的氣候、土壤、地形等自然環境對原料風味的影響。葡萄酒和精品烈酒常強調風土特色。' },
   { en: 'Legs / Tears', zh: '酒淚', ja: 'レッグス', category: '品飲', definition: '搖晃酒杯後，酒液沿杯壁緩慢流下形成的液滴痕跡。與酒精度和糖分有關，非品質指標。' },
@@ -129,7 +131,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
   { en: 'On the Rocks', zh: '加冰', ja: 'オンザロックス', category: '風格', definition: '在大冰塊上倒入烈酒或調酒飲用。冰塊緩慢融化會逐步稀釋和改變風味。' },
   { en: 'Up / Straight Up', zh: '冰鎮後不加冰', ja: 'アップ', category: '風格', definition: '經搖盪或攪拌冷卻後，過濾掉冰塊倒入冰鎮的雞尾酒杯中。Martini的經典呈現方式。' },
   { en: 'Dirty', zh: '混濁', ja: 'ダーティ', category: '風格', definition: '在Martini中加入橄欖汁（olive brine），使酒液呈現混濁狀。Dirty Martini是最常見的變體。' },
-  { en: 'Perfect', zh: '完美', ja: 'パーフェクト', category: '風格', definition: '使用等量的甜苦艾酒(sweet vermouth)和不甜苦艾酒(dry vermouth)。Perfect Manhattan即用此比例。' },
+  { en: 'Perfect', zh: '完美', ja: 'パーフェクト', category: '風格', definition: '使用等量的甜香艾酒(sweet vermouth)和不甜香艾酒(dry vermouth)。Perfect Manhattan即用此比例。' },
   { en: 'Twist', zh: '加皮', ja: 'ツイスト', category: '風格', definition: '以柑橘皮作為裝飾，扭轉釋放精油。標註「with a twist」表示加檸檬皮裝飾。' },
   { en: 'Sour', zh: '酸味系', ja: 'サワー', category: '風格', definition: '由烈酒、柑橘汁和甜味劑組成的經典調酒結構。Whiskey Sour、Daiquiri都屬此家族。' },
   { en: 'Fizz', zh: '費茲', ja: 'フィズ', category: '風格', definition: 'Sour的延伸，額外加入蘇打水。Gin Fizz是代表作，Ramos Gin Fizz更加入奶油和蛋白。' },
@@ -154,6 +156,56 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
   { en: 'Cask Strength', zh: '桶強', ja: 'カスクストレングス', category: '製程', definition: '直接從桶中取出、未加水稀釋的原酒。通常酒精度在50-65% ABV之間，風味更加濃縮強烈。' },
   { en: 'Single Malt', zh: '單一麥芽', ja: 'シングルモルト', category: '製程', definition: '由單一蒸餾廠使用100%大麥麥芽以壺式蒸餾製成的威士忌。展現蒸餾廠的獨特風格。' },
   { en: 'Solera', zh: '索雷拉系統', ja: 'ソレラ', category: '製程', definition: '源自西班牙的分級陳年系統，年輕酒不斷補入老酒桶中混合。雪莉酒和部分蘭姆酒採用此法。' },
+
+  /* ── 附來源的新增術語 ── */
+  { en: 'Directional Freezing', zh: '定向冷凍', ja: 'ディレクショナルフリージング', category: '技法', definition: '讓水只從一個方向結冰以製作透明冰的方法，由 Camper English 於 2009 年在 Alcademics 發表。最簡單的做法是把硬殼保冷箱裝水、開蓋放進冷凍庫，冰由上往下結，只有最後約 25% 會混濁。', source: { name: 'Alcademics: What is Directional Freezing?', url: 'https://alcademics.com/what-is-directional-freezing/' } },
+  { en: 'Clarified Milk Punch', zh: '澄清牛奶潘趣', ja: 'クラリファイドミルクパンチ', category: '技法', definition: '把酸性調酒倒入牛奶使蛋白凝結，再過濾掉凝乳與懸浮物，得到清澈的酒液。常見比例是牛奶占 20%。牛奶潘趣最早的食譜紀錄出自 1711 年的烹飪書。', source: { name: 'Wikipedia: Milk punch', url: 'https://en.wikipedia.org/wiki/Milk_punch' } },
+  { en: 'Swizzle Stick', zh: '轉攪棒', ja: 'スウィズルスティック', category: '器具', definition: '用來轉攪碎冰調酒的細棒。最初是 18 世紀西印度群島的蘭姆酒莊園以 Quararibea turbinata 樹的分岔枝條製成，馬丁尼克稱為 bois lélé。', source: { name: 'Wikipedia: Swizzle stick', url: 'https://en.wikipedia.org/wiki/Swizzle_stick' } },
+  { en: 'Atomizer', zh: '霧化噴瓶', ja: 'アトマイザー', category: '器具', definition: '把苦艾酒或香艾酒噴成細霧、附著在杯壁或酒面的小噴瓶。用途與杯壁沖洗相同，但用量更少；以 Cocktail Kingdom 的款式為例，每按一下約 0.06ml。', source: { name: 'Difford\'s Guide: Cocktail Kingdom Atomizer', url: 'https://www.diffordsguide.com/bar-equipment-and-barware/248/cocktail-kingdom-atomizer' } },
+  { en: 'Cocktail Glass', zh: '雞尾酒杯', ja: 'カクテルグラス', category: '器具', definition: '倒圓錐形杯身的高腳杯，主要盛裝冰鎮後不加冰的調酒，常與馬丁尼杯互稱。', source: { name: 'Wikipedia: Cocktail glass', url: 'https://en.wikipedia.org/wiki/Cocktail_glass' } },
+  { en: 'Coupe', zh: '碟形香檳杯', ja: 'クープグラス', category: '器具', definition: '淺而寬的高腳杯，與笛型杯並列為最常見的兩種香檳杯，容量約 180–240ml。', source: { name: 'Wikipedia: Champagne glass', url: 'https://en.wikipedia.org/wiki/Champagne_glass' } },
+  { en: 'Champagne Flute', zh: '笛型香檳杯', ja: 'フルートグラス', category: '器具', definition: '杯身細長的高腳杯，容量約 180–200ml。', source: { name: 'Wikipedia: Champagne glass', url: 'https://en.wikipedia.org/wiki/Champagne_glass' } },
+  { en: 'Old Fashioned Glass', zh: '古典杯', ja: 'ロックグラス', category: '器具', definition: '又稱 Rocks 或 Lowball。寬口厚底的矮杯，容量約 180–300ml；厚底讓材料可以直接在杯中搗壓。', source: { name: 'Wikipedia: Old fashioned glass', url: 'https://en.wikipedia.org/wiki/Old_fashioned_glass' } },
+  { en: 'Collins Glass', zh: '柯林斯杯', ja: 'コリンズグラス', category: '器具', definition: '平底直身的高杯，容量約 300–410ml，比高球杯（約 240–350ml）大。', source: { name: 'Wikipedia: Tall glass', url: 'https://en.wikipedia.org/wiki/Tall_glass' } },
+  { en: 'Vermouth', zh: '香艾酒', ja: 'ベルモット', category: '材料', definition: '以草本、根、樹皮與香料調味的加烈葡萄酒，多為 16–18% ABV，現代版本於 18 世紀中後期起源於都靈。名稱來自德文的苦艾（Wermut），但與苦艾酒（Absinthe）是不同的酒。', source: { name: 'Wikipedia: Vermouth', url: 'https://en.wikipedia.org/wiki/Vermouth' } },
+  { en: 'Fortified Wine', zh: '加烈葡萄酒', ja: '酒精強化ワイン', category: '材料', definition: '加入蒸餾酒（多為白蘭地）的葡萄酒，如波特、雪莉、馬德拉、瑪薩拉與香艾酒。加烈最初是為了保存。', source: { name: 'Wikipedia: Fortified wine', url: 'https://en.wikipedia.org/wiki/Fortified_wine' } },
+  { en: 'Sherry', zh: '雪莉酒', ja: 'シェリー', category: '材料', definition: '西班牙赫雷斯一帶以白葡萄釀造的加烈葡萄酒。發酵完成後才加烈，因此多數原本不甜；Fino 與 Manzanilla 加烈到 15.5%，Oloroso 至少 17%。', source: { name: 'Wikipedia: Sherry', url: 'https://en.wikipedia.org/wiki/Sherry' } },
+  { en: 'Quinquina', zh: '金雞納酒', ja: 'キンキナ', category: '材料', definition: '以金雞納樹皮（奎寧的來源）調味的加香葡萄酒，屬於餐前酒，如 Lillet Blanc、Cocchi Americano、Dubonnet、Byrrh。', source: { name: 'Wikipedia: Quinquina', url: 'https://en.wikipedia.org/wiki/Quinquina' } },
+  { en: 'Amaro', zh: '義式苦酒', ja: 'アマーロ', category: '材料', definition: '義大利的苦甜草本利口酒，多在餐後飲用，酒精度約 16–40%。以草本、根、花、樹皮或柑橘皮浸泡，再加焦糖糖漿。沒有正式定義。', source: { name: 'Wikipedia: Amaro (liqueur)', url: 'https://en.wikipedia.org/wiki/Amaro_(liqueur)' } },
+  { en: 'Fernet', zh: '費奈特', ja: 'フェルネット', category: '材料', definition: '苦味強烈的一種 Amaro，通常含沒藥、大黃、洋甘菊、荳蔻、蘆薈與番紅花。阿根廷的消費量占全球 75% 以上，多與可樂混合。', source: { name: 'Wikipedia: Fernet', url: 'https://en.wikipedia.org/wiki/Fernet' } },
+  { en: 'Crème de …', zh: '濃甜利口酒', ja: 'クレーム・ド', category: '材料', definition: '歐盟規定以「Crème de」命名的利口酒每公升至少含 250 克糖，黑醋栗的 Crème de cassis 須超過 400 克。名稱指濃稠口感，不含奶油。', source: { name: 'Regulation (EU) 2019/787, Annex I', url: 'https://www.legislation.gov.uk/eur/2019/787/annex/I' } },
+  { en: 'Triple Sec', zh: '橙味利口酒', ja: 'トリプルセック', category: '材料', definition: '源自法國的柳橙風味利口酒，酒精度通常 20–40%。Margarita、Cosmopolitan 與 Sidecar 都會用到。', source: { name: 'Wikipedia: Triple sec', url: 'https://en.wikipedia.org/wiki/Triple_sec' } },
+  { en: 'Curaçao', zh: '庫拉索酒', ja: 'キュラソー', category: '材料', definition: '以加勒比海庫拉索島的苦橙品種 Laraha 的乾燥果皮調味的利口酒。常見橙色的 Dry Curaçao 與染成藍色的 Blue Curaçao。', source: { name: 'Wikipedia: Curaçao (liqueur)', url: 'https://en.wikipedia.org/wiki/Cura%C3%A7ao_(liqueur)' } },
+  { en: 'Pimento Dram', zh: '多香果利口酒', ja: 'ピメントドラム', category: '材料', definition: '又稱 Allspice Dram。以蘭姆酒浸泡多香果的牙買加利口酒，風味令人聯想到丁香、肉桂與肉豆蔻，1850 年代起就有販售。', source: { name: 'Wikipedia: Pimento dram', url: 'https://en.wikipedia.org/wiki/Pimento_dram' } },
+  { en: 'Old Tom Gin', zh: '老湯姆琴酒', ja: 'オールドトムジン', category: '材料', definition: '18 世紀英格蘭流行的琴酒，比倫敦干琴酒稍甜、比荷蘭的 Jenever 稍乾，因此被稱為「失落的環節」。近年隨精釀調酒運動復甦。', source: { name: 'Wikipedia: Old Tom gin', url: 'https://en.wikipedia.org/wiki/Old_Tom_gin' } },
+  { en: 'London Dry Gin', zh: '倫敦干琴酒', ja: 'ロンドンドライジン', category: '材料', definition: '歐盟規定 London gin 的風味只能來自與天然植物原料一起蒸餾，不得染色，每公升含糖不超過 0.1 克，最低 37.5%。這是製法規範，不限定在倫敦生產。', source: { name: 'Regulation (EU) 2019/787, Annex I', url: 'https://www.legislation.gov.uk/eur/2019/787/annex/I' } },
+  { en: 'Jenever', zh: '荷蘭琴酒', ja: 'ジュネヴァ', category: '材料', definition: '荷蘭、比利時及鄰近法、德地區的杜松子風味傳統烈酒，最初以蒸餾麥芽酒（moutwijn）製成。傳入英國後演變為現代琴酒，名稱受歐盟原產地保護。', source: { name: 'Wikipedia: Jenever', url: 'https://en.wikipedia.org/wiki/Jenever' } },
+  { en: 'Rhum Agricole', zh: '農業蘭姆酒', ja: 'アグリコールラム', category: '材料', definition: '以新鮮甘蔗汁而非糖蜜製成的蘭姆酒，多產自海地、馬丁尼克與瓜地洛普。「AOC Martinique Rhum Agricole」是馬丁尼克專屬的法定產區名稱。', source: { name: 'Wikipedia: Rhum agricole', url: 'https://en.wikipedia.org/wiki/Rhum_agricole' } },
+  { en: 'Sotol', zh: '索托爾', ja: 'ソトル', category: '材料', definition: '以奇瓦瓦沙漠的 Dasylirion 屬植物製成的墨西哥烈酒。2002 年取得法定產區名稱，只能在奇瓦瓦、科阿韋拉與杜蘭戈三州生產。', source: { name: 'Wikipedia: Sotol', url: 'https://en.wikipedia.org/wiki/Sotol' } },
+  { en: 'Raicilla', zh: '萊西亞', ja: 'ライシージャ', category: '材料', definition: '墨西哥哈利斯科州西南部的龍舌蘭屬烈酒，約有 300 年歷史，受原產地名稱保護。名稱意為「小根」。', source: { name: 'Wikipedia: Raicilla', url: 'https://en.wikipedia.org/wiki/Raicilla' } },
+  { en: 'Citric Acid', zh: '檸檬酸', ja: 'クエン酸', category: '材料', definition: '檸檬與萊姆的主要酸味來源，1784 年由化學家 Scheele 從檸檬汁中結晶分離。粉末狀的檸檬酸可用來調整酸度與製作超級果汁。', source: { name: 'Wikipedia: Citric acid', url: 'https://en.wikipedia.org/wiki/Citric_acid' } },
+  { en: 'Malic Acid', zh: '蘋果酸', ja: 'リンゴ酸', category: '材料', definition: '帶來水果酸味的有機酸，也是食品添加物，1785 年首次從蘋果汁中分離，名稱來自拉丁文的「蘋果」。與檸檬酸一起用於超級果汁。', source: { name: 'Wikipedia: Malic acid', url: 'https://en.wikipedia.org/wiki/Malic_acid' } },
+  { en: 'Super Juice', zh: '超級果汁', ja: 'スーパージュース', category: '材料', definition: '美國路易維爾調酒師 Nickle Morris 研發的柑橘汁替代品：以檸檬酸與蘋果酸萃取果皮精油，再加水與原本的果汁攪打過濾。冷藏約可放 1–2 週，產量比直接榨汁多好幾倍。', source: { name: 'VinePair: Super Juice', url: 'https://vinepair.com/articles/what-is-super-juice-citrus/' } },
+  { en: 'Oleo Citrate', zh: '酸萃柑橘油', ja: 'オレオシトレート', category: '材料', definition: '柑橘皮與酸粉混合靜置後釋出的精油漿，是超級果汁的基底。概念類似 Oleo Saccharum，但以酸取代糖。', source: { name: 'Punch: Super Juice', url: 'https://punchdrink.com/articles/super-juice-lime-daiquiri-recipe/' } },
+  { en: 'No Age Statement (NAS)', zh: '無年份標示', ja: 'ノンエイジ', category: '計量', definition: '酒標上沒有標示年份的威士忌。以蘇格蘭威士忌來說，唯一的保證是瓶中所有酒液都至少陳年三年。', source: { name: 'Wikipedia: Scotch whisky', url: 'https://en.wikipedia.org/wiki/Scotch_whisky' } },
+  { en: 'Louche', zh: '乳化濁變', ja: 'ウゾ効果', category: '品飲', definition: '又稱 Ouzo effect。茴香類烈酒（苦艾酒、Ouzo、Pastis 等）加水後，原本溶於酒精的茴香腦析出成微小油滴，散射光線而變成乳白色。', source: { name: 'Wikipedia: Ouzo effect', url: 'https://en.wikipedia.org/wiki/Ouzo_effect' } },
+  { en: 'Apéritif', zh: '餐前酒', ja: 'アペリティフ', category: '風格', definition: '餐前飲用以開胃的酒，通常不甜，如香艾酒、香檳、Fino 雪莉。字源是拉丁文的「打開」。', source: { name: 'Wikipedia: Apéritif and digestif', url: 'https://en.wikipedia.org/wiki/Ap%C3%A9ritif_and_digestif' } },
+  { en: 'Digestif', zh: '餐後酒', ja: 'ディジェスティフ', category: '風格', definition: '餐後飲用的酒，義大利的 Amaro 與格拉帕都常在此時飲用。', source: { name: 'Wikipedia: Apéritif and digestif', url: 'https://en.wikipedia.org/wiki/Ap%C3%A9ritif_and_digestif' } },
+  { en: 'Crusta', zh: '克拉斯塔', ja: 'クラスタ', category: '風格', definition: '得名於杯緣的一圈糖霜，由紐奧良調酒師 Joseph Santini 創作，Jerry Thomas 於 1862 年首次刊載配方。', source: { name: 'Wikipedia: Brandy crusta', url: 'https://en.wikipedia.org/wiki/Brandy_crusta' } },
+  { en: 'Michelada', zh: '米切拉達', ja: 'ミチェラーダ', category: '風格', definition: '墨西哥的啤酒調酒，以啤酒、萊姆汁、醬料、香料與辣椒調製，盛在冰鎮並沾鹽的杯中。', source: { name: 'Wikipedia: Michelada', url: 'https://en.wikipedia.org/wiki/Michelada' } },
+  { en: 'Batida', zh: '巴蒂達', ja: 'バチーダ', category: '風格', definition: '以卡莎薩、果汁或椰奶與糖調製的巴西調酒，加冰搖盪或攪打。名稱在葡萄牙文中意為「搖過的」。', source: { name: 'Wikipedia: Batida', url: 'https://en.wikipedia.org/wiki/Batida' } },
+  { en: 'Bottled in Bond', zh: '保稅裝瓶', ja: 'ボトルド・イン・ボンド', category: '製程', definition: '美國 1897 年法案訂立的標示：由單一酒廠在同一蒸餾季完成，在政府監管下陳年至少四年，並以 100 proof（50% ABV）裝瓶。', source: { name: 'Wikipedia: Bottled in bond', url: 'https://en.wikipedia.org/wiki/Bottled_in_bond' } },
+  { en: 'Sour Mash', zh: '酸醪', ja: 'サワーマッシュ', category: '製程', definition: '把前一批發酵後的醪液加入新的糖化醪，調整酸度並抑制雜菌。Jim Beam 與 Jack Daniel\'s 都採用此法。', source: { name: 'Wikipedia: Sour mash', url: 'https://en.wikipedia.org/wiki/Sour_mash' } },
+  { en: 'Small Batch', zh: '小批次', ja: 'スモールバッチ', category: '製程', definition: '以相對少量的精選酒桶調和而成的威士忌。美國聯邦法規沒有定義這個詞，實際數量由酒廠自行決定。', source: { name: 'Wikipedia: Small batch whiskey', url: 'https://en.wikipedia.org/wiki/Small_batch_whiskey' } },
+  { en: 'Single Pot Still', zh: '單一壺式蒸餾', ja: 'シングルポットスチル', category: '製程', definition: '愛爾蘭威士忌的一種：由單一蒸餾廠以發芽與未發芽大麥混合，在壺式蒸餾器中蒸餾，兩種大麥各至少占 30%。起源於規避 1785 年開徵的麥芽稅。', source: { name: 'Wikipedia: Single pot still whiskey', url: 'https://en.wikipedia.org/wiki/Single_pot_still_whiskey' } },
+  { en: 'Reposado', zh: '短陳（龍舌蘭）', ja: 'レポサド', category: '製程', definition: '在橡木桶中陳年至少兩個月的 Tequila，西班牙文意為「休息過的」。', source: { name: 'Wikipedia: Tequila', url: 'https://en.wikipedia.org/wiki/Tequila' } },
+  { en: 'Añejo', zh: '陳年（龍舌蘭）', ja: 'アネホ', category: '製程', definition: '在橡木桶中陳年至少一年的 Tequila；陳年滿三年的稱為 Extra Añejo，是 2006 年起新增的等級。', source: { name: 'Wikipedia: Tequila', url: 'https://en.wikipedia.org/wiki/Tequila' } },
+  { en: 'Flor', zh: '酒花（雪莉）', ja: 'フロール', category: '製程', definition: '雪莉酒表面自然形成的酵母膜，能隔絕氧氣並帶來新鮮麵包般的風味。酒桶只裝到約六分之五滿，好讓它生長；Fino 與 Manzanilla 全程在酒花下熟成。', source: { name: 'Wikipedia: Flor', url: 'https://en.wikipedia.org/wiki/Flor' } },
+  { en: 'Dunder', zh: '蒸餾殘液', ja: 'ダンダー', category: '製程', definition: '蘭姆酒蒸餾後留在蒸餾器中的液體，加進下一批發酵液可降低 pH 並提供酵母養分，是牙買加蘭姆酒的傳統風味來源，作用類似波本的酸醪。', source: { name: 'Wikipedia: Dunder', url: 'https://en.wikipedia.org/wiki/Dunder' } },
+  { en: 'Kōji', zh: '麴', ja: '麹', category: '製程', definition: '以 Aspergillus oryzae 等黴菌培養在米、大麥上製成，能把澱粉分解為糖，用於清酒、燒酎、醬油與味噌。沖繩泡盛使用黑麴。', source: { name: 'Wikipedia: Aspergillus oryzae', url: 'https://en.wikipedia.org/wiki/Aspergillus_oryzae' } },
+  { en: 'Qū', zh: '酒麴', ja: '麹子', category: '製程', definition: '釀造中國白酒的發酵劑，多以小麥或米製成，能讓糖化與發酵同時進行，並以固態方式發酵。', source: { name: 'Wikipedia: Baijiu', url: 'https://en.wikipedia.org/wiki/Baijiu' } },
+  { en: 'Pomace', zh: '果渣', ja: '搾りかす', category: '製程', definition: '葡萄、橄欖或其他水果榨汁後剩下的果皮、果肉、籽與梗。葡萄果渣可蒸餾成格拉帕、Orujo 等果渣白蘭地。', source: { name: 'Wikipedia: Pomace', url: 'https://en.wikipedia.org/wiki/Pomace' } },
+  { en: 'Phylloxera', zh: '根瘤蚜蟲', ja: 'フィロキセラ', category: '製程', definition: '吸食葡萄根部與葉片汁液的微小昆蟲。19 世紀末的疫情摧毀了歐洲（尤其是法國）大部分的釀酒葡萄園。', source: { name: 'Wikipedia: Phylloxera', url: 'https://en.wikipedia.org/wiki/Phylloxera' } },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -229,7 +281,7 @@ export default function GlossaryPage() {
           Cocktail Glossary
         </p>
         <p className="text-text-secondary text-sm max-w-2xl mx-auto">
-          從 ABV 到 Zest——收錄 100+ 調酒專業術語的完整中英日對照辭典
+          從 Absinthe 到 Whip Shake——收錄 {GLOSSARY_TERMS.length} 個調酒術語，中英日三語對照
         </p>
         <div className="divider-amber mt-8 mb-2" />
       </section>
@@ -360,6 +412,7 @@ export default function GlossaryPage() {
                     <p className="text-text-secondary text-sm leading-relaxed">
                       {t.definition}
                     </p>
+                    {t.source && <SourceLinks sources={[t.source]} className="mt-2" />}
                   </div>
                 ))}
               </div>
