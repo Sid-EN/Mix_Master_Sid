@@ -9,31 +9,32 @@ import TasteStatistics from '@/components/TasteStatistics'
 import { resetRecipeData } from '@/lib/recipeData'
 
 /**
- * 後端 /api/v1/recipes 的回應形狀：materials 已解析出名稱，
- * 外層為 { items: [...] }。形狀不符時元件會收到空清單，
- * 測試就會在「沒有紀錄」的分支通過，等於什麼都沒驗到。
+ * recipe-data.json 的形狀（scripts/build-search-index.mjs）。
+ * 形狀不符時元件會收到空清單，測試就會在「沒有紀錄」的分支通過，
+ * 等於什麼都沒驗到。
  */
-const API_RESPONSE = {
-  items: [
+const RECIPE_DATA = {
+  recipes: [
     {
       id: 'sour', slug: 'sour', nameZh: '酸酒', method: 'shake', tags: ['sour'],
       ingredients: [
-        { slug: 'rum', amount: 2, unit: 'oz', name: 'Rum', nameZh: '蘭姆酒' },
-        { slug: 'lime', amount: 1, unit: 'oz', name: 'Lime Juice', nameZh: '萊姆汁' },
+        { slug: 'rum', amount: 2, unit: 'oz' },
+        { slug: 'lime', amount: 1, unit: 'oz' },
       ],
       flavorProfile: { acid: 0.9, sweet: 0.5, bitter: 0.05, punch: 0.5 },
     },
     {
       id: 'bitter', slug: 'bitter', nameZh: '苦酒', method: 'stir', tags: ['bitter'],
-      ingredients: [{ slug: 'gin', amount: 2, unit: 'oz', name: 'Gin', nameZh: '琴酒' }],
+      ingredients: [{ slug: 'gin', amount: 2, unit: 'oz' }],
       flavorProfile: { acid: 0.1, sweet: 0.3, bitter: 0.9, punch: 0.7 },
     },
   ],
+  ingredientNames: { rum: '蘭姆酒', lime: '萊姆汁', gin: '琴酒' },
 }
 
 function mockData(ok = true) {
   global.fetch = jest.fn().mockResolvedValue({
-    ok, status: ok ? 200 : 500, json: async () => API_RESPONSE,
+    ok, status: ok ? 200 : 500, json: async () => RECIPE_DATA,
   }) as unknown as typeof fetch
 }
 

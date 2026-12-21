@@ -2,12 +2,8 @@
  * 材料目錄
  *
  * 「我的酒櫃」需要分類、酒精度、顏色與風味標籤才能列出可調的配方。
- * 完整版向後端取（一併包含使用者自建的材料）；靜態版沒有伺服器，
- * 改讀建置期產生的精簡檔——先前這一頁在靜態版整頁停在
- * 「無法載入資料庫」，功能等於不存在。
+ * 讀取建置期產生的精簡檔；不經後端的理由見 recipeCache.ts。
  */
-import { clientUrl } from './api'
-import { IS_STATIC } from './staticMode'
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
@@ -29,11 +25,7 @@ let pending: Promise<IngredientRecord[]> | null = null
 /** 載入一次後於同一次瀏覽期間共用 */
 export function loadIngredients(): Promise<IngredientRecord[]> {
   if (!pending) {
-    const source = IS_STATIC
-      ? `${BASE_PATH}/ingredients.json`
-      : clientUrl('/api/v1/ingredients?limit=500')
-
-    pending = fetch(source)
+    pending = fetch(`${BASE_PATH}/ingredients.json`)
       .then(res => {
         if (!res.ok) throw new Error(`材料載入失敗：${res.status}`)
         return res.json()

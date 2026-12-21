@@ -1,9 +1,9 @@
 /**
  * 材料目錄載入
  *
- * 「我的酒櫃」原本寫死呼叫 /api/v1/ingredients。靜態版（GitHub Pages）
- * 沒有後端可回應，整頁只剩「無法載入資料庫」——酒櫃、可調配方、
- * 缺料清單全部消失，而本機與 CI 都跑得起後端，兩邊都測不出來。
+ * 「我的酒櫃」原本呼叫 /api/v1/ingredients。GitHub Pages 沒有後端，
+ * 完整版的後端則可能休眠，整頁只剩「無法載入資料庫」——
+ * 而本機與 CI 都跑得起後端，兩邊都測不出來。
  */
 import { loadIngredients, resetIngredients } from '@/lib/ingredientData'
 
@@ -57,10 +57,9 @@ describe('loadIngredients', () => {
     await expect(loadIngredients()).resolves.toHaveLength(1)
   })
 
-  it('完整版走後端端點', async () => {
+  it('不依賴後端', async () => {
     global.fetch = mockFetch(RAW)
     await loadIngredients()
-    expect(global.fetch).toHaveBeenCalledWith(
-      expect.stringContaining('/api/v1/ingredients'))
+    expect(global.fetch).toHaveBeenCalledWith('/ingredients.json')
   })
 })

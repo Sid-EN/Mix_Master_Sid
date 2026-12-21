@@ -1,12 +1,10 @@
 /**
  * 統一搜尋的呼叫端
  *
- * 完整版打後端 /api/v1/search；靜態版（GitHub Pages）沒有後端，
- * 改在瀏覽器端以同一套規則（lib/fuzzy.ts）比對預先產生的索引。
- * 兩條路徑回傳同樣的形狀，呼叫端不需要知道自己在哪個版本。
+ * 在瀏覽器端以與後端相同的規則（lib/fuzzy.ts）比對預先產生的索引，
+ * 不經 /api/v1/search：GitHub Pages 沒有後端，完整版的後端則可能正在休眠。
  */
 import { Candidate, normalise, queryTerms } from './fuzzy'
-import { IS_STATIC } from './staticMode'
 
 export interface SearchItem {
   source: 'cocktail' | 'prep'
@@ -81,7 +79,7 @@ function rank(a: SearchItem, b: SearchItem): number {
   return an < bn ? -1 : an > bn ? 1 : 0
 }
 
-async function searchStatic(q: string, limit: number): Promise<SearchResponse> {
+export async function searchAll(q: string, limit = 10): Promise<SearchResponse> {
   const terms = queryTerms(q)
   const phrase = normalise(q)
   if (terms.length === 0) return { total: 0, items: [], query: q }
@@ -99,17 +97,4 @@ async function searchStatic(q: string, limit: number): Promise<SearchResponse> {
   }
   items.sort(rank)
   return { total: items.length, items: items.slice(0, limit), query: q }
-}
-
-async function searchApi(q: string, limit: number): Promise<SearchResponse> {
-  const res = await fetch(
-    `/api/v1/search?q=${encodeURIComponent(q)}&type=all&limit=${limit}`,
-  )
-  if (!res.ok) throw new Error(`搜尋失敗：${res.status}`)
-  return res.json()
-}
-
-export function searchAll(q: string, limit = 10): Promise<SearchResponse> {
-  if (!q.trim()) return Promise.resolve({ total: 0, items: [], query: q })
-  return IS_STATIC ? searchStatic(q, limit) : searchApi(q, limit)
 }

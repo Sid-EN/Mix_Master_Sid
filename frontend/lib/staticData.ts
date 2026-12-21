@@ -1,13 +1,16 @@
 /**
  * 建置期直接讀取的靜態資料
  *
- * 靜態匯出時沒有後端可呼叫，改由 repo 內的 JSON 取得。
+ * 經典配方、備料與知識庫都是 repo 內的 JSON，後端只是原樣轉發，
+ * 因此兩種版本的頁面都由此取得，不需要後端在線。
  * 資料由 scripts/prepare-static-data.mjs 於建置前複製至 frontend/data/。
  */
 import classicRecipes from '@/data/classic_recipes.json'
 import recipeTranslations from '@/data/recipe_translations.json'
 import ingredients from '@/data/ingredients.json'
 import prepRecipes from '@/data/prep_recipes.json'
+import spiritsKnowledge from '@/data/spirits_knowledge.json'
+import wineKnowledge from '@/data/wine_knowledge.json'
 
 const ingredientIndex: Record<string, any> = Object.fromEntries(
   (ingredients as any[]).map(i => [i.id, i]),
@@ -73,4 +76,23 @@ export function getPrepRecipe(slug: string) {
 
 export function getIngredients() {
   return ingredients as any[]
+}
+
+/** 各備料分類的數量，與後端 /api/v1/prep/categories 一致 */
+export function getPrepCategories(): { category: string; count: number }[] {
+  const counts = new Map<string, number>()
+  for (const { category } of prepRecipes as any[]) {
+    counts.set(category, (counts.get(category) ?? 0) + 1)
+  }
+  return [...counts]
+    .map(([category, count]) => ({ category, count }))
+    .sort((a, b) => (a.category < b.category ? -1 : 1))
+}
+
+export function getWineKnowledge() {
+  return wineKnowledge as any
+}
+
+export function getSpiritsKnowledge() {
+  return spiritsKnowledge as any
 }

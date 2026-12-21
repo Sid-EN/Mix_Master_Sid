@@ -55,7 +55,7 @@ if [ -n "$PIDS" ]; then
 fi
 
 cd "$PROJECT_DIR/frontend"
-nohup npx next dev -H 0.0.0.0 -p 6880 > /tmp/mixmaster-frontend.log 2>&1 &
+nohup npm run dev -- -H 0.0.0.0 -p 6880 > /tmp/mixmaster-frontend.log 2>&1 &
 FRONT_PID=$!
 echo "  前端 PID: $FRONT_PID"
 

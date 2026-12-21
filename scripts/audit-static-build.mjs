@@ -85,8 +85,11 @@ for (const path of PAGES) {
   /*
     只認明確的載入失敗字樣。⚠ 這個符號在學院頁面是安全警語，
     先前一律當成錯誤會淹沒真正的問題。
+
+    「此章節尚無資料」也算：葡萄酒與烈酒百科曾在取不到後端資料時
+    安靜地退回這句話，兩頁在線上一直是空的而檢查全數通過。
   */
-  const FAILURE = /載入失敗|無法載入|讀取失敗|取得失敗|請稍後再試/
+  const FAILURE = /載入失敗|無法載入|讀取失敗|取得失敗|請稍後再試|此章節尚無資料/
   if (!state.hasNotice && FAILURE.test(state.text)) {
     const line = state.text.split('\n').find(l => FAILURE.test(l))
     problems.push(`畫面停在錯誤訊息：「${line?.trim().slice(0, 40)}」`)

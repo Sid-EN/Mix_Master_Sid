@@ -9,19 +9,17 @@
  * 快取存於模組層級：同一次頁面載入內共用，重新整理後自然失效——
  * 配方屬靜態內容，不需要更積極的失效策略。
  */
-import { clientUrl } from './api'
-import { IS_STATIC } from './staticMode'
 
 /** 靜態資源在 GitHub Pages 上位於 /<repo> 之下 */
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
 /**
- * 靜態版沒有後端可呼叫，改讀建置期產生的摘要檔
- * （frontend/scripts/build-search-index.mjs）。
+ * 建置期產生的摘要檔（frontend/scripts/build-search-index.mjs）。
+ *
+ * 兩種版本都讀檔案而不呼叫後端：內容相同，而免費方案的後端閒置後會休眠，
+ * 喚醒約需一分鐘，不該讓首頁跟著等。
  */
-const SOURCE = IS_STATIC
-  ? `${BASE_PATH}/recipes-summary.json`
-  : clientUrl('/api/v1/recipes?limit=500&fields=summary')
+const SOURCE = `${BASE_PATH}/recipes-summary.json`
 
 let pending: Promise<any[]> | null = null
 let cached: any[] | null = null

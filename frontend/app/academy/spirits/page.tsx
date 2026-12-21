@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import SpiritTabs from './SpiritTabs'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
+import { getSpiritsKnowledge } from '../../../lib/staticData'
 import AcademyTracker from '../../../components/AcademyTracker'
 
 /* ── Types (matching spirits_knowledge.json) ─────────────── */
@@ -424,19 +424,8 @@ function CocktailFamiliesSection({ families }: { families?: CocktailFamily[] }) 
 
 /* ── Page (Server Component) ────────────────────────────── */
 
-export default async function SpiritsPage() {
-  let data: SpiritsData = {}
-
-  try {
-    const res = await fetchWithTimeout(serverUrl('/api/v1/knowledge/spirits'), CONTENT_TIMEOUT_MS, {
-      cache: 'no-store',
-    })
-    if (res.ok) {
-      data = await res.json()
-    }
-  } catch {
-    // API unavailable — render with empty data
-  }
+export default function SpiritsPage() {
+  const data: SpiritsData = getSpiritsKnowledge()
 
   const spirits = data.spirits ?? []
   const distillation = data.distillation

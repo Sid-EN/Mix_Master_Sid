@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import WineTabs from './WineTabs'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
+import { getWineKnowledge } from '../../../lib/staticData'
 import AcademyTracker from '../../../components/AcademyTracker'
 
 /* ── Types ──────────────────────────────────────────────── */
@@ -696,19 +696,8 @@ function Empty() {
 }
 
 /* ── Page (Server Component) ────────────────────────────── */
-export default async function WinePage() {
-  let data: WineData = {}
-
-  try {
-    const res = await fetchWithTimeout(serverUrl('/api/v1/knowledge/wine'), CONTENT_TIMEOUT_MS, {
-      cache: 'no-store',
-    })
-    if (res.ok) {
-      data = await res.json()
-    }
-  } catch {
-    // API unavailable — render with empty data
-  }
+export default function WinePage() {
+  const data: WineData = getWineKnowledge()
 
   const panels: Record<string, React.ReactNode> = {
     winemaking: <WinemakingSection data={data.winemaking} />,

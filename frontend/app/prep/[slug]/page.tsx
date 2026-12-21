@@ -1,8 +1,6 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
-import { IS_STATIC } from '../../../lib/staticMode'
-import { getPrepRecipe as getStaticPrep, getPrepRecipes } from '../../../lib/staticData'
+import { getPrepRecipe, getPrepRecipes } from '../../../lib/staticData'
 import { pageMetadata, summarise } from '../../../lib/seo'
 import type { Metadata } from 'next'
 
@@ -22,33 +20,9 @@ const CATEGORY_COLOR: Record<string, string> = {
   garnish: '#2ECC71',
 }
 
-/**
- * 一般部署時本頁必須是動態的。
- *
- * 這個路由匯出了 generateStaticParams，Next 因此預設視為靜態頁；
- * 但非靜態模式下頁面以 cache: 'no-store' 取資料，渲染時會從靜態轉為動態，
- * Next 16 對此直接回 500（Page changed from static to dynamic at runtime）。
- * 症狀只在乾淨建置時出現——本機殘留的 .next 會用舊的預產生頁面掩蓋問題。
- *
- * 靜態匯出時不能有 force-dynamic，且路由設定必須是字面字串、無法用條件式，
- * 因此改由 scripts/toggle-dynamic-routes.mjs 於匯出前後替換這一行。
- */
-export const dynamic = 'force-dynamic'
-
+/** 建置時預先產生全部備料的頁面；不經後端的理由見 recipes/[slug]。 */
 export async function generateStaticParams() {
-  if (!IS_STATIC) return []
   return getPrepRecipes().map(r => ({ slug: r.slug ?? r.id }))
-}
-
-async function getPrepRecipe(slug: string) {
-  if (IS_STATIC) return getStaticPrep(slug)
-  try {
-    const res = await fetchWithTimeout(serverUrl(`/api/v1/prep/${slug}`), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    if (!res.ok) return null
-    return await res.json()
-  } catch {
-    return null
-  }
 }
 
 /** 每項備料各自的標題與描述；父層 layout 的「備料庫」太籠統。 */
@@ -56,7 +30,7 @@ export async function generateMetadata(
   { params }: { params: Promise<{ slug: string }> },
 ): Promise<Metadata> {
   const { slug } = await params
-  const r = await getPrepRecipe(slug)
+  const r = getPrepRecipe(slug)
   if (!r) return pageMetadata({ title: '找不到備料', path: `/prep/${slug}` })
 
   const nameZh = r.nameZh || r.name_zh || r.name || '備料'
@@ -88,7 +62,7 @@ function slugToDisplay(slug: string) {
 
 export default async function PrepDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const r = await getPrepRecipe(slug)
+  const r = getPrepRecipe(slug)
   if (!r) notFound()
 
   const nameZh = r.nameZh || r.name_zh || r.name || '未知備料'

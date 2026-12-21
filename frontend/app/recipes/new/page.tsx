@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { clientUrl } from '@/lib/api'
+import { loadIngredients } from '@/lib/ingredientData'
 import { useAuth } from '@/components/AuthContext'
 import { userMessage } from '@/lib/errorMessage'
 
@@ -52,9 +53,8 @@ function NewRecipePageInner() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch(clientUrl('/api/v1/ingredients?limit=500'))
-      .then(r => r.json())
-      .then(d => setCatalog(d.items ?? []))
+    loadIngredients()
+      .then(setCatalog)
       .catch(() => setError('材料清單載入失敗'))
   }, [])
 

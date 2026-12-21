@@ -46,7 +46,7 @@ describe('fetchRecipes', () => {
   it('只取摘要欄位以縮小傳輸量', async () => {
     global.fetch = mockFetch([])
     await fetchRecipes()
-    expect(String((global.fetch as jest.Mock).mock.calls[0][0])).toContain('fields=summary')
+    expect(global.fetch).toHaveBeenCalledWith('/recipes-summary.json')
   })
 
   it('失敗後可重試而非永久卡住', async () => {

@@ -94,7 +94,7 @@ function BatchCalculator() {
     setSearch('')
     setResult(null)
 
-    const endpoint = mode === 'cocktail' ? `${API}/recipes` : `${API}/prep`
+    const endpoint = mode === 'cocktail' ? `${API}/recipes?limit=500` : `${API}/prep?limit=100`
     fetch(endpoint, { cache: 'no-store' })
       .then(r => { if (!r.ok) throw new Error('載入失敗'); return r.json() })
       .then(data => {

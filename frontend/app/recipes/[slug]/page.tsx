@@ -1,7 +1,5 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
-import { IS_STATIC } from '../../../lib/staticMode'
 import { getClassicRecipe, getClassicRecipes } from '../../../lib/staticData'
 import RecipeActions from './RecipeActions'
 import RecipeTracker from '../../../components/RecipeTracker'
@@ -34,22 +32,13 @@ const BAR_COLORS: Record<string, string> = {
   floral:  '#DDA0DD',
 }
 
-/** 靜態匯出時預先產生全部經典配方的頁面。 */
 /**
- * 一般部署時本頁必須是動態的。
+ * 建置時預先產生全部經典配方的頁面。
  *
- * 這個路由匯出了 generateStaticParams，Next 因此預設視為靜態頁；
- * 但非靜態模式下頁面以 cache: 'no-store' 取資料，渲染時會從靜態轉為動態，
- * Next 16 對此直接回 500（Page changed from static to dynamic at runtime）。
- * 症狀只在乾淨建置時出現——本機殘留的 .next 會用舊的預產生頁面掩蓋問題。
- *
- * 靜態匯出時不能有 force-dynamic，且路由設定必須是字面字串、無法用條件式，
- * 因此改由 scripts/toggle-dynamic-routes.mjs 於匯出前後替換這一行。
+ * 不向後端取：免費方案的後端休眠後要約一分鐘才醒，逾時會讓每道配方都變成 404。
+ * 使用者自建的配方不在此路由，由 /recipes/mine 與 /shared/[token] 提供。
  */
-export const dynamic = 'force-dynamic'
-
 export async function generateStaticParams() {
-  if (!IS_STATIC) return []
   return getClassicRecipes().map(r => ({ slug: r.slug ?? r.id }))
 }
 
@@ -63,7 +52,7 @@ export async function generateMetadata(
   { params }: { params: Promise<{ slug: string }> },
 ): Promise<Metadata> {
   const { slug } = await params
-  const r = await getRecipe(slug)
+  const r = getClassicRecipe(slug)
   if (!r) return pageMetadata({ title: '找不到配方', path: `/recipes/${slug}` })
 
   const nameZh = r.nameZh || r.name_zh || r.name || '調酒配方'
@@ -79,18 +68,6 @@ export async function generateMetadata(
   })
 }
 
-async function getRecipe(slug: string) {
-  // 靜態版沒有後端；經典配方本就在 repo 內，直接讀取即可
-  if (IS_STATIC) return getClassicRecipe(slug)
-  try {
-    const res = await fetchWithTimeout(serverUrl(`/api/v1/recipes/${slug}`), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    if (!res.ok) return null
-    return await res.json()
-  } catch {
-    return null
-  }
-}
-
 function Stars({ count }: { count: number }) {
   const n = Math.min(Math.max(Math.round(count), 0), 5)
   return (
@@ -102,7 +79,7 @@ function Stars({ count }: { count: number }) {
 
 export default async function RecipeDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const r = await getRecipe(slug)
+  const r = getClassicRecipe(slug)
   if (!r) notFound()
 
   const nameZh = r.nameZh || r.name_zh || r.name || '未知配方'

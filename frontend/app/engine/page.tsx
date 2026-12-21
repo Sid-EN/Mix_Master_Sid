@@ -4,6 +4,7 @@ import StaticModeNotice from '@/components/StaticModeNotice'
 import { IS_STATIC } from '@/lib/staticMode'
 import Link from 'next/link'
 import { clientUrl } from '@/lib/api'
+import { loadIngredients } from '@/lib/ingredientData'
 import { useState, useRef, useEffect } from 'react'
 import {
   RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis,
@@ -52,17 +53,15 @@ function EnginePageInner() {
   const [error, setError]             = useState('')
   const resultRef                     = useRef<HTMLDivElement>(null)
 
-  /* Fetch ingredients from API on mount */
+  /* Load the ingredient catalogue on mount */
   useEffect(() => {
     async function fetchIngredients() {
       try {
-        const res = await fetch(clientUrl('/api/v1/ingredients?limit=500'))
-        const data = await res.json()
-        const items: Ingredient[] = (data.items || []).map((i: any) => ({
-          id: i.id || i.slug,
-          label: i.nameZh || i.name || i.nameEn || i.id,
-          sub: i.abv ? `${i.name || i.nameEn || ''} ${i.abv}%` : (i.name || i.nameEn || ''),
-          cat: i.category || 'other',
+        const items: Ingredient[] = (await loadIngredients()).map(i => ({
+          id: i.id,
+          label: i.nameZh || i.id,
+          sub: i.abv ? `${i.name} ${i.abv}%` : i.name,
+          cat: i.category,
         }))
         setIngredients(items)
 

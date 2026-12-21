@@ -1,22 +1,9 @@
 import Link from 'next/link'
 import RecipeListClient from '../RecipeListClient'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/api'
-import { IS_STATIC } from '../../../lib/staticMode'
 import { getClassicRecipes } from '../../../lib/staticData'
 
-async function getRecipes() {
-  if (IS_STATIC) return getClassicRecipes()
-  try {
-    const res = await fetchWithTimeout(serverUrl('/api/v1/recipes?limit=500&fields=summary'), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    const data = await res.json()
-    return data.items || []
-  } catch {
-    return []
-  }
-}
-
-export default async function RecipesPage() {
-  const recipes = await getRecipes()
+export default function RecipesPage() {
+  const recipes = getClassicRecipes()
 
   return (
     <main className="min-h-screen px-6 py-12 max-w-6xl mx-auto">

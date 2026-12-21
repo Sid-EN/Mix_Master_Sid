@@ -1,32 +1,10 @@
 import Link from 'next/link'
 import PrepListClient from './PrepListClient'
-import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../lib/api'
-import { IS_STATIC } from '../../lib/staticMode'
-import { getPrepRecipes as getStaticPreps } from '../../lib/staticData'
+import { getPrepCategories, getPrepRecipes } from '../../lib/staticData'
 
-async function getPrepRecipes() {
-  if (IS_STATIC) return getStaticPreps()
-  try {
-    const res = await fetchWithTimeout(serverUrl('/api/v1/prep?limit=100'), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    const data = await res.json()
-    return data.items || []
-  } catch {
-    return []
-  }
-}
-
-async function getCategories() {
-  try {
-    const res = await fetchWithTimeout(serverUrl('/api/v1/prep/categories'), CONTENT_TIMEOUT_MS, { cache: 'no-store' })
-    const data = await res.json()
-    return data.categories || []
-  } catch {
-    return []
-  }
-}
-
-export default async function PrepPage() {
-  const [recipes, categories] = await Promise.all([getPrepRecipes(), getCategories()])
+export default function PrepPage() {
+  const recipes = getPrepRecipes()
+  const categories = getPrepCategories()
 
   return (
     <main className="min-h-screen px-6 py-12 max-w-6xl mx-auto">
