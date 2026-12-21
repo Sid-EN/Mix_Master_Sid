@@ -4,7 +4,14 @@
 配方屬於帳號：僅擁有者可讀寫。先前以 JSON 檔儲存且無擁有者概念，
 任何未登入者都能刪改他人的配方。
 """
+import json
+from pathlib import Path
+
 import pytest
+
+CLASSICS = json.loads(
+    (Path(__file__).parents[2] / "backend" / "data" / "classic_recipes.json").read_text(encoding="utf-8")
+)
 
 VALID = {
     "nameZh": "測試特調",
@@ -179,7 +186,7 @@ class TestSharing:
 class TestClassicsUnaffected:
     def test_classic_list_still_available(self, auth_client):
         items = auth_client.get("/api/v1/recipes?type=classic&limit=500").json()["items"]
-        assert len(items) == 51
+        assert len(items) == len(CLASSICS)
 
     def test_classic_detail_still_public(self, auth_client):
         assert auth_client.get("/api/v1/recipes/classic-negroni").status_code == 200

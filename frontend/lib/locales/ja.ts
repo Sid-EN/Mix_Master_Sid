@@ -1,4 +1,5 @@
 import type { TranslationSet } from '../i18n'
+import { RECIPE_COUNT } from '../counts'
 
 const ja: TranslationSet = {
   // Navigation
@@ -26,7 +27,7 @@ const ja: TranslationSet = {
 
   // Mega menu items
   mega_engineDesc: 'AI駆動のフレーバーペアリング',
-  mega_recipesDesc: '51以上のクラシック＆創作レシピ',
+  mega_recipesDesc: `${RECIPE_COUNT}のクラシック＆創作レシピ`,
   mega_prepDesc: 'シロップ・ビターズ・インフュージョン',
   mega_compareDesc: 'レーダーチャートで並列比較',
   mega_dashboardLabel: 'ダッシュボード',

@@ -5,9 +5,8 @@ import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import FlavorPreference, { loadPref, getRecommendations } from './FlavorPreference'
 import type { FlavorPref } from './FlavorPreference'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
 
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃' }
-const METHOD_ZH: Record<string, string> = { shake: '搖盪法', stir: '攪拌法', build: '直調法' }
 
 export default function HomeRecommendations() {
   const [pref, setPref] = useState<FlavorPref | null>(null)

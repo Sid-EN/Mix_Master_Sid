@@ -14,10 +14,11 @@ import {
 import { pageMetadata, recipeJsonLd, summarise } from '../../../lib/seo'
 import type { Metadata } from 'next'
 import FoodPairingSection from '../../../components/FoodPairingSection'
+import { glassLabel } from '@/lib/glass'
+import { IBA_CATEGORY_ZH } from '@/lib/iba'
+import { METHOD_CLR, METHOD_ICON, METHOD_ZH } from '@/lib/method'
+import { formatAmount } from '@/lib/units'
 
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃' }
-const METHOD_ZH: Record<string, string>   = { shake: '搖盪法', stir: '攪拌法', build: '直調法' }
-const METHOD_CLR: Record<string, string>   = { shake: '#00BFFF', stir: '#9B59B6', build: '#F5A623' }
 const GRADE_CLR: Record<string, string>    = { A: '#2ECC71', B: '#F1C40F', C: '#E67E22', D: '#E74C3C' }
 
 const BAR_COLORS: Record<string, string> = {
@@ -74,6 +75,17 @@ function Stars({ count }: { count: number }) {
     <span className="text-neon-amber text-lg tracking-wider">
       {'★'.repeat(n)}{'☆'.repeat(5 - n)}
     </span>
+  )
+}
+
+function SourceLink({ url, label, name }: { url: string; label: string; name?: string }) {
+  return (
+    <p className="font-mono text-xs text-text-muted mt-4">
+      {label}：
+      <a href={url} target="_blank" rel="noopener noreferrer" className="text-neon-cyan underline underline-offset-2">
+        {name ?? new URL(url).hostname.replace(/^www\./, '')}
+      </a>
+    </p>
   )
 }
 
@@ -187,7 +199,7 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
         {/* Glass type */}
         {glass && (
           <span className="font-mono text-xs px-3 py-1.5 border border-charcoal-700 text-charcoal-500">
-            🥂 {glass}
+            🥂 {glassLabel(glass)}
           </span>
         )}
 
@@ -210,8 +222,8 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
 
         {/* IBA Badge */}
         {iba && (
-          <span className="font-mono text-[10px] px-2.5 py-1 bg-neon-amber/10 border border-neon-amber/40 text-neon-amber tracking-widest uppercase">
-            IBA Official
+          <span className="font-mono text-[10px] px-2.5 py-1 bg-neon-amber/10 border border-neon-amber/40 text-neon-amber tracking-widest">
+            IBA {IBA_CATEGORY_ZH[r.ibaCategory] ?? 'Official'}
           </span>
         )}
       </div>
@@ -240,6 +252,7 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
           {origin && (
             <p className="font-mono text-xs text-charcoal-500 mt-4 tracking-wider">— {origin}</p>
           )}
+          {r.storySource && <SourceLink url={r.storySource} label="典故來源" />}
         </section>
       )}
 
@@ -261,13 +274,17 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
                 <span className="text-text-warm text-sm">{name}</span>
                 {(amount || unit) && (
                   <span className="font-mono text-sm text-neon-amber">
-                    {amount}{unit ? ` ${unit}` : ''}
+                    {formatAmount(amount, unit, ing.isOptional)}
                   </span>
                 )}
               </div>
             )
           })}
         </div>
+        {r.source && <SourceLink url={r.source.url} label="配方來源" name={r.source.name} />}
+        {r.ibaUrl && (
+          <SourceLink url={r.ibaUrl} label="IBA 官方版本" name={`iba-world.com（用量可能與本頁不同）`} />
+        )}
       </section>
 
       {/* ── 成本與採購 ──────────────────────────────────────── */}
@@ -280,6 +297,7 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
             name: ing.nameZh || ing.name_zh || ing.name || ing.slug,
             amount: ing.amount ?? ing.quantity ?? 0,
             unit: ing.unit ?? 'oz',
+            isOptional: ing.isOptional,
           }))}
       />
 

@@ -24,8 +24,8 @@ VALID_GRADES = {"A", "B", "C", "D"}
 KNOWN_UNITS = {
     "oz", "ml", "cl", "g", "tsp", "bsp", "dash", "dashes", "drop", "drops",
     "whole", "leaves", "leaf", "slices", "slice", "sprig", "sprigs",
-    "wedge", "wedges", "pinch", "piece", "pieces",
-    "個", "根", "枝", "顆", "個（可選）",
+    "wedge", "wedges", "pinch", "piece", "pieces", "cube", "tbsp",
+    "top", "splash", "few_drops",          # 補滿、少許、數滴
 }
 
 
@@ -50,6 +50,22 @@ class TestIngredients:
                        for v in i["flavorVector"])
         ]
         assert not bad, f"flavorVector 長度須為 {FLAVOR_VECTOR_LEN} 且值域 0–1：{bad}"
+
+    def test_new_numbers_are_sourced_or_marked(self, ingredients):
+        """
+        有 sources 欄位的材料，每個數值都必須說明出處：
+        附來源網址、由其他欄位計算（calculated），或標為估計值（estimated）。
+        """
+        numeric = {"abv", "sugarContent", "acidPH", "bitterUnit", "caloriesPer30ml", "flavorVector"}
+        bad = []
+        for i in ingredients:
+            if "estimated" not in i and "calculated" not in i:
+                continue          # 較早收錄的材料沒有逐欄標示
+            covered = set(i["sources"]) | set(i.get("estimated", [])) | set(i.get("calculated", []))
+            if numeric - covered:
+                bad.append((i["id"], sorted(numeric - covered)))
+            bad += [(i["id"], f) for f, s in i["sources"].items() if not s["url"].startswith("https://")]
+        assert not bad, f"數值沒有標示出處：{bad}"
 
     def test_numeric_ranges(self, ingredients):
         bad = []
@@ -111,6 +127,14 @@ class TestRecipes:
             if not isinstance(ing.get("amount"), (int, float)) or ing["amount"] <= 0
         ]
         assert not bad, f"材料用量須為正數：{bad}"
+
+    def test_iba_recipes_link_to_the_official_page(self, recipes):
+        """標示為 IBA 的配方必須能連到官方酒譜核對。"""
+        prefix = "https://iba-world.com/iba-cocktail/"
+        bad = [r["id"] for r in recipes if r["iba"] and not (
+            r.get("ibaCategory") in {"unforgettables", "contemporary", "new_era"}
+            and (r.get("ibaUrl") or r.get("source", {}).get("url", "")).startswith(prefix))]
+        assert not bad, f"IBA 配方缺少分類或官方連結：{bad}"
 
     def test_method_is_valid(self, recipes):
         bad = [(r["id"], r.get("method")) for r in recipes

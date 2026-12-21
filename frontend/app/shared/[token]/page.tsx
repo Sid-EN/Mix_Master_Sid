@@ -4,6 +4,8 @@ import { serverUrl, fetchWithTimeout, CONTENT_TIMEOUT_MS } from '../../../lib/ap
 import BackendWaking from '../../../components/BackendWaking'
 import RecipeCommunity from '../../../components/RecipeCommunity'
 import PrintButton from '../../../components/PrintButton'
+import { glassLabel } from '../../../lib/glass'
+import { formatAmount } from '../../../lib/units'
 
 /**
  * 公開分享頁：憑不可猜測的權杖檢視，無需登入。撤銷後即回 404。
@@ -39,7 +41,7 @@ export default async function SharedRecipePage({ params }: { params: Promise<{ t
 
       <div className="flex flex-wrap gap-3 mb-8 font-mono text-xs text-text-muted">
         <span className="px-2 py-1 border border-charcoal-700 rounded-sm">{r.method}</span>
-        <span className="px-2 py-1 border border-charcoal-700 rounded-sm">{r.glassType}</span>
+        <span className="px-2 py-1 border border-charcoal-700 rounded-sm">{glassLabel(r.glassType)}</span>
         {typeof r.balanceScore === 'number' && (
           <span className="px-2 py-1 border border-neon-amber/50 text-neon-amber rounded-sm">
             {r.grade} {r.balanceScore}
@@ -59,7 +61,7 @@ export default async function SharedRecipePage({ params }: { params: Promise<{ t
           {ingredients.map((ing: any, i: number) => (
             <li key={i} className="flex justify-between border-b border-charcoal-800 pb-2">
               <span className="text-text-warm text-sm">{ing.nameZh || ing.name || ing.slug}</span>
-              <span className="font-mono text-xs text-text-muted">{ing.amount} {ing.unit}</span>
+              <span className="font-mono text-xs text-text-muted">{formatAmount(ing.amount, ing.unit, ing.isOptional)}</span>
             </li>
           ))}
         </ul>

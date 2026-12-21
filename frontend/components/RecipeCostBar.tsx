@@ -17,6 +17,7 @@ export interface CostBarIngredient {
   name: string
   amount: number | string
   unit?: string | null
+  isOptional?: boolean
 }
 
 const MY_BAR_KEY = 'mixmaster-my-bar'
@@ -52,7 +53,7 @@ export default function RecipeCostBar({
   const cost = useMemo(() => recipeCost(ingredients, inventory), [ingredients, inventory])
   const servings = useMemo(() => servingsAvailable(ingredients, inventory), [ingredients, inventory])
   const missing = useMemo(
-    () => ingredients.filter(i => !owned.includes(i.slug)),
+    () => ingredients.filter(i => !i.isOptional && !owned.includes(i.slug)),
     [ingredients, owned],
   )
 

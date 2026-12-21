@@ -13,6 +13,7 @@ import {
 import Link from 'next/link'
 import { loadIngredients } from '@/lib/ingredientData'
 import { loadRecipeData } from '@/lib/recipeData'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
 
 /* ── Constants ──────────────────────────────────────────────── */
 const STORAGE_KEY = 'mixmaster-my-bar'
@@ -54,7 +55,7 @@ type Recipe = {
   nameEn: string
   method: string
   difficulty: number
-  ingredients: { slug: string; amount: string; unit: string }[]
+  ingredients: { slug: string; amount: string; unit: string; isOptional?: boolean }[]
 }
 
 type CategoryInfo = {
@@ -72,8 +73,6 @@ type MatchedRecipe = Recipe & {
 }
 
 /* ── Helpers ────────────────────────────────────────────────── */
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃' }
-const METHOD_ZH: Record<string, string> = { shake: '搖盪法', stir: '攪拌法', build: '直調法' }
 
 function loadOwned(): string[] {
   if (typeof window === 'undefined') return []
@@ -183,7 +182,8 @@ export default function MyBarPage() {
 
     for (const recipe of recipes) {
       if (recipe.ingredients.length === 0) continue
-      const slugs = recipe.ingredients.map(i => i.slug)
+      // 可選材料（例如威士忌酸酒的蛋白）沒有也能調，不列入缺少的材料
+      const slugs = [...new Set(recipe.ingredients.filter(i => !i.isOptional).map(i => i.slug))]
       const matchCount = slugs.filter(s => ownedSet.has(s)).length
       const totalCount = slugs.length
       const missingIngredients = slugs.filter(s => !ownedSet.has(s))

@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { FULL_APP_URL } from '@/lib/staticMode'
+import { RECIPE_COUNT } from '@/lib/counts'
 
 /**
  * 靜態版中，需要伺服器的功能改以此說明取代。
@@ -29,7 +30,7 @@ export default function StaticModeNotice({ feature }: { feature: string }) {
 
         <p className="font-mono text-xs text-text-muted mb-2">展示版仍可使用：</p>
         <ul className="font-mono text-xs text-text-muted space-y-1 mb-6">
-          <li>· 51 道經典配方與 18 種備料的完整內容</li>
+          <li>· {RECIPE_COUNT} 道經典配方與 18 種備料的完整內容</li>
           <li>· 調酒學院 16 個單元</li>
           <li>· 各項計算器（ABV、稀釋、成本、營養、單位換算）</li>
           <li>· 風味輪、世界地圖、名人堂、測驗</li>

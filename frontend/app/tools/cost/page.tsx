@@ -7,6 +7,7 @@ import {
 } from '@/components/charts/LazyCharts'
 import { userMessage } from '@/lib/errorMessage'
 import { loadRecipeData } from '@/lib/recipeData'
+import { toMl } from '@/lib/units'
 
 /* ─── Types ─── */
 interface RecipeOption {
@@ -68,22 +69,6 @@ const PIE_COLORS = [
 
 /* ─── Helpers ─── */
 let nextId = 1
-
-function unitToML(amount: number, unit: string): number {
-  const u = unit.toLowerCase().trim()
-  if (u === 'ml') return amount
-  if (u === 'oz' || u === 'fl oz') return amount * 29.5735
-  if (u === 'cl') return amount * 10
-  if (u === 'dash' || u === 'dashes') return amount * 0.9
-  if (u === 'drop' || u === 'drops') return amount * 0.05
-  if (u === 'tsp') return amount * 5
-  if (u === 'tbsp') return amount * 15
-  if (u === 'barspoon' || u === 'bsp') return amount * 5
-  if (u === 'cup') return amount * 240
-  if (u === 'piece' || u === 'pieces' || u === 'slice' || u === 'slices' ||
-      u === 'sprig' || u === 'leaf' || u === 'leaves' || u === 'wedge' || u === 'whole') return 0
-  return amount
-}
 
 function slugify(name: string): string {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
@@ -215,7 +200,7 @@ export default function CostCalculatorPage() {
       const name = ing.ingredientName ?? ing.slug ?? ''
       const nameZh = ing.ingredientNameZh ?? ingredientNames[ing.slug ?? ''] ?? ''
       // 59.147 毫升這種顯示沒有意義，取到小數一位即可
-      const amountML = Math.round(unitToML(ing.amount, ing.unit) * 10) / 10
+      const amountML = Math.round((toMl(ing.amount, ing.unit) ?? 0) * 10) / 10
       const found = lookupPrice(name, merged)
       return {
         id: nextId++,

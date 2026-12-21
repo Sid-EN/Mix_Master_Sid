@@ -43,14 +43,14 @@ function withTranslations(recipe: any) {
   return out
 }
 
-/** 補上材料名稱，與後端 API 的回傳形狀一致。 */
+/** 補上材料名稱，與後端 API 的回傳形狀一致；配方自帶的名稱優先。 */
 function withIngredientNames(recipe: any) {
   return {
     ...recipe,
     ingredients: (recipe.ingredients ?? []).map((ing: any) => ({
       ...ing,
-      name: ingredientIndex[ing.slug]?.name ?? ing.name ?? ing.slug ?? '',
-      nameZh: ingredientIndex[ing.slug]?.nameZh ?? ing.nameZh ?? '',
+      name: ing.name ?? ingredientIndex[ing.slug]?.name ?? ing.slug ?? '',
+      nameZh: ing.nameZh ?? ingredientIndex[ing.slug]?.nameZh ?? '',
     })),
   }
 }

@@ -8,6 +8,7 @@
  * 全部由本機資料推導，不需要伺服器，靜態版一樣可用。
  */
 import type { RecipeData } from './recipeData'
+import { METHOD_ZH } from '@/lib/method'
 
 export interface FavouriteEntry {
   saved?: boolean
@@ -53,9 +54,6 @@ export interface TasteStats {
 const FLAVOUR_KEYS = ['acid', 'sweet', 'bitter', 'punch'] as const
 const FLAVOUR_LABELS: Record<string, string> = {
   acid: '酸度', sweet: '甜度', bitter: '苦度', punch: '酒感',
-}
-const METHOD_LABELS: Record<string, string> = {
-  shake: '搖盪法', stir: '攪拌法', build: '直調法', blend: '攪打法', throw: '拋接法',
 }
 
 /**
@@ -186,10 +184,10 @@ export function computeTasteStats(
     baseline,
     difference,
     topIngredients: topOf(ingredientCounts, data.ingredientNames ?? {}, topCount),
-    methods: topOf(methodCounts, METHOD_LABELS, 5),
+    methods: topOf(methodCounts, METHOD_ZH, 5),
     topTags: topOf(tagCounts, {}, topCount),
     headline,
   }
 }
 
-export { FLAVOUR_KEYS, FLAVOUR_LABELS, METHOD_LABELS }
+export { FLAVOUR_KEYS, FLAVOUR_LABELS }

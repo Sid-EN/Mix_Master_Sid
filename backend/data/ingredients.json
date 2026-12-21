@@ -1341,7 +1341,7 @@
     "rarity": "common",
     "colorHex": "#3B1E08",
     "description": "Bold Jamaican dark rum packed with molasses and tropical depth.",
-    "descriptionZh": "濃烈牙買加黑蘭姆，充滿糖蜜與熱帶果味深度，Dark 'n' Stormy 的靈魂。",
+    "descriptionZh": "濃烈的牙買加黑蘭姆，充滿糖蜜與熱帶果味深度。",
     "substitutes": [
       "goslings-black-seal",
       "coruba-dark"
@@ -2635,7 +2635,7 @@
   {
     "id": "creme-de-cacao",
     "name": "Tempus Fugit Crème de Cacao",
-    "nameZh": "時光飛逝可可利口酒",
+    "nameZh": "Tempus Fugit 可可利口酒",
     "brand": "Tempus Fugit",
     "category": "liqueur",
     "subcategory": "chocolate_liqueur",
@@ -3509,9 +3509,9 @@
   },
   {
     "id": "plantation-3-stars-rum",
-    "name": "Plantation 3 Stars White Rum",
-    "nameZh": "蔗園三星白蘭姆酒",
-    "brand": "Plantation",
+    "name": "Planteray 3 Stars White Rum",
+    "nameZh": "Planteray 三星白蘭姆酒",
+    "brand": "Planteray",
     "category": "base_spirit",
     "subcategory": "white_rum",
     "abv": 41.2,
@@ -3558,8 +3558,8 @@
     "productionMethod": "Blend of pot and column still rums from three Caribbean islands, briefly aged and charcoal filtered",
     "rarity": "common",
     "colorHex": "#FAF8F0",
-    "description": "Artful blend of Caribbean white rums with surprising depth for a white spirit. Excellent in Daiquiris.",
-    "descriptionZh": "精心調配的加勒比海白蘭姆酒，風味深度超越一般白蘭姆，是Daiquiri的絕佳選擇。",
+    "description": "Artful blend of Caribbean white rums with surprising depth for a white spirit. Excellent in Daiquiris. Sold as Plantation until 2024.",
+    "descriptionZh": "精心調配的加勒比海白蘭姆酒，風味深度超越一般白蘭姆，是Daiquiri的絕佳選擇。品牌原名 Plantation，2024 年更名。",
     "substitutes": [
       "bacardi-rum",
       "havana-club-7"
@@ -4156,7 +4156,7 @@
   {
     "id": "nikka-coffey-grain",
     "name": "Nikka Coffey Grain Whisky",
-    "nameZh": "余市咖啡式穀物威士忌",
+    "nameZh": "Nikka 科菲穀物威士忌",
     "brand": "Nikka",
     "category": "base_spirit",
     "subcategory": "japanese_grain_whisky",
@@ -4207,7 +4207,7 @@
     "rarity": "uncommon",
     "colorHex": "#D4A840",
     "description": "Uniquely sweet and creamy Japanese grain whisky from Nikka's Coffey still, with bourbon-like richness.",
-    "descriptionZh": "獨特的日本穀物威士忌，使用咖啡式蒸餾器製成，甜美滑順，帶波本般的豐富度。",
+    "descriptionZh": "獨特的日本穀物威士忌，以科菲式（Coffey）連續蒸餾器製成，甜美滑順，帶波本般的豐富度。",
     "substitutes": [
       "japanese-whisky",
       "makers-mark-bourbon"
@@ -6435,7 +6435,7 @@
     "category": "wine",
     "subcategory": "dessert_wine",
     "abv": 13.5,
-    "sugarContent": 120,
+    "sugarContent": 12,
     "acidPH": 3.5,
     "bitterUnit": 3,
     "caloriesPer30ml": 40,
@@ -6503,7 +6503,7 @@
     "category": "fortified_wine",
     "subcategory": "tawny_port",
     "abv": 20.0,
-    "sugarContent": 100,
+    "sugarContent": 10,
     "acidPH": 3.5,
     "bitterUnit": 10,
     "caloriesPer30ml": 50,
@@ -6716,7 +6716,7 @@
     "category": "fortified_wine",
     "subcategory": "madeira",
     "abv": 19.0,
-    "sugarContent": 90,
+    "sugarContent": 9,
     "acidPH": 3.3,
     "bitterUnit": 10,
     "caloriesPer30ml": 48,
@@ -6785,7 +6785,7 @@
     "category": "wine",
     "subcategory": "sparkling_wine",
     "abv": 5.5,
-    "sugarContent": 80,
+    "sugarContent": 8,
     "acidPH": 3.2,
     "bitterUnit": 0,
     "caloriesPer30ml": 28,
@@ -7991,9 +7991,9 @@
   },
   {
     "id": "aperture-pisco",
-    "name": "Aperture Pisco Puro",
-    "nameZh": "皮斯可葡萄蒸餾酒",
-    "brand": "Aperture",
+    "name": "BarSol Primero Quebranta Pisco",
+    "nameZh": "BarSol Quebranta 皮斯可",
+    "brand": "BarSol",
     "category": "base_spirit",
     "subcategory": "pisco",
     "abv": 41.3,
@@ -8038,8 +8038,8 @@
     "productionMethod": "Single-distilled from Quebranta and Italia grapes, unaged",
     "rarity": "common",
     "colorHex": "#F5F3E7",
-    "description": "Unaged Peruvian grape brandy with floral aromatics — the base of a Pisco Sour.",
-    "descriptionZh": "未過桶的秘魯葡萄蒸餾酒，花香與核果調明亮，Pisco Sour 的指定基酒。",
+    "description": "Unaged Peruvian grape brandy, the base of a Pisco Sour.",
+    "descriptionZh": "未過桶的秘魯葡萄蒸餾酒，Pisco Sour 的基酒。",
     "substitutes": [
       "cognac",
       "leblon-cachaca"
@@ -8048,7 +8048,15 @@
       "pisco",
       "brandy",
       "south-american"
-    ]
+    ],
+    "sources": {
+      "abv": [
+        {
+          "name": "Difford's Guide: BarSol Primero Quebranta",
+          "url": "https://www.diffordsguide.com/beer-wine-spirits/527/barsol-primero-quebranta-pisco"
+        }
+      ]
+    }
   },
   {
     "id": "grapefruit-soda",
@@ -8108,6 +8116,5363 @@
       "soda",
       "citrus",
       "non-alcoholic"
+    ]
+  },
+  {
+    "id": "heavy-cream",
+    "name": "Heavy Cream",
+    "nameZh": "鮮奶油",
+    "category": "dairy",
+    "subcategory": "cream",
+    "abv": 0,
+    "sugarContent": 2.9,
+    "acidPH": 6.5,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 102,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.2,
+      0.1,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#FFFDF5",
+    "description": "Heavy whipping cream, used for body and for floating on top of a drink.",
+    "descriptionZh": "動物性鮮奶油，用於增加稠度，或浮在酒面上。",
+    "substitutes": [
+      "coconut-cream"
+    ],
+    "tags": [
+      "dairy"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170859/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170859/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "egg-yolk",
+    "name": "Egg Yolk",
+    "nameZh": "蛋黃",
+    "category": "egg",
+    "subcategory": "yolk",
+    "abv": 0,
+    "sugarContent": 0.6,
+    "acidPH": 6.3,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 97,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F5B700",
+    "description": "Gives flips their thick texture.",
+    "descriptionZh": "蛋酒（Flip）濃稠口感的來源。",
+    "substitutes": [],
+    "tags": [
+      "egg"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/172184/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/172184/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "nameZh": "蜂蜜",
+    "category": "syrup",
+    "subcategory": "honey",
+    "abv": 0,
+    "sugarContent": 82.1,
+    "acidPH": 3.9,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 91,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#D9921A",
+    "description": "Undiluted honey. Thin it with water or juice before adding ice, or it will seize.",
+    "descriptionZh": "未稀釋的蜂蜜。先以水或果汁調開再加冰，否則會結塊。",
+    "substitutes": [
+      "honey-syrup"
+    ],
+    "tags": [
+      "sweet"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169640/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169640/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "white-sugar",
+    "name": "White Sugar",
+    "nameZh": "白砂糖",
+    "category": "syrup",
+    "subcategory": "granulated_sugar",
+    "abv": 0,
+    "sugarContent": 99.8,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 116,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#FFFFFF",
+    "description": "Granulated or superfine sugar, or a sugar cube.",
+    "descriptionZh": "一般白砂糖、細砂糖或方糖。",
+    "substitutes": [
+      "simple-syrup"
+    ],
+    "tags": [
+      "sweet"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit",
+      "flavorVector"
+    ],
+    "estimated": [
+      "acidPH"
+    ]
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "nameZh": "水",
+    "category": "mixer",
+    "subcategory": "water",
+    "abv": 0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 0,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#EAF6FF",
+    "description": "Still drinking water.",
+    "descriptionZh": "一般飲用水。",
+    "substitutes": [],
+    "tags": [
+      "neutral"
+    ],
+    "sources": {},
+    "calculated": [
+      "abv",
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "cola",
+    "name": "Cola",
+    "nameZh": "可樂",
+    "category": "mixer",
+    "subcategory": "cola",
+    "abv": 0,
+    "sugarContent": 9.9,
+    "acidPH": 2.37,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 13,
+    "flavorVector": [
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.6,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#2B1408",
+    "description": "Regular cola. Its pH is lower than most people expect.",
+    "descriptionZh": "一般含糖可樂，酸度比多數人想像的高。",
+    "substitutes": [],
+    "tags": [
+      "carbonated"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients"
+      },
+      "acidPH": {
+        "name": "Reddy et al. 2016, The pH of beverages in the United States",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808596/"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "ginger-ale",
+    "name": "Ginger Ale",
+    "nameZh": "薑汁汽水",
+    "category": "mixer",
+    "subcategory": "ginger_ale",
+    "abv": 0,
+    "sugarContent": 8.9,
+    "acidPH": 2.82,
+    "bitterUnit": 2,
+    "caloriesPer30ml": 10,
+    "flavorVector": [
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F0DFA8",
+    "description": "Lighter and less spicy than ginger beer.",
+    "descriptionZh": "比薑汁啤酒清淡，辛辣感較低。",
+    "substitutes": [
+      "ginger-beer"
+    ],
+    "tags": [
+      "carbonated"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/174846/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/174846/nutrients"
+      },
+      "acidPH": {
+        "name": "Reddy et al. 2016, The pH of beverages in the United States",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808596/"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "hot-coffee",
+    "name": "Hot Black Coffee",
+    "nameZh": "熱黑咖啡",
+    "category": "mixer",
+    "subcategory": "coffee",
+    "abv": 0,
+    "sugarContent": 0,
+    "acidPH": 5.1,
+    "bitterUnit": 25,
+    "caloriesPer30ml": 0,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.1,
+      0.3,
+      0.0,
+      0.3,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "bitter",
+      "nutty",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#2A1408",
+    "description": "Freshly brewed black coffee.",
+    "descriptionZh": "現沖黑咖啡。",
+    "substitutes": [
+      "espresso"
+    ],
+    "tags": [
+      "coffee",
+      "hot"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171890/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171890/nutrients"
+      },
+      "acidPH": {
+        "name": "Reddy et al. 2016, The pH of beverages in the United States",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808596/"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "tomato-juice",
+    "name": "Tomato Juice",
+    "nameZh": "番茄汁",
+    "category": "juice",
+    "subcategory": "vegetable",
+    "abv": 0,
+    "sugarContent": 2.6,
+    "acidPH": 4.01,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 5,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.0
+    ],
+    "flavorTags": [
+      "umami",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#C8321E",
+    "description": "The savoury base of a Bloody Mary.",
+    "descriptionZh": "血腥瑪麗的鹹鮮基底。",
+    "substitutes": [],
+    "tags": [
+      "savoury"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170545/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170545/nutrients"
+      },
+      "acidPH": {
+        "name": "Reddy et al. 2016, The pH of beverages in the United States",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808596/"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "sugarcane-juice",
+    "name": "Sugar Cane Juice",
+    "nameZh": "甘蔗汁",
+    "category": "juice",
+    "subcategory": "sugarcane",
+    "abv": 0,
+    "sugarContent": 16.0,
+    "acidPH": 5.2,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 19,
+    "flavorVector": [
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#D8D99A",
+    "description": "Freshly pressed cane juice.",
+    "descriptionZh": "新鮮壓榨的甘蔗汁。",
+    "substitutes": [
+      "simple-syrup"
+    ],
+    "tags": [
+      "sweet"
+    ],
+    "sources": {},
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "white-peach-puree",
+    "name": "White Peach Purée",
+    "nameZh": "白桃果泥",
+    "category": "juice",
+    "subcategory": "fruit_puree",
+    "abv": 0,
+    "sugarContent": 8.4,
+    "acidPH": 3.8,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 12,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.95,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "stone_fruit",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F8D9C4",
+    "description": "Purée of ripe white peaches. The sugar value is that of raw yellow peach.",
+    "descriptionZh": "熟白桃打成的果泥。糖度以生鮮黃桃的數值代表。",
+    "substitutes": [],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169928/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169928/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "fresh-pineapple",
+    "name": "Fresh Pineapple",
+    "nameZh": "新鮮鳳梨",
+    "category": "fresh",
+    "subcategory": "fruit",
+    "abv": 0,
+    "sugarContent": 9.9,
+    "acidPH": 3.5,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 15,
+    "flavorVector": [
+      0.3,
+      0.95,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical",
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F5D547",
+    "description": "Pineapple flesh for blending or muddling.",
+    "descriptionZh": "用於攪打或搗壓的鳳梨果肉。",
+    "substitutes": [
+      "pineapple-juice"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "fresh-orange",
+    "name": "Fresh Orange",
+    "nameZh": "新鮮柳橙",
+    "category": "fresh",
+    "subcategory": "citrus_fruit",
+    "abv": 0,
+    "sugarContent": 9.4,
+    "acidPH": 3.7,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 14,
+    "flavorVector": [
+      0.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F59A23",
+    "description": "Whole orange for wheels and wedges.",
+    "descriptionZh": "切片或切角使用的整顆柳橙。",
+    "substitutes": [
+      "orange-juice"
+    ],
+    "tags": [
+      "citrus"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "fresh-lemon",
+    "name": "Fresh Lemon",
+    "nameZh": "新鮮檸檬",
+    "category": "fresh",
+    "subcategory": "citrus_fruit",
+    "abv": 0,
+    "sugarContent": 2.5,
+    "acidPH": 2.25,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 9,
+    "flavorVector": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F7E14A",
+    "description": "Whole lemon for wheels, wedges and peel.",
+    "descriptionZh": "切片、切角或取皮使用的整顆檸檬。",
+    "substitutes": [
+      "fresh-lemon-juice"
+    ],
+    "tags": [
+      "citrus"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/167746/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/167746/nutrients"
+      },
+      "acidPH": {
+        "name": "Reddy et al. 2016, The pH of beverages in the United States",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808596/"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "red-chili",
+    "name": "Red Chili Pepper",
+    "nameZh": "紅辣椒",
+    "category": "fresh",
+    "subcategory": "vegetable",
+    "abv": 0,
+    "sugarContent": 5.3,
+    "acidPH": 5.5,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 12,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#C81E1E",
+    "description": "Adds heat. Shake with thin slices and strain them out.",
+    "descriptionZh": "提供辣度。切薄片一起搖盪後濾除。",
+    "substitutes": [],
+    "tags": [
+      "spicy"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170106/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170106/nutrients"
+      }
+    },
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "clove",
+    "name": "Clove",
+    "nameZh": "丁香",
+    "category": "fresh",
+    "subcategory": "spice",
+    "abv": 0,
+    "sugarContent": 2.4,
+    "acidPH": 6.0,
+    "bitterUnit": 20,
+    "caloriesPer30ml": 0,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.95,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#5A3A22",
+    "description": "Dried flower buds. Muddle with syrup to release the oils.",
+    "descriptionZh": "乾燥花苞，與糖漿一起搗壓可釋出精油。",
+    "substitutes": [],
+    "tags": [
+      "spice"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171321/nutrients"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "worcestershire-sauce",
+    "name": "Worcestershire Sauce",
+    "nameZh": "伍斯特醬",
+    "category": "bitter",
+    "subcategory": "savoury_sauce",
+    "abv": 0,
+    "sugarContent": 10.0,
+    "acidPH": 3.6,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 23,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.95,
+      0.0
+    ],
+    "flavorTags": [
+      "umami",
+      "spicy",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#3B1F12",
+    "description": "Fermented savoury sauce, used by the dash.",
+    "descriptionZh": "發酵製成的鹹鮮醬料，以抖振計量。",
+    "substitutes": [],
+    "tags": [
+      "savoury"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171610/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171610/nutrients"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "orange-flower-water",
+    "name": "Orange Flower Water",
+    "nameZh": "橙花水",
+    "category": "bitter",
+    "subcategory": "floral_water",
+    "abv": 0,
+    "sugarContent": 0,
+    "acidPH": 6.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 0,
+    "flavorVector": [
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "uncommon",
+    "colorHex": "#F7F3E6",
+    "description": "Aromatic water distilled from orange blossom. A few drops are enough.",
+    "descriptionZh": "以橙花蒸餾的芳香水，幾滴就足夠。",
+    "substitutes": [],
+    "tags": [
+      "floral"
+    ],
+    "sources": {},
+    "calculated": [
+      "abv",
+      "bitterUnit",
+      "caloriesPer30ml"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "vanilla-extract",
+    "name": "Vanilla Extract",
+    "nameZh": "香草精",
+    "category": "bitter",
+    "subcategory": "extract",
+    "abv": 35.0,
+    "sugarContent": 12.7,
+    "acidPH": 5.5,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 86,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "vanilla"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#4A2A14",
+    "description": "In the United States, vanilla extract must contain at least 35% alcohol.",
+    "descriptionZh": "香草萃取液；美國法規要求酒精度至少 35%。",
+    "substitutes": [
+      "vanilla-syrup"
+    ],
+    "tags": [
+      "vanilla"
+    ],
+    "sources": {
+      "abv": {
+        "name": "21 CFR 169.175",
+        "url": "https://www.ecfr.gov/current/title-21/section-169.175"
+      },
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173471/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173471/nutrients"
+      }
+    },
+    "calculated": [
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "elderflower-cordial",
+    "name": "Elderflower Cordial",
+    "nameZh": "接骨木花濃縮飲",
+    "category": "syrup",
+    "subcategory": "floral_syrup",
+    "abv": 0,
+    "sugarContent": 46.0,
+    "acidPH": 3.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 55,
+    "flavorVector": [
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#F2E9B8",
+    "description": "Non-alcoholic elderflower concentrate, not to be confused with elderflower liqueur. The sugar value is worked back from a label that lists the diluted drink.",
+    "descriptionZh": "不含酒精的接骨木花濃縮液，與接骨木花利口酒不同。糖度由標示「稀釋後」的數值回推。",
+    "substitutes": [
+      "elderflower-liqueur"
+    ],
+    "tags": [
+      "floral"
+    ],
+    "sources": {},
+    "calculated": [
+      "abv",
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "chamomile-cordial",
+    "name": "Chamomile Cordial",
+    "nameZh": "洋甘菊濃縮飲",
+    "category": "syrup",
+    "subcategory": "floral_syrup",
+    "abv": 0,
+    "sugarContent": 46.0,
+    "acidPH": 3.5,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 55,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.4,
+      0.8,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "uncommon",
+    "colorHex": "#EBD98A",
+    "description": "Sweetened chamomile concentrate. Values are assumed to match elderflower cordial.",
+    "descriptionZh": "加糖的洋甘菊濃縮液。數值以接骨木花濃縮飲代表。",
+    "substitutes": [
+      "elderflower-cordial"
+    ],
+    "tags": [
+      "floral"
+    ],
+    "sources": {},
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "old-tom-gin",
+    "name": "Hayman's Old Tom Gin",
+    "nameZh": "Hayman's 老湯姆琴酒",
+    "brand": "Hayman's",
+    "category": "base_spirit",
+    "subcategory": "old_tom_gin",
+    "abv": 41.4,
+    "sugarContent": 2.0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 71,
+    "flavorVector": [
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.3,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "spicy",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "United Kingdom",
+    "rarity": "uncommon",
+    "colorHex": "#F6F2E6",
+    "description": "A lightly sweetened gin style that predates London Dry.",
+    "descriptionZh": "帶微甜的琴酒類型，早於倫敦乾琴酒。",
+    "substitutes": [
+      "tanqueray-gin"
+    ],
+    "tags": [
+      "gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Hayman's of London",
+        "url": "https://www.haymansgin.com/product/old-tom-gin/"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "calvados",
+    "name": "Boulard VSOP Calvados",
+    "nameZh": "布拉德 VSOP 卡爾瓦多斯",
+    "brand": "Boulard",
+    "category": "base_spirit",
+    "subcategory": "calvados",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.7,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.3,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "flavorTags": [
+      "stone_fruit",
+      "vanilla",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Normandy, France",
+    "rarity": "uncommon",
+    "colorHex": "#C07A2C",
+    "description": "Apple brandy from Normandy, here a Pays d'Auge.",
+    "descriptionZh": "法國諾曼第的蘋果白蘭地，此款產自奧日地區（Pays d'Auge）。",
+    "substitutes": [
+      "cognac"
+    ],
+    "tags": [
+      "brandy",
+      "apple"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Difford's Guide: Calvados Boulard VSOP",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/887/calvados-boulard-vsop"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml",
+      "sugarContent"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "grappa",
+    "name": "Nonino Tradizione 41° Grappa",
+    "nameZh": "諾尼諾 Tradizione 格拉帕",
+    "brand": "Nonino",
+    "category": "base_spirit",
+    "subcategory": "grappa",
+    "abv": 41.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 68,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.3,
+      0.4,
+      0.0,
+      0.2,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "stone_fruit",
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Friuli, Italy",
+    "rarity": "uncommon",
+    "colorHex": "#F7F5EF",
+    "description": "Unaged Italian spirit distilled from grape pomace.",
+    "descriptionZh": "以葡萄果渣蒸餾的義大利烈酒，未經木桶陳年。",
+    "substitutes": [
+      "aperture-pisco"
+    ],
+    "tags": [
+      "grappa"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Nonino",
+        "url": "https://www.grappanonino.it/en/grappa/nonino-41"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml",
+      "sugarContent"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "overproof-white-rum",
+    "name": "Wray & Nephew White Overproof Rum",
+    "nameZh": "Wray & Nephew 白色高濃度蘭姆酒",
+    "brand": "Wray & Nephew",
+    "category": "base_spirit",
+    "subcategory": "overproof_rum",
+    "abv": 63.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 104,
+    "flavorVector": [
+      0.0,
+      0.8,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.1,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical",
+      "stone_fruit",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jamaica",
+    "rarity": "uncommon",
+    "colorHex": "#FBFAF4",
+    "description": "Unaged Jamaican rum bottled at 63%.",
+    "descriptionZh": "未陳年的牙買加蘭姆酒，酒精度 63%。",
+    "substitutes": [
+      "bacardi-rum"
+    ],
+    "tags": [
+      "rum",
+      "overproof"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml",
+      "sugarContent"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "agricole-rhum",
+    "name": "Clément Canne Bleue Rhum Agricole",
+    "nameZh": "Clément 藍甘蔗農業蘭姆酒",
+    "brand": "Clément",
+    "category": "base_spirit",
+    "subcategory": "rhum_agricole",
+    "abv": 50.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 83,
+    "flavorVector": [
+      0.2,
+      0.4,
+      0.0,
+      0.0,
+      0.7,
+      0.0,
+      0.1,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "tropical",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Martinique",
+    "rarity": "uncommon",
+    "colorHex": "#FAFAF2",
+    "description": "Martinique rum distilled from fresh cane juice rather than molasses.",
+    "descriptionZh": "馬丁尼克蘭姆酒，以新鮮甘蔗汁而非糖蜜蒸餾。",
+    "substitutes": [
+      "plantation-3-stars-rum",
+      "leblon-cachaca"
+    ],
+    "tags": [
+      "rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Rhum Clément",
+        "url": "https://www.rhum-clement.com/en/rhum/canne-bleue/"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml",
+      "sugarContent"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "cuban-aguardiente",
+    "name": "Cuban Aguardiente (Black Tears)",
+    "nameZh": "古巴甘蔗燒酒（Black Tears）",
+    "brand": "Black Tears",
+    "category": "base_spirit",
+    "subcategory": "aguardiente",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical",
+      "herbal",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Cuba",
+    "rarity": "rare",
+    "colorHex": "#F3E6BE",
+    "description": "Cuban cane spirit, more aromatic than the light rums made from it.",
+    "descriptionZh": "古巴的甘蔗蒸餾酒，香氣比淡蘭姆濃郁。",
+    "substitutes": [
+      "bacardi-rum"
+    ],
+    "tags": [
+      "rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Delicando",
+        "url": "https://gastro.delicando.com/en/products/30687-black-tears-aguardiente-cane-40-vol-07l-en"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "vanilla-vodka",
+    "name": "Absolut Vanilia",
+    "nameZh": "絕對香草伏特加",
+    "brand": "Absolut",
+    "category": "base_spirit",
+    "subcategory": "flavored_vodka",
+    "abv": 38.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 63,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "vanilla"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Sweden",
+    "rarity": "common",
+    "colorHex": "#FBFAF5",
+    "description": "Vanilla-flavoured Swedish vodka. Bottled at 40% until 2022.",
+    "descriptionZh": "瑞典香草風味伏特加。2022 年以前的裝瓶為 40%。",
+    "substitutes": [
+      "vodka"
+    ],
+    "tags": [
+      "vodka",
+      "vanilla"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Difford's Guide: Absolut Vanilia",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/1225/absolut-vanilia"
+      }
+    },
+    "calculated": [
+      "bitterUnit",
+      "caloriesPer30ml",
+      "sugarContent"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "sherry-amontillado",
+    "name": "Sherry (Amontillado)",
+    "nameZh": "阿蒙提亞多雪莉酒",
+    "category": "fortified_wine",
+    "subcategory": "amontillado_sherry",
+    "abv": 17.5,
+    "sugarContent": 0.1,
+    "acidPH": 3.3,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 29,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.7,
+      0.0,
+      0.2,
+      0.2,
+      0.4,
+      0.4
+    ],
+    "flavorTags": [
+      "nutty",
+      "umami",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jerez, Spain",
+    "rarity": "uncommon",
+    "colorHex": "#C48A3A",
+    "description": "Dry sherry that ages first under flor and then with oxygen. The regulations allow 16 to 22% ABV.",
+    "descriptionZh": "不甜雪莉，先在酒花下陳年，再轉為氧化陳年。法規允許的酒精度為 16–22%。",
+    "substitutes": [
+      "sherry-fino",
+      "sherry-oloroso"
+    ],
+    "tags": [
+      "sherry"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "Consejo Regulador, sherry.wine",
+        "url": "https://www.sherry.wine/sherry-wine/dry-sherry-wines/amontillado"
+      },
+      "abv": {
+        "name": "Consejo Regulador, sherry.wine",
+        "url": "https://www.sherry.wine/sherry-wine/dry-sherry-wines/amontillado"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "sherry-palo-cortado",
+    "name": "Sherry (Palo Cortado)",
+    "nameZh": "帕洛科塔多雪莉酒",
+    "category": "fortified_wine",
+    "subcategory": "palo_cortado_sherry",
+    "abv": 17.5,
+    "sugarContent": 0.1,
+    "acidPH": 3.3,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 29,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.7,
+      0.0,
+      0.4,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "flavorTags": [
+      "nutty",
+      "oak",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jerez, Spain",
+    "rarity": "rare",
+    "colorHex": "#B0722C",
+    "description": "Dry sherry with the aroma of an Amontillado and the body of an Oloroso. The regulations allow 17 to 22% ABV.",
+    "descriptionZh": "不甜雪莉，兼有阿蒙提亞多的香氣與歐羅索的酒體。法規允許的酒精度為 17–22%。",
+    "substitutes": [
+      "sherry-oloroso",
+      "sherry-amontillado"
+    ],
+    "tags": [
+      "sherry"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "Consejo Regulador, sherry.wine",
+        "url": "https://www.sherry.wine/sherry-wine/dry-sherry-wines/palo-cortado"
+      },
+      "abv": {
+        "name": "Consejo Regulador, sherry.wine",
+        "url": "https://www.sherry.wine/sherry-wine/dry-sherry-wines/palo-cortado"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "apricot-liqueur",
+    "name": "Luxardo Apricot",
+    "nameZh": "盧薩多杏桃利口酒",
+    "brand": "Luxardo",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 30.0,
+    "sugarContent": 25.0,
+    "acidPH": 5.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 79,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.95,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "stone_fruit"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Italy",
+    "rarity": "uncommon",
+    "colorHex": "#E89A3C",
+    "description": "Apricot liqueur, sold in many recipes as \"apricot brandy\".",
+    "descriptionZh": "杏桃利口酒；許多酒譜中的「Apricot Brandy」指的就是這類產品。",
+    "substitutes": [
+      "peach-liqueur"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Luxardo",
+        "url": "https://www.luxardo.it/liqueurs-and-distillates/apricot/"
+      }
+    },
+    "calculated": [
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "cherry-liqueur",
+    "name": "Luxardo Sangue Morlacco",
+    "nameZh": "盧薩多 Sangue Morlacco 櫻桃利口酒",
+    "brand": "Luxardo",
+    "category": "liqueur",
+    "subcategory": "cherry_liqueur",
+    "abv": 30.0,
+    "sugarContent": 25.0,
+    "acidPH": 4.5,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 79,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "stone_fruit",
+      "berry"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Italy",
+    "rarity": "uncommon",
+    "colorHex": "#7A0F1E",
+    "description": "Dark red cherry liqueur, unlike the clear maraschino.",
+    "descriptionZh": "深紅色的櫻桃利口酒，與透明的黑櫻桃利口酒（Maraschino）不同。",
+    "substitutes": [
+      "cherry-heering",
+      "maraschino"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Luxardo",
+        "url": "https://www.luxardo.it/?p=638"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "dry-curacao",
+    "name": "Pierre Ferrand Dry Curaçao",
+    "nameZh": "Pierre Ferrand 不甜庫拉索橙酒",
+    "brand": "Pierre Ferrand",
+    "category": "liqueur",
+    "subcategory": "orange_liqueur",
+    "abv": 40.0,
+    "sugarContent": 18.0,
+    "acidPH": 5.5,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 87,
+    "flavorVector": [
+      0.7,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.2,
+      0.0,
+      0.2
+    ],
+    "flavorTags": [
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "France",
+    "rarity": "uncommon",
+    "colorHex": "#D98E3A",
+    "description": "Orange liqueur on a brandy base, drier than most curaçao.",
+    "descriptionZh": "以白蘭地為基底的橙酒，甜度低於一般庫拉索。",
+    "substitutes": [
+      "grand-marnier",
+      "triple-sec"
+    ],
+    "tags": [
+      "citrus"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      },
+      "sugarContent": {
+        "name": "Difford's Guide: Ferrand Dry Curaçao",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/734/ferrand-dry-curacao"
+      }
+    },
+    "calculated": [
+      "caloriesPer30ml"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "creme-de-menthe",
+    "name": "Tempus Fugit Crème de Menthe Glaciale",
+    "nameZh": "Tempus Fugit 薄荷利口酒",
+    "brand": "Tempus Fugit",
+    "category": "liqueur",
+    "subcategory": "mint_liqueur",
+    "abv": 28.0,
+    "sugarContent": 40.0,
+    "acidPH": 6.0,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 93,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.95,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Switzerland / France",
+    "rarity": "uncommon",
+    "colorHex": "#EAF7EE",
+    "description": "Colourless mint liqueur. Green versions differ mainly in colour.",
+    "descriptionZh": "透明的薄荷利口酒；綠色版本的差別主要在顏色。",
+    "substitutes": [],
+    "tags": [
+      "mint"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Tempus Fugit Spirits",
+        "url": "https://www.tempusfugitspirits.com/products/creme-de-menthe-glaciale/"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "creme-de-cassis",
+    "name": "Gabriel Boudier Crème de Cassis de Dijon",
+    "nameZh": "Gabriel Boudier 第戎黑醋栗利口酒",
+    "brand": "Gabriel Boudier",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 20.0,
+    "sugarContent": 45.0,
+    "acidPH": 3.2,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 85,
+    "flavorVector": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "berry"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Dijon, France",
+    "rarity": "common",
+    "colorHex": "#4A0E2A",
+    "description": "Blackcurrant liqueur. EU rules require more than 400 g of sugar per litre.",
+    "descriptionZh": "黑醋栗利口酒。歐盟規定每公升含糖須超過 400 克。",
+    "substitutes": [
+      "chambord",
+      "creme-de-mure"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Difford's Guide: Gabriel Boudier Crème de Cassis de Dijon",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/2992/gabriel-boudier-creme-de-cassis-de-dijon"
+      },
+      "sugarContent": {
+        "name": "IWSC",
+        "url": "https://www.iwsc.net/results/detail/101281/crme-de-cassis-de-dijon"
+      }
+    },
+    "calculated": [
+      "bitterUnit",
+      "caloriesPer30ml"
+    ],
+    "estimated": [
+      "acidPH",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "creme-de-mure",
+    "name": "Giffard Crème de Mûre",
+    "nameZh": "Giffard 黑莓利口酒",
+    "brand": "Giffard",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 16.0,
+    "sugarContent": 30.0,
+    "acidPH": 3.4,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 61,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.95,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "berry"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Angers, France",
+    "rarity": "uncommon",
+    "colorHex": "#3A1030",
+    "description": "Blackberry liqueur, the one used in a Bramble.",
+    "descriptionZh": "黑莓利口酒，荊棘（Bramble）使用的就是這一種。",
+    "substitutes": [
+      "chambord",
+      "creme-de-cassis"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Difford's Guide: Giffard Crème de Mûre",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/1615/giffard-creme-de-mure"
+      }
+    },
+    "calculated": [
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "peach-liqueur",
+    "name": "Giffard Crème de Pêche de Vigne",
+    "nameZh": "Giffard 葡萄園水蜜桃利口酒",
+    "brand": "Giffard",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 16.0,
+    "sugarContent": 30.0,
+    "acidPH": 3.8,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 61,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "stone_fruit",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Angers, France",
+    "rarity": "common",
+    "colorHex": "#E8A06A",
+    "description": "Liqueur of vineyard peaches. American peach schnapps is drier and more neutral.",
+    "descriptionZh": "以葡萄園水蜜桃浸漬的利口酒。美式的 Peach Schnapps 較不甜，風味也較中性。",
+    "substitutes": [
+      "apricot-liqueur"
+    ],
+    "tags": [
+      "fruity"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Difford's Guide: Giffard Crème de Pêche de Vigne",
+        "url": "https://www.diffordsguide.com/beer-wine-spirits/863/giffard-crme-de-peche-de-vigne"
+      }
+    },
+    "calculated": [
+      "bitterUnit"
+    ],
+    "estimated": [
+      "acidPH",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "allspice-dram",
+    "name": "St. Elizabeth Allspice Dram",
+    "nameZh": "St. Elizabeth 多香果利口酒",
+    "brand": "St. Elizabeth",
+    "category": "liqueur",
+    "subcategory": "spice_liqueur",
+    "abv": 22.5,
+    "sugarContent": 25.0,
+    "acidPH": 5.0,
+    "bitterUnit": 20,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy",
+      "earthy",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Austria",
+    "rarity": "uncommon",
+    "colorHex": "#5A2E14",
+    "description": "Rum-based liqueur of allspice berries, a staple of tiki recipes. Also sold as pimento dram.",
+    "descriptionZh": "以多香果浸漬的蘭姆基底利口酒，提基酒譜常用，也稱 Pimento Dram。",
+    "substitutes": [],
+    "tags": [
+      "spice",
+      "tiki"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "amaro-nonino",
+    "name": "Amaro Nonino Quintessentia",
+    "nameZh": "諾尼諾 Quintessentia 苦酒",
+    "brand": "Nonino",
+    "category": "liqueur",
+    "subcategory": "amaro",
+    "abv": 35.0,
+    "sugarContent": 20.0,
+    "acidPH": 5.0,
+    "bitterUnit": 40,
+    "caloriesPer30ml": 81,
+    "flavorVector": [
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.5,
+      0.0,
+      0.2
+    ],
+    "flavorTags": [
+      "herbal",
+      "bitter",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Friuli, Italy",
+    "rarity": "uncommon",
+    "colorHex": "#A5652A",
+    "description": "Amaro on a base of aged grape distillate, the one specified for a Paper Plane.",
+    "descriptionZh": "以陳年葡萄蒸餾酒為基底的苦酒，紙飛機酒譜指定使用。",
+    "substitutes": [
+      "amaro-montenegro"
+    ],
+    "tags": [
+      "amaro"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "chartreuse-yellow",
+    "name": "Yellow Chartreuse",
+    "nameZh": "黃色夏特勒茲修道院利口酒",
+    "brand": "Chartreuse",
+    "category": "liqueur",
+    "subcategory": "herbal_liqueur",
+    "abv": 43.0,
+    "sugarContent": 31.0,
+    "acidPH": 5.5,
+    "bitterUnit": 20,
+    "caloriesPer30ml": 107,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.8,
+      0.5,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.3,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Voiron, France",
+    "rarity": "rare",
+    "colorHex": "#E0C83A",
+    "description": "Milder and sweeter than Green Chartreuse.",
+    "descriptionZh": "比綠色夏特勒茲溫和，也更甜。",
+    "substitutes": [
+      "chartreuse-green",
+      "benedictine"
+    ],
+    "tags": [
+      "herbal"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Chartreuse",
+        "url": "https://www.chartreuse.fr/en/products/yellow-chartreuse"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "fresh-lime",
+    "name": "Fresh Lime",
+    "nameZh": "新鮮萊姆",
+    "category": "fresh",
+    "subcategory": "citrus_fruit",
+    "abv": 0,
+    "sugarContent": 1.7,
+    "acidPH": 2.2,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 9,
+    "flavorVector": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "rarity": "common",
+    "colorHex": "#8DB92E",
+    "description": "Whole lime for muddling, wedges and wheels.",
+    "descriptionZh": "搗壓、切角或切片使用的整顆萊姆。",
+    "substitutes": [
+      "fresh-lime-juice"
+    ],
+    "tags": [
+      "citrus"
+    ],
+    "sources": {
+      "sugarContent": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/168155/nutrients"
+      },
+      "caloriesPer30ml": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/168155/nutrients"
+      }
+    },
+    "calculated": [
+      "abv"
+    ],
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "flavorVector"
+    ]
+  },
+  {
+    "id": "beefeater-gin",
+    "name": "Beefeater London Dry Gin",
+    "nameZh": "英人牌倫敦乾琴酒",
+    "brand": "Beefeater",
+    "category": "base_spirit",
+    "subcategory": "london_dry_gin",
+    "abv": 44.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 15,
+    "caloriesPer30ml": 73,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.4,
+      0.3,
+      0.1,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "London, England",
+    "rarity": "common",
+    "colorHex": "#F5F0E8",
+    "description": "London Dry gin. Bottled at 44% in the US and 40% in many other markets.",
+    "descriptionZh": "倫敦乾琴酒。美國版為 44%，其他許多市場為 40%。",
+    "substitutes": [
+      "tanqueray-gin"
+    ],
+    "tags": [
+      "london-dry-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "bombay-sapphire",
+    "name": "Bombay Sapphire",
+    "nameZh": "龐貝藍鑽琴酒",
+    "brand": "Bombay",
+    "category": "base_spirit",
+    "subcategory": "london_dry_gin",
+    "abv": 47.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 78,
+    "flavorVector": [
+      0.15,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.55,
+      0.2,
+      0.1,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.15,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "England",
+    "rarity": "common",
+    "colorHex": "#F5F0E8",
+    "description": "London Dry gin. Bottled at 47% in the US and 40% in the UK.",
+    "descriptionZh": "倫敦乾琴酒。美國版為 47%，英國版為 40%。",
+    "substitutes": [
+      "tanqueray-gin",
+      "hendricks-gin"
+    ],
+    "tags": [
+      "london-dry-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "plymouth-gin",
+    "name": "Plymouth Gin",
+    "nameZh": "普利茅斯琴酒",
+    "brand": "Plymouth",
+    "category": "base_spirit",
+    "subcategory": "plymouth_gin",
+    "abv": 41.2,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 68,
+    "flavorVector": [
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.82,
+      0.35,
+      0.3,
+      0.05,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.15,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Plymouth, England",
+    "rarity": "common",
+    "colorHex": "#F5F0E8",
+    "description": "The gin made in the port city of Plymouth.",
+    "descriptionZh": "產自英格蘭港都普利茅斯的琴酒。",
+    "substitutes": [
+      "tanqueray-gin",
+      "old-tom-gin"
+    ],
+    "tags": [
+      "plymouth-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "sipsmith-gin",
+    "name": "Sipsmith London Dry Gin",
+    "nameZh": "Sipsmith 倫敦乾琴酒",
+    "brand": "Sipsmith",
+    "category": "base_spirit",
+    "subcategory": "london_dry_gin",
+    "abv": 41.6,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 15,
+    "caloriesPer30ml": 69,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.4,
+      0.3,
+      0.1,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "London, England",
+    "rarity": "common",
+    "colorHex": "#F5F0E8",
+    "description": "London Dry gin from a London craft distillery.",
+    "descriptionZh": "倫敦的工藝蒸餾廠生產的倫敦乾琴酒。",
+    "substitutes": [
+      "tanqueray-gin"
+    ],
+    "tags": [
+      "london-dry-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "the-botanist-gin",
+    "name": "The Botanist Islay Dry Gin",
+    "nameZh": "The Botanist 艾雷島琴酒",
+    "brand": "The Botanist",
+    "category": "base_spirit",
+    "subcategory": "scottish_gin",
+    "abv": 46.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 76,
+    "flavorVector": [
+      0.15,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.55,
+      0.2,
+      0.1,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.15,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Islay, Scotland",
+    "rarity": "uncommon",
+    "colorHex": "#F5F0E8",
+    "description": "Dry gin made on Islay, an island better known for whisky.",
+    "descriptionZh": "產自艾雷島的琴酒，該島以威士忌聞名。",
+    "substitutes": [
+      "tanqueray-gin",
+      "hendricks-gin"
+    ],
+    "tags": [
+      "scottish-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "monkey-47",
+    "name": "Monkey 47 Schwarzwald Dry Gin",
+    "nameZh": "猴子 47 黑森林琴酒",
+    "brand": "Monkey 47",
+    "category": "base_spirit",
+    "subcategory": "german_gin",
+    "abv": 47.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 78,
+    "flavorVector": [
+      0.25,
+      0.05,
+      0.0,
+      0.0,
+      0.55,
+      0.75,
+      0.15,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.05,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Black Forest, Germany",
+    "rarity": "uncommon",
+    "colorHex": "#F2EDE5",
+    "description": "Black Forest gin bottled at 47%.",
+    "descriptionZh": "德國黑森林的琴酒，酒精度 47%。",
+    "substitutes": [
+      "hendricks-gin",
+      "roku-gin"
+    ],
+    "tags": [
+      "german-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "nikka-coffey-gin",
+    "name": "Nikka Coffey Gin",
+    "nameZh": "Nikka 科菲琴酒",
+    "brand": "Nikka",
+    "category": "base_spirit",
+    "subcategory": "japanese_gin",
+    "abv": 47.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 78,
+    "flavorVector": [
+      0.3,
+      0.1,
+      0.0,
+      0.0,
+      0.5,
+      0.8,
+      0.2,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "herbal",
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Japan",
+    "rarity": "uncommon",
+    "colorHex": "#F0EDE3",
+    "description": "Japanese gin named after the Coffey still used to make it.",
+    "descriptionZh": "日本琴酒，名稱取自製作時使用的科菲式蒸餾器。",
+    "substitutes": [
+      "roku-gin"
+    ],
+    "tags": [
+      "japanese-gin"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "ketel-one",
+    "name": "Ketel One Vodka",
+    "nameZh": "坎特一號伏特加",
+    "brand": "Ketel One",
+    "category": "base_spirit",
+    "subcategory": "vodka",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.05,
+      0.05,
+      0.1,
+      0.0,
+      0.0,
+      0.05
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Netherlands",
+    "rarity": "common",
+    "colorHex": "#FAFAFA",
+    "description": "Dutch wheat vodka.",
+    "descriptionZh": "荷蘭小麥伏特加。",
+    "substitutes": [
+      "vodka",
+      "belvedere"
+    ],
+    "tags": [
+      "vodka"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "titos-vodka",
+    "name": "Tito's Handmade Vodka",
+    "nameZh": "Tito's 手工伏特加",
+    "brand": "Tito's",
+    "category": "base_spirit",
+    "subcategory": "vodka",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.0,
+      0.05,
+      0.05,
+      0.05,
+      0.0,
+      0.0,
+      0.05
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Texas, USA",
+    "rarity": "common",
+    "colorHex": "#FAFAFA",
+    "description": "Texan corn vodka.",
+    "descriptionZh": "美國德州的玉米伏特加。",
+    "substitutes": [
+      "vodka",
+      "grey-goose"
+    ],
+    "tags": [
+      "vodka"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "diplomatico-reserva-exclusiva",
+    "name": "Diplomático Reserva Exclusiva",
+    "nameZh": "Diplomático Reserva Exclusiva 蘭姆酒",
+    "brand": "Diplomático",
+    "category": "base_spirit",
+    "subcategory": "aged_rum",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.9,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.4,
+      0.1,
+      0.3,
+      0.1,
+      0.05,
+      0.25,
+      0.1,
+      0.1,
+      0.2,
+      0.65,
+      0.75,
+      0.1,
+      0.1,
+      0.55
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Venezuela",
+    "rarity": "uncommon",
+    "colorHex": "#8B5A2B",
+    "description": "Aged Venezuelan rum in a rounded, sweeter style.",
+    "descriptionZh": "委內瑞拉陳年蘭姆，風格圓潤偏甜。",
+    "substitutes": [
+      "aged-rum",
+      "havana-club-7"
+    ],
+    "tags": [
+      "aged-rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "goslings-black-seal",
+    "name": "Goslings Black Seal Rum",
+    "nameZh": "Goslings 黑海豹蘭姆酒",
+    "brand": "Goslings",
+    "category": "base_spirit",
+    "subcategory": "dark_rum",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.6,
+      0.3,
+      0.3,
+      0.0,
+      0.1,
+      0.2,
+      0.1,
+      0.2,
+      0.3,
+      0.7,
+      0.8,
+      0.1,
+      0.1,
+      0.4
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "tropical"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Bermuda",
+    "rarity": "common",
+    "colorHex": "#3B1E08",
+    "description": "Bermudian dark rum, the one the IBA specifies for a Dark 'n' Stormy.",
+    "descriptionZh": "百慕達深色蘭姆，IBA 的黑色風暴酒譜指定使用。",
+    "substitutes": [
+      "dark-rum"
+    ],
+    "tags": [
+      "dark-rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "smith-and-cross",
+    "name": "Smith & Cross Traditional Jamaica Rum",
+    "nameZh": "Smith & Cross 傳統牙買加蘭姆酒",
+    "brand": "Smith & Cross",
+    "category": "base_spirit",
+    "subcategory": "navy_strength_rum",
+    "abv": 57.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 94,
+    "flavorVector": [
+      0.1,
+      0.5,
+      0.15,
+      0.3,
+      0.05,
+      0.1,
+      0.25,
+      0.15,
+      0.15,
+      0.25,
+      0.6,
+      0.7,
+      0.1,
+      0.15,
+      0.5
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "tropical"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jamaica",
+    "rarity": "uncommon",
+    "colorHex": "#3B1E08",
+    "description": "Navy-strength Jamaican pot still rum.",
+    "descriptionZh": "海軍強度的牙買加壺式蒸餾蘭姆。",
+    "substitutes": [
+      "dark-rum",
+      "appleton-estate-12"
+    ],
+    "tags": [
+      "navy-strength-rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "mount-gay-eclipse",
+    "name": "Mount Gay Eclipse",
+    "nameZh": "Mount Gay Eclipse 蘭姆酒",
+    "brand": "Mount Gay",
+    "category": "base_spirit",
+    "subcategory": "gold_rum",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.9,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.4,
+      0.1,
+      0.3,
+      0.1,
+      0.05,
+      0.25,
+      0.1,
+      0.1,
+      0.2,
+      0.65,
+      0.75,
+      0.1,
+      0.1,
+      0.55
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Barbados",
+    "rarity": "common",
+    "colorHex": "#8B5A2B",
+    "description": "Gold rum from Barbados.",
+    "descriptionZh": "巴貝多的金色蘭姆。",
+    "substitutes": [
+      "aged-rum",
+      "havana-club-7"
+    ],
+    "tags": [
+      "gold-rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "planteray-oftd",
+    "name": "Planteray O.F.T.D. Overproof Rum",
+    "nameZh": "Planteray O.F.T.D. 高濃度蘭姆酒",
+    "brand": "Planteray",
+    "category": "base_spirit",
+    "subcategory": "overproof_rum",
+    "abv": 69.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 114,
+    "flavorVector": [
+      0.1,
+      0.5,
+      0.15,
+      0.3,
+      0.05,
+      0.1,
+      0.25,
+      0.15,
+      0.15,
+      0.25,
+      0.6,
+      0.7,
+      0.1,
+      0.15,
+      0.5
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "tropical"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Caribbean blend",
+    "rarity": "uncommon",
+    "colorHex": "#3B1E08",
+    "description": "Overproof blend for tiki drinks. The brand was called Plantation until 2024.",
+    "descriptionZh": "用於提基調酒的高濃度調和蘭姆。品牌原名 Plantation，2024 年更名。",
+    "substitutes": [
+      "dark-rum",
+      "appleton-estate-12"
+    ],
+    "tags": [
+      "overproof-rum"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "don-julio-blanco",
+    "name": "Don Julio Blanco",
+    "nameZh": "唐胡立歐白龍舌蘭",
+    "brand": "Don Julio",
+    "category": "base_spirit",
+    "subcategory": "blanco_tequila",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.25,
+      0.1,
+      0.0,
+      0.0,
+      0.35,
+      0.05,
+      0.35,
+      0.35,
+      0.0,
+      0.0,
+      0.05,
+      0.0,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy",
+      "herbal",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jalisco, Mexico",
+    "rarity": "common",
+    "colorHex": "#FAFAF5",
+    "description": "Unaged tequila from the highlands of Jalisco.",
+    "descriptionZh": "哈利斯科高地的未陳年龍舌蘭。",
+    "substitutes": [
+      "patron-silver",
+      "el-jimador-blanco-tequila"
+    ],
+    "tags": [
+      "blanco-tequila"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "don-julio-1942",
+    "name": "Don Julio 1942",
+    "nameZh": "唐胡立歐 1942 陳年龍舌蘭",
+    "brand": "Don Julio",
+    "category": "base_spirit",
+    "subcategory": "anejo_tequila",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.5,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.3,
+      0.2,
+      0.0,
+      0.1,
+      0.4,
+      0.4,
+      0.1,
+      0.0,
+      0.3
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jalisco, Mexico",
+    "rarity": "rare",
+    "colorHex": "#E8D5A0",
+    "description": "Añejo tequila, made for sipping.",
+    "descriptionZh": "陳年（Añejo）龍舌蘭，適合純飲。",
+    "substitutes": [
+      "casamigos-reposado"
+    ],
+    "tags": [
+      "anejo-tequila"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "fortaleza-blanco",
+    "name": "Fortaleza Blanco",
+    "nameZh": "Fortaleza 白龍舌蘭",
+    "brand": "Fortaleza",
+    "category": "base_spirit",
+    "subcategory": "blanco_tequila",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.25,
+      0.1,
+      0.0,
+      0.0,
+      0.35,
+      0.05,
+      0.35,
+      0.35,
+      0.0,
+      0.0,
+      0.05,
+      0.0,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy",
+      "herbal",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Tequila, Jalisco, Mexico",
+    "rarity": "uncommon",
+    "colorHex": "#FAFAF5",
+    "description": "Unaged tequila from the town of Tequila.",
+    "descriptionZh": "產自龍舌蘭鎮的未陳年龍舌蘭。",
+    "substitutes": [
+      "patron-silver",
+      "el-jimador-blanco-tequila"
+    ],
+    "tags": [
+      "blanco-tequila"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "fortaleza-reposado",
+    "name": "Fortaleza Reposado",
+    "nameZh": "Fortaleza 微陳龍舌蘭",
+    "brand": "Fortaleza",
+    "category": "base_spirit",
+    "subcategory": "reposado_tequila",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.5,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.3,
+      0.2,
+      0.0,
+      0.1,
+      0.4,
+      0.4,
+      0.1,
+      0.0,
+      0.3
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Tequila, Jalisco, Mexico",
+    "rarity": "uncommon",
+    "colorHex": "#E8D5A0",
+    "description": "The rested version of Fortaleza.",
+    "descriptionZh": "Fortaleza 的短期陳年版本。",
+    "substitutes": [
+      "casamigos-reposado"
+    ],
+    "tags": [
+      "reposado-tequila"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "espolon-blanco",
+    "name": "Espolòn Blanco",
+    "nameZh": "Espolòn 白龍舌蘭",
+    "brand": "Espolòn",
+    "category": "base_spirit",
+    "subcategory": "blanco_tequila",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.25,
+      0.1,
+      0.0,
+      0.0,
+      0.35,
+      0.05,
+      0.35,
+      0.35,
+      0.0,
+      0.0,
+      0.05,
+      0.0,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "spicy",
+      "herbal",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Jalisco, Mexico",
+    "rarity": "common",
+    "colorHex": "#FAFAF5",
+    "description": "Unaged 100% agave tequila.",
+    "descriptionZh": "未陳年的 100% 龍舌蘭酒。",
+    "substitutes": [
+      "patron-silver",
+      "el-jimador-blanco-tequila"
+    ],
+    "tags": [
+      "blanco-tequila"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "hibiki-harmony",
+    "name": "Hibiki Japanese Harmony",
+    "nameZh": "響 和風醇韻",
+    "brand": "Hibiki",
+    "category": "base_spirit",
+    "subcategory": "japanese_whisky",
+    "abv": 43.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 71,
+    "flavorVector": [
+      0.1,
+      0.1,
+      0.0,
+      0.3,
+      0.1,
+      0.3,
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.4,
+      0.3,
+      0.1,
+      0.1,
+      0.3
+    ],
+    "flavorTags": [
+      "vanilla",
+      "stone_fruit",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Japan",
+    "rarity": "rare",
+    "colorHex": "#E0C870",
+    "description": "Suntory's blended whisky without an age statement.",
+    "descriptionZh": "三得利的無年份調和威士忌。",
+    "substitutes": [
+      "japanese-whisky"
+    ],
+    "tags": [
+      "japanese-whisky"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "nikka-from-the-barrel",
+    "name": "Nikka From The Barrel",
+    "nameZh": "Nikka From The Barrel 調和威士忌",
+    "brand": "Nikka",
+    "category": "base_spirit",
+    "subcategory": "japanese_whisky",
+    "abv": 51.4,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 15,
+    "caloriesPer30ml": 85,
+    "flavorVector": [
+      0.05,
+      0.05,
+      0.05,
+      0.2,
+      0.15,
+      0.2,
+      0.2,
+      0.1,
+      0.25,
+      0.15,
+      0.45,
+      0.45,
+      0.15,
+      0.15,
+      0.4
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Japan",
+    "rarity": "uncommon",
+    "colorHex": "#E0C870",
+    "description": "A blend of more than a hundred malt and grain whiskies, mainly from Yoichi and Miyagikyo.",
+    "descriptionZh": "由上百種麥芽與穀物原酒調和，主要來自余市與宮城峽蒸餾所。",
+    "substitutes": [
+      "japanese-whisky",
+      "scotch-whisky"
+    ],
+    "tags": [
+      "japanese-whisky"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Nikka",
+        "url": "https://nikka.com/en/brands/fromthebarrel/"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "nikka-yoichi",
+    "name": "Nikka Yoichi Single Malt",
+    "nameZh": "余市單一麥芽威士忌",
+    "brand": "Nikka",
+    "category": "base_spirit",
+    "subcategory": "japanese_single_malt",
+    "abv": 45.0,
+    "sugarContent": 0,
+    "acidPH": 6.9,
+    "bitterUnit": 18,
+    "caloriesPer30ml": 75,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.05,
+      0.1,
+      0.4,
+      0.05,
+      0.25,
+      0.45,
+      0.62,
+      0.1,
+      0.25,
+      0.2,
+      0.2,
+      0.25,
+      0.45
+    ],
+    "flavorTags": [
+      "smoky",
+      "oak",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Yoichi, Hokkaido, Japan",
+    "rarity": "uncommon",
+    "colorHex": "#C8B040",
+    "description": "Single malt from Nikka's Hokkaido distillery.",
+    "descriptionZh": "Nikka 北海道余市蒸餾所的單一麥芽。",
+    "substitutes": [
+      "hakushu-12",
+      "laphroaig-scotch"
+    ],
+    "tags": [
+      "japanese-single-malt"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "nikka-miyagikyo",
+    "name": "Nikka Miyagikyo Single Malt",
+    "nameZh": "宮城峽單一麥芽威士忌",
+    "brand": "Nikka",
+    "category": "base_spirit",
+    "subcategory": "japanese_single_malt",
+    "abv": 45.0,
+    "sugarContent": 0,
+    "acidPH": 6.9,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 75,
+    "flavorVector": [
+      0.1,
+      0.05,
+      0.05,
+      0.2,
+      0.3,
+      0.2,
+      0.15,
+      0.15,
+      0.15,
+      0.1,
+      0.35,
+      0.25,
+      0.1,
+      0.1,
+      0.35
+    ],
+    "flavorTags": [
+      "vanilla",
+      "oak",
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Miyagi, Japan",
+    "rarity": "uncommon",
+    "colorHex": "#C8B040",
+    "description": "Single malt from Nikka's second distillery, near Sendai.",
+    "descriptionZh": "Nikka 第二座蒸餾所的單一麥芽，位於仙台近郊。",
+    "substitutes": [
+      "hakushu-12",
+      "japanese-whisky"
+    ],
+    "tags": [
+      "japanese-single-malt"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "kavalan-classic",
+    "name": "Kavalan Classic Single Malt",
+    "nameZh": "噶瑪蘭經典單一麥芽威士忌",
+    "brand": "Kavalan",
+    "category": "base_spirit",
+    "subcategory": "taiwanese_single_malt",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 15,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.05,
+      0.05,
+      0.05,
+      0.2,
+      0.15,
+      0.2,
+      0.2,
+      0.1,
+      0.25,
+      0.15,
+      0.45,
+      0.45,
+      0.15,
+      0.15,
+      0.4
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "宜蘭，臺灣",
+    "rarity": "uncommon",
+    "colorHex": "#A0600A",
+    "description": "Single malt from Yilan, Taiwan. Bottled at 40% in most markets and 43% in the US.",
+    "descriptionZh": "產自宜蘭的單一麥芽威士忌。多數市場為 40%，美國版為 43%。",
+    "substitutes": [
+      "scotch-whisky",
+      "japanese-whisky"
+    ],
+    "tags": [
+      "taiwanese-single-malt"
+    ],
+    "sources": {
+      "abv": {
+        "name": "The Whisky Exchange",
+        "url": "https://www.thewhiskyexchange.com/p/18083"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "lagavulin-16",
+    "name": "Lagavulin 16 Year",
+    "nameZh": "樂加維林 16 年",
+    "brand": "Lagavulin",
+    "category": "base_spirit",
+    "subcategory": "islay_single_malt",
+    "abv": 43.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 25,
+    "caloriesPer30ml": 71,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.3,
+      0.0,
+      0.3,
+      0.6,
+      0.95,
+      0.1,
+      0.2,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "flavorTags": [
+      "smoky",
+      "earthy",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Islay, Scotland",
+    "rarity": "uncommon",
+    "colorHex": "#C68E17",
+    "description": "Peated Islay single malt, the one the IBA specifies to float on a Penicillin.",
+    "descriptionZh": "帶泥煤的艾雷島單一麥芽，IBA 的盤尼西林酒譜指定浮在表面。",
+    "substitutes": [
+      "laphroaig-scotch"
+    ],
+    "tags": [
+      "islay-single-malt"
+    ],
+    "aging": "16 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "talisker-10",
+    "name": "Talisker 10 Year",
+    "nameZh": "泰斯卡 10 年",
+    "brand": "Talisker",
+    "category": "base_spirit",
+    "subcategory": "island_single_malt",
+    "abv": 45.8,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 22,
+    "caloriesPer30ml": 76,
+    "flavorVector": [
+      0.05,
+      0.0,
+      0.05,
+      0.1,
+      0.25,
+      0.05,
+      0.3,
+      0.4,
+      0.72,
+      0.15,
+      0.35,
+      0.4,
+      0.25,
+      0.3,
+      0.5
+    ],
+    "flavorTags": [
+      "smoky",
+      "oak",
+      "earthy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Isle of Skye, Scotland",
+    "rarity": "common",
+    "colorHex": "#C68E17",
+    "description": "Single malt from the Isle of Skye.",
+    "descriptionZh": "蘇格蘭天空島的單一麥芽。",
+    "substitutes": [
+      "laphroaig-scotch",
+      "scotch-whisky"
+    ],
+    "tags": [
+      "island-single-malt"
+    ],
+    "aging": "10 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "glenfiddich-12",
+    "name": "Glenfiddich 12 Year",
+    "nameZh": "格蘭菲迪 12 年",
+    "brand": "Glenfiddich",
+    "category": "base_spirit",
+    "subcategory": "speyside_single_malt",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 16,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.1,
+      0.15,
+      0.15,
+      0.1,
+      0.25,
+      0.15,
+      0.25,
+      0.2,
+      0.5,
+      0.5,
+      0.15,
+      0.15,
+      0.4
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Speyside, Scotland",
+    "rarity": "common",
+    "colorHex": "#D4A847",
+    "description": "Speyside single malt.",
+    "descriptionZh": "蘇格蘭斯貝賽的單一麥芽。",
+    "substitutes": [
+      "irish-whiskey",
+      "scotch-whisky"
+    ],
+    "tags": [
+      "speyside-single-malt"
+    ],
+    "aging": "12 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "macallan-12-sherry-oak",
+    "name": "The Macallan 12 Year Sherry Oak",
+    "nameZh": "麥卡倫 12 年雪莉桶",
+    "brand": "The Macallan",
+    "category": "base_spirit",
+    "subcategory": "speyside_single_malt",
+    "abv": 43.0,
+    "sugarContent": 0,
+    "acidPH": 5.2,
+    "bitterUnit": 16,
+    "caloriesPer30ml": 71,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.05,
+      0.2,
+      0.2,
+      0.25,
+      0.45,
+      0.35,
+      0.55,
+      0.2,
+      0.25,
+      0.55
+    ],
+    "flavorTags": [
+      "oak",
+      "caramel",
+      "nutty"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Speyside, Scotland",
+    "rarity": "uncommon",
+    "colorHex": "#A0600A",
+    "description": "Speyside single malt matured in sherry-seasoned oak. 40% in some markets.",
+    "descriptionZh": "於雪莉桶熟成的斯貝賽單一麥芽。部分市場為 40%。",
+    "substitutes": [
+      "scotch-whisky",
+      "sherry-oloroso"
+    ],
+    "tags": [
+      "speyside-single-malt"
+    ],
+    "aging": "12 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "redbreast-12",
+    "name": "Redbreast 12 Year",
+    "nameZh": "知更鳥 12 年愛爾蘭威士忌",
+    "brand": "Redbreast",
+    "category": "base_spirit",
+    "subcategory": "irish_whiskey",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.1,
+      0.2,
+      0.1,
+      0.1,
+      0.2,
+      0.1,
+      0.0,
+      0.2,
+      0.5,
+      0.4,
+      0.1,
+      0.1,
+      0.3
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Ireland",
+    "rarity": "uncommon",
+    "colorHex": "#D4A847",
+    "description": "Irish single pot still whiskey.",
+    "descriptionZh": "愛爾蘭單一壺式蒸餾威士忌。",
+    "substitutes": [
+      "irish-whiskey"
+    ],
+    "tags": [
+      "irish-whiskey"
+    ],
+    "aging": "12 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "four-roses-single-barrel",
+    "name": "Four Roses Single Barrel",
+    "nameZh": "四玫瑰單桶波本威士忌",
+    "brand": "Four Roses",
+    "category": "base_spirit",
+    "subcategory": "bourbon",
+    "abv": 50.0,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 18,
+    "caloriesPer30ml": 83,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.05,
+      0.15,
+      0.05,
+      0.0,
+      0.4,
+      0.15,
+      0.1,
+      0.25,
+      0.65,
+      0.75,
+      0.2,
+      0.1,
+      0.65
+    ],
+    "flavorTags": [
+      "caramel",
+      "vanilla",
+      "oak"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Kentucky, USA",
+    "rarity": "common",
+    "colorHex": "#C27820",
+    "description": "Kentucky bourbon bottled from single barrels.",
+    "descriptionZh": "肯塔基波本，每批出自單一木桶。",
+    "substitutes": [
+      "makers-mark-bourbon",
+      "wild-turkey-101"
+    ],
+    "tags": [
+      "bourbon"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "knob-creek-9",
+    "name": "Knob Creek 9 Year Bourbon",
+    "nameZh": "Knob Creek 9 年波本威士忌",
+    "brand": "Knob Creek",
+    "category": "base_spirit",
+    "subcategory": "bourbon",
+    "abv": 50.0,
+    "sugarContent": 0,
+    "acidPH": 6.5,
+    "bitterUnit": 14,
+    "caloriesPer30ml": 83,
+    "flavorVector": [
+      0.05,
+      0.0,
+      0.05,
+      0.15,
+      0.1,
+      0.05,
+      0.4,
+      0.15,
+      0.05,
+      0.25,
+      0.65,
+      0.65,
+      0.15,
+      0.1,
+      0.65
+    ],
+    "flavorTags": [
+      "vanilla",
+      "oak",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Kentucky, USA",
+    "rarity": "common",
+    "colorHex": "#A05A20",
+    "description": "Nine-year-old Kentucky bourbon at 100 proof.",
+    "descriptionZh": "9 年肯塔基波本，酒精度 50%。",
+    "substitutes": [
+      "wild-turkey-101",
+      "woodford-reserve"
+    ],
+    "tags": [
+      "bourbon"
+    ],
+    "aging": "9 years",
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "michters-rye",
+    "name": "Michter's US★1 Straight Rye",
+    "nameZh": "酩帝裸麥威士忌",
+    "brand": "Michter's",
+    "category": "base_spirit",
+    "subcategory": "rye_whiskey",
+    "abv": 42.4,
+    "sugarContent": 0,
+    "acidPH": 6.8,
+    "bitterUnit": 18,
+    "caloriesPer30ml": 70,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.2,
+      0.0,
+      0.7,
+      0.1,
+      0.05,
+      0.15,
+      0.45,
+      0.5,
+      0.25,
+      0.05,
+      0.55
+    ],
+    "flavorTags": [
+      "spicy",
+      "oak",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Kentucky, USA",
+    "rarity": "uncommon",
+    "colorHex": "#B8651A",
+    "description": "Kentucky straight rye.",
+    "descriptionZh": "肯塔基純裸麥威士忌。",
+    "substitutes": [
+      "rye-whiskey",
+      "bulleit-rye"
+    ],
+    "tags": [
+      "rye-whiskey"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "cachaca-51",
+    "name": "Cachaça 51",
+    "nameZh": "51 卡夏莎",
+    "brand": "51",
+    "category": "base_spirit",
+    "subcategory": "cachaca",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 6.5,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.1,
+      0.2,
+      0.0,
+      0.0,
+      0.3,
+      0.1,
+      0.1,
+      0.2,
+      0.0,
+      0.0,
+      0.1,
+      0.2,
+      0.0,
+      0.0,
+      0.1
+    ],
+    "flavorTags": [
+      "herbal"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "São Paulo, Brazil",
+    "rarity": "common",
+    "colorHex": "#F5F0E0",
+    "description": "Widely sold Brazilian cachaça.",
+    "descriptionZh": "巴西普遍可見的卡夏莎。",
+    "substitutes": [
+      "leblon-cachaca"
+    ],
+    "tags": [
+      "cachaca"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "caravedo-pisco",
+    "name": "Caravedo Puro Quebranta",
+    "nameZh": "Caravedo Quebranta 皮斯可",
+    "brand": "Caravedo",
+    "category": "base_spirit",
+    "subcategory": "pisco",
+    "abv": 40.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 10,
+    "caloriesPer30ml": 66,
+    "flavorVector": [
+      0.3,
+      0.2,
+      0.1,
+      0.5,
+      0.2,
+      0.6,
+      0.1,
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "floral",
+      "stone_fruit",
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Ica, Peru",
+    "rarity": "uncommon",
+    "colorHex": "#F5F3E7",
+    "description": "Peruvian pisco made from Quebranta grapes only.",
+    "descriptionZh": "只用 Quebranta 葡萄的秘魯皮斯可。",
+    "substitutes": [
+      "aperture-pisco"
+    ],
+    "tags": [
+      "pisco"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "linie-aquavit",
+    "name": "Lysholm Linie Aquavit",
+    "nameZh": "Linie 阿夸維特",
+    "brand": "Linie",
+    "category": "base_spirit",
+    "subcategory": "aquavit",
+    "abv": 41.5,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 18,
+    "caloriesPer30ml": 69,
+    "flavorVector": [
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.7,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.2
+    ],
+    "flavorTags": [
+      "herbal",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Norway",
+    "rarity": "uncommon",
+    "colorHex": "#7FBF50",
+    "description": "Norwegian aquavit, a spirit flavoured with caraway.",
+    "descriptionZh": "挪威的阿夸維特，以葛縷子調味的烈酒。",
+    "substitutes": [
+      "absinthe",
+      "vodka"
+    ],
+    "tags": [
+      "aquavit"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "jinro-chamisul-original",
+    "name": "Jinro Chamisul Original",
+    "nameZh": "真露 Chamisul Original 燒酒",
+    "brand": "Jinro",
+    "category": "base_spirit",
+    "subcategory": "soju",
+    "abv": 20.1,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 0,
+    "caloriesPer30ml": 33,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.1
+    ],
+    "flavorTags": [],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "South Korea",
+    "rarity": "common",
+    "colorHex": "#FAFAFA",
+    "description": "Korean soju, roughly half the strength of vodka.",
+    "descriptionZh": "韓國燒酒，酒精度約為伏特加的一半。",
+    "substitutes": [
+      "vodka"
+    ],
+    "tags": [
+      "soju"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "lucid-absinthe",
+    "name": "Lucid Absinthe Supérieure",
+    "nameZh": "Lucid 苦艾酒",
+    "brand": "Lucid",
+    "category": "base_spirit",
+    "subcategory": "absinthe",
+    "abv": 62.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 35,
+    "caloriesPer30ml": 103,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8,
+      0.2,
+      0.5,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "herbal",
+      "bitter",
+      "spicy"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "France",
+    "rarity": "uncommon",
+    "colorHex": "#7FBF50",
+    "description": "Traditional-style absinthe. Dilute with iced water before drinking.",
+    "descriptionZh": "傳統風格苦艾酒，飲用前以冰水稀釋。",
+    "substitutes": [
+      "absinthe"
+    ],
+    "tags": [
+      "absinthe"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "kinmen-kaoliang-58",
+    "name": "Kinmen Kaoliang Liquor 58",
+    "nameZh": "58 度金門高粱酒",
+    "brand": "金門酒廠",
+    "category": "base_spirit",
+    "subcategory": "baijiu",
+    "abv": 58.0,
+    "sugarContent": 0,
+    "acidPH": 7.0,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 96,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.3,
+      0.3,
+      0.4,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "earthy",
+      "spicy",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "金門，臺灣",
+    "rarity": "common",
+    "colorHex": "#FAFAF7",
+    "description": "Taiwanese sorghum spirit made by solid-state fermentation, on sale since 1962.",
+    "descriptionZh": "以固態發酵釀製的高粱蒸餾酒，1962 年問世。",
+    "substitutes": [],
+    "tags": [
+      "baijiu"
+    ],
+    "sources": {
+      "abv": {
+        "name": "自由財經",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/5317787"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "averna",
+    "name": "Averna Amaro Siciliano",
+    "nameZh": "Averna 西西里苦酒",
+    "brand": "Averna",
+    "category": "liqueur",
+    "subcategory": "amaro",
+    "abv": 29.0,
+    "sugarContent": 22.5,
+    "acidPH": 4.8,
+    "bitterUnit": 50,
+    "caloriesPer30ml": 74,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.55,
+      0.15,
+      0.15,
+      0.25,
+      0.0,
+      0.1,
+      0.15,
+      0.3,
+      0.65,
+      0.15,
+      0.05
+    ],
+    "flavorTags": [
+      "bitter",
+      "herbal",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Sicily, Italy",
+    "rarity": "common",
+    "colorHex": "#8B4513",
+    "description": "Sicilian amaro, sweeter and less bitter than fernet.",
+    "descriptionZh": "西西里苦酒，比費奈特甜，苦味也較輕。",
+    "substitutes": [
+      "amaro-montenegro",
+      "cynar"
+    ],
+    "tags": [
+      "amaro"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "ramazzotti",
+    "name": "Amaro Ramazzotti",
+    "nameZh": "Ramazzotti 苦酒",
+    "brand": "Ramazzotti",
+    "category": "liqueur",
+    "subcategory": "amaro",
+    "abv": 30.0,
+    "sugarContent": 22.5,
+    "acidPH": 4.8,
+    "bitterUnit": 50,
+    "caloriesPer30ml": 76,
+    "flavorVector": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.55,
+      0.15,
+      0.15,
+      0.25,
+      0.0,
+      0.1,
+      0.15,
+      0.3,
+      0.65,
+      0.15,
+      0.05
+    ],
+    "flavorTags": [
+      "bitter",
+      "herbal",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Milan, Italy",
+    "rarity": "common",
+    "colorHex": "#8B4513",
+    "description": "Milanese amaro.",
+    "descriptionZh": "米蘭的苦酒。",
+    "substitutes": [
+      "amaro-montenegro",
+      "cynar"
+    ],
+    "tags": [
+      "amaro"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "cherry-heering",
+    "name": "Cherry Heering",
+    "nameZh": "希琳櫻桃利口酒",
+    "brand": "Heering",
+    "category": "liqueur",
+    "subcategory": "cherry_liqueur",
+    "abv": 24.0,
+    "sugarContent": 25.0,
+    "acidPH": 4.5,
+    "bitterUnit": 5,
+    "caloriesPer30ml": 69,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "stone_fruit",
+      "berry"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Denmark",
+    "rarity": "common",
+    "colorHex": "#6A0F1C",
+    "description": "Danish cherry liqueur, the classic choice for a Blood and Sand.",
+    "descriptionZh": "丹麥櫻桃利口酒，血與沙的經典選擇。",
+    "substitutes": [
+      "cherry-liqueur"
+    ],
+    "tags": [
+      "cherry-liqueur"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "creme-de-pamplemousse",
+    "name": "Giffard Crème de Pamplemousse Rose",
+    "nameZh": "Giffard 粉紅葡萄柚利口酒",
+    "brand": "Giffard",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 16.0,
+    "sugarContent": 30.0,
+    "acidPH": 3.2,
+    "bitterUnit": 8,
+    "caloriesPer30ml": 61,
+    "flavorVector": [
+      0.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "citrus"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Angers, France",
+    "rarity": "uncommon",
+    "colorHex": "#F2A08A",
+    "description": "Pink grapefruit liqueur.",
+    "descriptionZh": "粉紅葡萄柚利口酒。",
+    "substitutes": [
+      "grapefruit-soda"
+    ],
+    "tags": [
+      "fruit-liqueur"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "banane-du-bresil",
+    "name": "Giffard Banane du Brésil",
+    "nameZh": "Giffard 巴西香蕉利口酒",
+    "brand": "Giffard",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 25.0,
+    "sugarContent": 30.0,
+    "acidPH": 5.5,
+    "bitterUnit": 2,
+    "caloriesPer30ml": 76,
+    "flavorVector": [
+      0.0,
+      0.95,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.3,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical",
+      "caramel"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Angers, France",
+    "rarity": "uncommon",
+    "colorHex": "#E3B23C",
+    "description": "Banana liqueur.",
+    "descriptionZh": "香蕉利口酒。",
+    "substitutes": [
+      "coconut-cream",
+      "licor-43"
+    ],
+    "tags": [
+      "fruit-liqueur"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "lichi-li",
+    "name": "Giffard Lichi-Li",
+    "nameZh": "Giffard 荔枝利口酒",
+    "brand": "Giffard",
+    "category": "liqueur",
+    "subcategory": "fruit_liqueur",
+    "abv": 18.0,
+    "sugarContent": 30.0,
+    "acidPH": 5.2,
+    "bitterUnit": 2,
+    "caloriesPer30ml": 65,
+    "flavorVector": [
+      0.0,
+      0.8,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "tropical",
+      "floral"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Angers, France",
+    "rarity": "uncommon",
+    "colorHex": "#F7EFE8",
+    "description": "Lychee liqueur.",
+    "descriptionZh": "荔枝利口酒。",
+    "substitutes": [
+      "elderflower-liqueur",
+      "midori"
+    ],
+    "tags": [
+      "fruit-liqueur"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
+    ]
+  },
+  {
+    "id": "mozart-dark-chocolate",
+    "name": "Mozart Dark Chocolate Liqueur",
+    "nameZh": "Mozart 黑巧克力利口酒",
+    "brand": "Mozart",
+    "category": "liqueur",
+    "subcategory": "chocolate_liqueur",
+    "abv": 17.0,
+    "sugarContent": 35.0,
+    "acidPH": 5.5,
+    "bitterUnit": 12,
+    "caloriesPer30ml": 69,
+    "flavorVector": [
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.0,
+      0.4,
+      0.7,
+      0.5,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "flavorTags": [
+      "vanilla",
+      "caramel",
+      "nutty"
+    ],
+    "aroma": [],
+    "taste": [],
+    "finish": "",
+    "origin": "Salzburg, Austria",
+    "rarity": "uncommon",
+    "colorHex": "#3B2005",
+    "description": "Dark chocolate liqueur without cream.",
+    "descriptionZh": "不含鮮奶油的黑巧克力利口酒。",
+    "substitutes": [
+      "creme-de-cacao"
+    ],
+    "tags": [
+      "chocolate-liqueur"
+    ],
+    "sources": {
+      "abv": {
+        "name": "Oregon Liquor and Cannabis Commission, Monthly Pricing",
+        "url": "https://data.oregon.gov/d/vmf2-f83h"
+      }
+    },
+    "estimated": [
+      "acidPH",
+      "bitterUnit",
+      "caloriesPer30ml",
+      "flavorVector",
+      "sugarContent"
     ]
   }
 ]

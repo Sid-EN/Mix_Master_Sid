@@ -3,6 +3,10 @@
 import { loadRecipeData } from '@/lib/recipeData'
 import { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import Link from 'next/link'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
+import { detectBaseSpirit } from '@/lib/baseSpirit'
+import { glassLabel } from '@/lib/glass'
+import { formatAmount } from '@/lib/units'
 
 /* ── Types ────────────────────────────────────────────────── */
 interface ApiRecipe {
@@ -13,11 +17,11 @@ interface ApiRecipe {
   method: string
   glassType: string
   difficulty: number
-  balanceScore: number
-  grade: string
+  balanceScore?: number | null
+  grade?: string
   description: string
   descriptionZh: string
-  ingredients: { slug: string; amount: number; unit: string }[]
+  ingredients: { slug: string; name?: string; nameZh?: string; amount: number; unit: string; isOptional?: boolean }[]
   tags: string[]
   flavorProfile: {
     primaryFlavors: string[]
@@ -38,21 +42,8 @@ const SEGMENT_COLORS = [
   '#D35400', '#8E44AD', '#27AE60', '#F39C12',
 ]
 
-const METHOD_ZH: Record<string, string> = {
-  shake: '🧊 搖盪法', stir: '🥄 攪拌法', build: '🥃 直調法',
-  roll: '🌀 滾動法', throw: '✨ 拋接法',
-}
-
 const GRADE_COLORS: Record<string, string> = {
   A: '#2ECC71', B: '#F39C12', C: '#E67E22', D: '#E74C3C',
-}
-
-const GLASS_ZH: Record<string, string> = {
-  coupe: '碟形杯', 'old-fashioned': '古典杯', highball: '高球杯',
-  martini: '馬丁尼杯', collins: '柯林杯', flute: '笛型杯',
-  'copper-mug': '銅杯', tiki: '提基杯', nick_and_nora: 'Nick & Nora 杯',
-  hurricane: '颶風杯', snifter: '白蘭地杯', rocks: '岩石杯',
-  wine: '葡萄酒杯', julep: '朱利普杯', goblet: '高腳杯',
 }
 
 const DIFFICULTY_OPTIONS = [
@@ -68,7 +59,7 @@ const SPIRIT_OPTIONS = [
   { key: 'gin', label: 'Gin' },
   { key: 'rum', label: 'Rum' },
   { key: 'tequila', label: 'Tequila' },
-  { key: 'whisky', label: 'Whisky' },
+  { key: 'whiskey', label: 'Whiskey' },
   { key: 'brandy', label: 'Brandy' },
 ]
 
@@ -87,18 +78,6 @@ const FLAVOR_LABELS: Record<string, string> = {
 const NUM_SEGMENTS = 10
 
 /* ── Helpers ──────────────────────────────────────────────── */
-function detectBaseSpirit(ingredients: { slug: string }[]): string {
-  if (!ingredients?.length) return 'other'
-  const s = ingredients[0].slug.toLowerCase()
-  if (s.includes('vodka')) return 'vodka'
-  if (s.includes('gin')) return 'gin'
-  if (s.includes('rum') || s.includes('rhum')) return 'rum'
-  if (s.includes('tequila') || s.includes('mezcal')) return 'tequila'
-  if (s.includes('whisk') || s.includes('bourbon') || s.includes('rye') || s.includes('scotch')) return 'whisky'
-  if (s.includes('brandy') || s.includes('cognac')) return 'brandy'
-  return 'other'
-}
-
 function detectStyle(tags: string[]): string[] {
   const styles: string[] = []
   if (tags.includes('classic') || tags.includes('vintage') || tags.includes('prohibition')) styles.push('classic')
@@ -317,14 +296,16 @@ function ResultCard({ recipe }: { recipe: ApiRecipe }) {
         </div>
         <div className="flex items-center gap-2 flex-wrap">
           <span className="font-mono text-[11px] px-2 py-1 border border-charcoal-700 text-charcoal-500 uppercase tracking-wider">
-            {METHOD_ZH[recipe.method] || recipe.method}
+            {METHOD_ICON[recipe.method]} {METHOD_ZH[recipe.method] || recipe.method}
           </span>
-          <span
-            className="font-mono text-xs font-bold px-2 py-1 rounded-sm text-white"
-            style={{ backgroundColor: GRADE_COLORS[recipe.grade] || '#666' }}
-          >
-            {recipe.grade} {recipe.balanceScore}
-          </span>
+          {recipe.grade && (
+            <span
+              className="font-mono text-xs font-bold px-2 py-1 rounded-sm text-white"
+              style={{ backgroundColor: GRADE_COLORS[recipe.grade] || '#666' }}
+            >
+              {recipe.grade} {recipe.balanceScore}
+            </span>
+          )}
         </div>
       </div>
 
@@ -337,7 +318,7 @@ function ResultCard({ recipe }: { recipe: ApiRecipe }) {
           {'⭐'.repeat(mapDifficulty(recipe.difficulty))} 難度
         </span>
         <span className="font-mono text-[11px] px-2 py-0.5 bg-charcoal-800 text-neon-purple rounded">
-          🥂 {GLASS_ZH[recipe.glassType] || recipe.glassType}
+          🥂 {glassLabel(recipe.glassType)}
         </span>
       </div>
 
@@ -368,7 +349,7 @@ function ResultCard({ recipe }: { recipe: ApiRecipe }) {
               key={i}
               className="font-mono text-xs px-2 py-1 bg-charcoal-800 text-text-secondary rounded border border-charcoal-700"
             >
-              {ing.slug.replace(/-/g, ' ')} · {ing.amount}{ing.unit}
+              {ing.nameZh || ing.name || ing.slug.replace(/-/g, ' ')} · {formatAmount(ing.amount, ing.unit, ing.isOptional)}
             </span>
           ))}
         </div>
@@ -402,12 +383,14 @@ function HistoryItem({ recipe, index }: { recipe: ApiRecipe; index: number }) {
         </p>
         <p className="font-mono text-[10px] text-charcoal-500 truncate">{recipe.nameEn}</p>
       </div>
-      <span
-        className="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded-sm text-white shrink-0"
-        style={{ backgroundColor: GRADE_COLORS[recipe.grade] || '#666' }}
-      >
-        {recipe.grade}
-      </span>
+      {recipe.grade && (
+        <span
+          className="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded-sm text-white shrink-0"
+          style={{ backgroundColor: GRADE_COLORS[recipe.grade] || '#666' }}
+        >
+          {recipe.grade}
+        </span>
+      )}
     </Link>
   )
 }

@@ -4,6 +4,7 @@ import { fetchRecipes } from '@/lib/recipeCache'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { getCurrentSeason, type Season } from '../lib/seasonalData'
+import { METHOD_ZH } from '@/lib/method'
 
 /* ── Seasonal gradient & accent maps ─────────────────────── */
 const GRADIENT: Record<string, string> = {
@@ -36,10 +37,6 @@ const PILL_BG: Record<string, string> = {
 
 const GRADE_CLR: Record<string, string> = {
   A: '#2ECC71', B: '#F39C12', C: '#E67E22', D: '#E74C3C',
-}
-
-const METHOD_ZH: Record<string, string> = {
-  shake: '搖盪法', stir: '攪拌法', build: '直調法', roll: '滾動法', throw: '拋接法',
 }
 
 const SEASONAL_TIPS: Record<string, string> = {

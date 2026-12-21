@@ -67,7 +67,7 @@ export interface Ingredient {
 }
 
 // ── 配方型別 ────────────────────────────────────────────────
-export type RecipeMethod = 'shake' | 'stir' | 'build' | 'roll' | 'throw'
+export type RecipeMethod = 'shake' | 'stir' | 'build' | 'blend' | 'roll' | 'throw'
 export type RecipeGrade = 'A' | 'B' | 'C' | 'D'
 export type RecipeType = 'classic' | 'generated' | 'user'
 

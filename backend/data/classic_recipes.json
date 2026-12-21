@@ -65,7 +65,9 @@
       "鮮蝦薄餅",
       "芒果沙拉",
       "白身魚生魚片"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/daiquiri/"
   },
   {
     "id": "classic-negroni",
@@ -133,7 +135,9 @@
       "帕瑪森起司",
       "橄欖與醃漬物",
       "義式烤麵包"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/negroni/"
   },
   {
     "id": "classic-margarita",
@@ -202,7 +206,9 @@
       "酪梨醬配玉米片",
       "烤魚塔可",
       "辣味蝦仁"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/margarita/"
   },
   {
     "id": "gin-tonic",
@@ -300,7 +306,7 @@
       {
         "slug": "egg-white",
         "amount": 1,
-        "unit": "個（可選）",
+        "unit": "whole",
         "isOptional": true
       }
     ],
@@ -339,7 +345,9 @@
       "焦糖爆米花",
       "蘋果派",
       "煙燻鮭魚"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/whiskey-sour/"
   },
   {
     "id": "mojito",
@@ -419,7 +427,9 @@
       "烤蝦串",
       "熱帶水果盤",
       "椰子蝦"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/mojito/"
   },
   {
     "id": "mezcal-negroni",
@@ -556,7 +566,9 @@
       "煙燻胡桃",
       "黑巧克力布朗尼",
       "陳年起司"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/old-fashioned/"
   },
   {
     "id": "manhattan",
@@ -625,7 +637,9 @@
       "藍紋起司",
       "黑櫻桃巧克力",
       "烤鴨胸"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/manhattan/"
   },
   {
     "id": "cosmopolitan",
@@ -677,7 +691,7 @@
       "fruity"
     ],
     "iba": true,
-    "story": "柯夢波丹由傳奇調酒師 Dale DeGroff 在 1990 年代於紐約的 Rainbow Room 推廣而聞名，但原始版本可追溯至 1980 年代的舊金山。隨著電視劇《乳乳與乳城》的播出，這杯粉紅色調酒成為全球都會女性的象徵性飲品。",
+    "story": "柯夢波丹由傳奇調酒師 Dale DeGroff 在 1990 年代於紐約的 Rainbow Room 推廣而聞名，但原始版本可追溯至 1980 年代的舊金山。隨著電視劇《慾望城市》的播出，這杯粉紅色調酒成為全球都會女性的象徵性飲品。",
     "origin": "USA, 1980s",
     "flavorProfile": {
       "primaryFlavors": [
@@ -698,7 +712,9 @@
       "山羊起司沙拉",
       "白巧克力覆盆子塔",
       "煙燻鮭魚捲"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/cosmopolitan/"
   },
   {
     "id": "paloma",
@@ -757,7 +773,7 @@
       "refreshing",
       "highball"
     ],
-    "iba": false,
+    "iba": true,
     "story": "帕洛瑪在墨西哥的實際飲用量遠超瑪格麗特，是街頭小攤到高級餐廳都能見到的國民飲品。其名稱在西班牙語中意為「鴿子」，起源已不可考，但與墨西哥流行的葡萄柚汽水 Jarritos 或 Squirt 的普及密切相關。這杯酒完美體現了墨西哥人對清爽飲品的熱愛。",
     "origin": "Mexico, 1950s",
     "flavorProfile": {
@@ -779,7 +795,9 @@
       "酸橘汁醃魚",
       "辣味薯片配莎莎醬",
       "烤豬肉捲餅"
-    ]
+    ],
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/paloma/"
   },
   {
     "id": "aperol-spritz",
@@ -849,7 +867,9 @@
       "炸花枝",
       "醃漬橄欖",
       "焦化奶油麵包條"
-    ]
+    ],
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/spritz/"
   },
   {
     "id": "dark-n-stormy",
@@ -860,13 +880,13 @@
     "method": "build",
     "glassType": "highball",
     "difficulty": 1,
-    "balanceScore": 88.0,
-    "grade": "B",
+    "balanceScore": 94.8,
+    "grade": "A",
     "description": "Bermuda's signature cocktail. Dark rum floats over spicy ginger beer.",
     "descriptionZh": "百慕達的招牌調酒。深色蘭姆酒漂浮在辛辣薑汁啤酒之上，如暴風雨前的天空。",
     "ingredients": [
       {
-        "slug": "dark-rum",
+        "slug": "goslings-black-seal",
         "amount": 2.0,
         "unit": "oz"
       },
@@ -919,7 +939,9 @@
       "加勒比海烤雞",
       "椰子蝦餅",
       "香蕉太妃派"
-    ]
+    ],
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/dark-n-stormy/"
   },
   {
     "id": "penicillin",
@@ -930,7 +952,7 @@
     "method": "shake",
     "glassType": "rocks_glass",
     "difficulty": 3,
-    "balanceScore": 93.0,
+    "balanceScore": 95.2,
     "grade": "A",
     "description": "The modern classic that cures all. Scotch, honey, ginger, and lemon.",
     "descriptionZh": "治癒一切的現代經典。蘇格蘭威士忌、蜂蜜、薑與檸檬的完美處方。",
@@ -938,6 +960,11 @@
       {
         "slug": "scotch-whisky",
         "amount": 2.0,
+        "unit": "oz"
+      },
+      {
+        "slug": "lagavulin-16",
+        "amount": 0.25,
         "unit": "oz"
       },
       {
@@ -962,7 +989,7 @@
       "加入足量冰塊。",
       "用力搖盪 15 秒至充分冷卻。",
       "雙重過濾倒入放有大冰塊的 Rocks Glass。",
-      "可選：淋上少許泥煤威士忌（Islay Scotch）作為煙燻點綴。"
+      "將艾雷島單一麥芽威士忌 ¼ oz 沿吧匙背面淋在酒面上。"
     ],
     "garnish": "糖漬薑片（Candied Ginger）",
     "tags": [
@@ -972,7 +999,7 @@
       "ginger",
       "honey"
     ],
-    "iba": false,
+    "iba": true,
     "story": "盤尼西林由紐約調酒師 Sam Ross 於 2005 年在著名的 Milk & Honey 酒吧創作，迅速成為二十一世紀最成功的現代經典調酒。其靈感來自蘇格蘭人感冒時喝熱威士忌加蜂蜜檸檬的傳統療法，Ross 加入新鮮薑汁並以泥煤威士忌漂浮作為煙燻點睛之筆。",
     "origin": "USA, 2005",
     "flavorProfile": {
@@ -994,7 +1021,9 @@
       "薑汁餅乾",
       "蜂蜜烤鴨",
       "溫熱蘋果派"
-    ]
+    ],
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/penicillin/"
   },
   {
     "id": "last-word",
@@ -1005,10 +1034,10 @@
     "method": "shake",
     "glassType": "coupe",
     "difficulty": 3,
-    "balanceScore": 94.0,
-    "grade": "A",
-    "description": "A Prohibition-era equal-parts masterpiece — gin, lime, green chartreuse, and maraschino.",
-    "descriptionZh": "禁酒令時代的等比例傑作——琴酒、萊姆、綠色夏翠絲與黑櫻桃利口酒。",
+    "balanceScore": 86.9,
+    "grade": "B",
+    "description": "A pre-Prohibition equal-parts classic: gin, lime, green Chartreuse and maraschino.",
+    "descriptionZh": "禁酒令前夕的等比例經典——琴酒、萊姆、綠色夏翠絲與黑櫻桃利口酒。",
     "ingredients": [
       {
         "slug": "tanqueray-gin",
@@ -1016,24 +1045,24 @@
         "unit": "oz"
       },
       {
+        "slug": "chartreuse-green",
+        "amount": 0.75,
+        "unit": "oz"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 0.75,
+        "unit": "oz"
+      },
+      {
         "slug": "fresh-lime-juice",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "simple-syrup",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "triple-sec",
         "amount": 0.75,
         "unit": "oz"
       }
     ],
     "steps": [
       "在 Shaker 中加入足量冰塊。",
-      "量入琴酒 ¾ oz、萊姆汁 ¾ oz、糖漿 ¾ oz、橙酒 ¾ oz。",
+      "量入琴酒、綠色夏翠絲、黑櫻桃利口酒、萊姆汁各 ¾ oz。",
       "用力搖盪 12 秒至充分冷卻與乳化。",
       "雙重過濾倒入冷藏的 Coupe 杯。",
       "不加裝飾，讓酒體本身說話。"
@@ -1046,9 +1075,9 @@
       "prohibition",
       "advanced"
     ],
-    "iba": false,
-    "story": "最後一語誕生於 1920 年代禁酒令時期底特律的 Detroit Athletic Club，但在創作後幾乎被遺忘了將近八十年。2004 年西雅圖傳奇調酒師 Murray Stenson 在一本老調酒書中重新發現了這個配方，並在他任職的 Zig Zag Café 復刻供應。這杯酒迅速在調酒社群中引起轟動，被譽為「等比例調酒的完美典範」。四種截然不同的材料各佔 ¾ oz，卻能創造出令人驚嘆的和諧，證明了簡單比例中蘊藏的深邃智慧。",
-    "origin": "USA (Detroit), 1920s",
+    "iba": true,
+    "story": "最後一語出自底特律的 Detroit Athletic Club，創作於 1910 年代、美國禁酒令實施前不久，之後沉寂了很長一段時間。2000 年代，西雅圖 Zig Zag Café 的調酒師 Murray Stenson 重新發現這道配方並放上酒單，它也隨著雞尾酒復興再度流行。四種風格迥異的材料各佔一份，卻能彼此平衡。",
+    "origin": "USA (Detroit), 1910s",
     "flavorProfile": {
       "primaryFlavors": [
         "herbal",
@@ -1059,7 +1088,7 @@
       "sweet": 0.5,
       "bitter": 0.15,
       "punch": 0.6,
-      "description": "草本利口酒的複雜藥草香氣與萊姆的明亮酸度相互輝映，橙酒增添柑橘甜韻，四種元素達到驚人的平衡。"
+      "description": "草本利口酒的複雜藥草香氣與萊姆的明亮酸度相互輝映，黑櫻桃利口酒增添果核甜韻，四種元素達到驚人的平衡。"
     },
     "glassImage": "🍸",
     "tips": "等比例配方的精髓在於每一種材料都不可或缺——任何一種份量的偏差都會打破平衡。搖盪時間建議 12 秒，過長會導致過度稀釋而模糊風味層次。這杯酒適合在調製後立即飲用，溫度回升會改變風味表現。",
@@ -1068,7 +1097,10 @@
       "青醬義大利麵",
       "百里香烤蘑菇",
       "綠茶瑪德蓮蛋糕"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Last_Word_(cocktail)",
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/last-word/"
   },
   {
     "id": "corpse-reviver-2",
@@ -1142,7 +1174,9 @@
       "煙燻鮭魚班尼迪克蛋",
       "帕馬森起司薄片",
       "杏仁可頌"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/corpse-reviver-2/"
   },
   {
     "id": "jungle-bird",
@@ -1199,9 +1233,9 @@
       "campari",
       "tropical"
     ],
-    "iba": false,
-    "story": "叢林鳥誕生於 1978 年馬來西亞吉隆坡希爾頓飯店的 Aviary Bar，由調酒團隊為飯店開幕特別創作。這杯酒大膽地將義大利的 Campari 苦味利口酒帶入了以甜美為主的 Tiki 世界，創造出前所未有的風味組合。長期被忽視後，在 2010 年代的調酒復興浪潮中被重新發掘，被譽為「連接歐洲苦味傳統與熱帶 Tiki 文化的天才之作」。Campari 的苦味與鳳梨的甜美形成令人上癮的對比張力。",
-    "origin": "Malaysia (Kuala Lumpur), 1978",
+    "iba": true,
+    "story": "叢林鳥出自馬來西亞吉隆坡希爾頓飯店的 Aviary Bar，由飲料經理 Jeffrey Ong 於 1973 年創作，作為飯店開幕時的迎賓酒。許多資料寫成 1978 年，源頭是一本酒譜的誤植。這杯酒大膽地將義大利的 Campari 苦味利口酒帶入了以甜美為主的 Tiki 世界，創造出前所未有的風味組合。長期被忽視後，在 2010 年代的調酒復興浪潮中被重新發掘，被譽為「連接歐洲苦味傳統與熱帶 Tiki 文化的天才之作」。Campari 的苦味與鳳梨的甜美形成令人上癮的對比張力。",
+    "origin": "Malaysia (Kuala Lumpur), 1973",
     "flavorProfile": {
       "primaryFlavors": [
         "pineapple",
@@ -1221,7 +1255,10 @@
       "泰式青木瓜沙拉",
       "香辣椰漿飯",
       "烤鳳梨佐辣粉"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Jungle_Bird",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/jungle-bird/"
   },
   {
     "id": "caipirinha",
@@ -1232,7 +1269,7 @@
     "method": "build",
     "glassType": "rocks_glass",
     "difficulty": 1,
-    "balanceScore": 88.0,
+    "balanceScore": 92.3,
     "grade": "A",
     "description": "Brazil's national cocktail. Muddled lime, sugar, and cachaça — raw, rustic, and irresistible.",
     "descriptionZh": "巴西國飲。新鮮萊姆、糖與甘蔗酒的粗獷組合，簡單卻令人無法抗拒。",
@@ -1243,8 +1280,8 @@
         "unit": "oz"
       },
       {
-        "slug": "fresh-lime-juice",
-        "amount": 1.0,
+        "slug": "fresh-lime",
+        "amount": 1,
         "unit": "whole"
       },
       {
@@ -1290,7 +1327,9 @@
       "炸木薯球",
       "巴西起司麵包",
       "熱帶水果拼盤"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/caipirinha/"
   },
   {
     "id": "aviation",
@@ -1363,7 +1402,9 @@
       "薰衣草蜂蜜蛋糕",
       "白巧克力覆盆子塔",
       "鮮蝦沙拉佐柑橘醬"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/aviation/"
   },
   {
     "id": "corpse-reviver-no2",
@@ -1442,7 +1483,9 @@
       "牡蠣配香檳醬",
       "柑橘奶酪",
       "輕熟成起司拼盤"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/corpse-reviver-2/"
   },
   {
     "id": "paper-plane",
@@ -1453,7 +1496,7 @@
     "method": "shake",
     "glassType": "coupe",
     "difficulty": 2,
-    "balanceScore": 93.0,
+    "balanceScore": 94.2,
     "grade": "A",
     "description": "A modern equal-parts classic. Bourbon meets Italian bitters in a bittersweet symphony that flies off the glass.",
     "descriptionZh": "現代等比例經典。波本遇上義大利苦酒，一首苦甜交織的交響曲。",
@@ -1464,7 +1507,7 @@
         "unit": "oz"
       },
       {
-        "slug": "amaro-montenegro",
+        "slug": "amaro-nonino",
         "amount": 0.75,
         "unit": "oz"
       },
@@ -1481,7 +1524,7 @@
     ],
     "steps": [
       "在 Shaker 中加入足量冰塊。",
-      "量入波本、Amaro Montenegro、Aperol、檸檬汁各 ¾ oz。",
+      "量入波本、Amaro Nonino、Aperol、檸檬汁各 ¾ oz。",
       "用力搖盪 12 秒至充分冷卻。",
       "雙重過濾倒入冷藏的 Coupe 杯。",
       "不加裝飾。"
@@ -1493,9 +1536,9 @@
       "bourbon",
       "intermediate"
     ],
-    "iba": false,
-    "story": "紙飛機由紐約傳奇調酒師 Sam Ross 在 2007 年於 Milk & Honey 酒吧創作，靈感來自 M.I.A. 的歌曲《Paper Planes》。這杯酒以 Last Word 和 Final Ward 的等比例哲學為基礎，用波本取代琴酒，Amaro Montenegro 和 Aperol 取代夏翠絲和 Maraschino，創造出一個全新的風味世界。它迅速成為二十一世紀最成功的新經典之一，證明了等比例配方的魔法不僅限於禁酒令時代的配方。",
-    "origin": "New York, 2007",
+    "iba": true,
+    "story": "Sam Ross 與 Sasha Petraske 於 2008 年創作，起因是前同事 Toby Maloney 想為芝加哥的酒吧 The Violet Hour 找一杯夏季調酒。酒單上最初寫成「Paper Airplane」，因為 Maloney 聽錯了 Ross 的語音留言。配方是波本、Aperol、Amaro Nonino 與檸檬汁等量。",
+    "origin": "Chicago / New York, 2008",
     "flavorProfile": {
       "primaryFlavors": [
         "bitter orange",
@@ -1506,7 +1549,7 @@
       "sweet": 0.35,
       "bitter": 0.5,
       "punch": 0.6,
-      "description": "Aperol 的苦橙與 Amaro Montenegro 的草本苦韻交疊，波本的焦糖香草溫暖底韻，檸檬酸度讓一切明亮飛揚。"
+      "description": "Aperol 的苦橙與 Amaro Nonino 的草本苦韻交疊，波本的焦糖香草溫暖底韻，檸檬酸度讓一切明亮飛揚。"
     },
     "glassImage": "🍸",
     "tips": "這杯酒的成功在於四種材料的精確等量——任何偏差都會打破平衡。波本選擇中等強度的即可（如 Maker's Mark），過於強勁的波本會壓過 Amaro 的細膩。搖盪後不加裝飾，讓乾淨的橘金色酒液成為視覺焦點。",
@@ -1515,7 +1558,10 @@
       "烤橙皮鴨胸",
       "苦橙巧克力",
       "義式杏仁餅乾"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Paper_plane_(cocktail)",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/paper-plane/"
   },
   {
     "id": "vieux-carre",
@@ -1600,7 +1646,9 @@
       "法式肉醬配酸種麵包",
       "焦糖布丁",
       "煙燻鴨胸配無花果"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/vieux-carre/"
   },
   {
     "id": "sazerac",
@@ -1675,7 +1723,9 @@
       "卡真香料烤蝦",
       "肉桂胡桃派",
       "煙燻安杜依香腸"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/sazerac/"
   },
   {
     "id": "toronto",
@@ -1817,7 +1867,9 @@
       "義式燉牛肚",
       "焦糖堅果布朗尼",
       "熟成切達起司"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/boulevardier/"
   },
   {
     "id": "naked-and-famous",
@@ -1828,7 +1880,7 @@
     "method": "shake",
     "glassType": "coupe",
     "difficulty": 3,
-    "balanceScore": 91.0,
+    "balanceScore": 97.0,
     "grade": "A",
     "description": "The Last Word's smoky Mexican twin. Mezcal, Chartreuse, Aperol, and lime in perfect equilibrium.",
     "descriptionZh": "最後一語的煙燻墨西哥雙胞胎。梅斯卡爾、夏翠絲、Aperol 與萊姆的完美均衡。",
@@ -1844,7 +1896,7 @@
         "unit": "oz"
       },
       {
-        "slug": "chartreuse-green",
+        "slug": "chartreuse-yellow",
         "amount": 0.75,
         "unit": "oz"
       },
@@ -1856,7 +1908,7 @@
     ],
     "steps": [
       "在 Shaker 中加入足量冰塊。",
-      "量入梅斯卡爾、Aperol、綠色夏翠絲、萊姆汁各 ¾ oz。",
+      "量入梅斯卡爾、Aperol、黃色夏翠絲、萊姆汁各 ¾ oz。",
       "用力搖盪 12 秒至充分冷卻。",
       "雙重過濾倒入冷藏的 Coupe 杯。",
       "不加裝飾。"
@@ -1868,8 +1920,8 @@
       "mezcal",
       "advanced"
     ],
-    "iba": false,
-    "story": "赤裸名流由紐約 Death & Co 酒吧的調酒師 Joaquín Simó 在 2011 年創作，是 Last Word 的變奏——用梅斯卡爾取代琴酒，Aperol 取代 Maraschino。這杯酒完美展現了等比例配方的魔法可以跨越時代和風格：梅斯卡爾的煙燻感取代了杜松子的清爽，Aperol 的苦橙取代了櫻桃甜韻，但四種材料之間的張力與平衡同樣令人驚嘆。它迅速成為 Death & Co 最受歡迎的酒款之一，也標誌著梅斯卡爾在現代調酒中的崛起。",
+    "iba": true,
+    "story": "Joaquín Simó 於 2011 年在紐約的 Death & Company 創作。當時他正在嘗試 Last Word 的變奏，又在 Milk & Honey 喝到了 Paper Plane，兩者共同促成了這道酒。名稱取自 Tricky 1996 年專輯《Pre-Millennium Tension》中〈Tricky Kid〉的歌詞。",
     "origin": "New York, 2011",
     "flavorProfile": {
       "primaryFlavors": [
@@ -1884,13 +1936,16 @@
       "description": "梅斯卡爾的煙燻泥土風味在前段震撼味蕾，Aperol 的苦橙與夏翠絲的草本在中段交織，萊姆的酸度在尾韻收束一切。"
     },
     "glassImage": "🍸",
-    "tips": "梅斯卡爾的煙燻程度因品牌差異很大，建議選用中等煙燻度的（如 Del Maguey Vida），過重的煙燻會壓過其他材料。等比例配方要嚴格精確，每一種都是 ¾ oz，不要隨意調整。",
+    "tips": "創作者的筆記要求使用煙燻味強烈的梅斯卡爾，原始配方用的是 Del Maguey Chichicapa，因為它必須和兩支風味複雜的利口酒抗衡。四種材料等量，請精確量取，並使用黃色而非綠色的夏翠絲。",
     "pairings": [
       "墨西哥烤玉米",
       "辣味巧克力松露",
       "煙燻辣椒莎莎醬配玉米片",
       "烤仙人掌沙拉"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Naked_and_famous_(cocktail)",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/naked-and-famous/"
   },
   {
     "id": "mai-tai",
@@ -1969,7 +2024,9 @@
       "椰子蝦",
       "鮪魚 Poke 碗",
       "熱帶水果串"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/mai-tai/"
   },
   {
     "id": "pina-colada",
@@ -2037,7 +2094,9 @@
       "炸椰子雞柳",
       "熱帶水果沙拉",
       "椰子蛋糕"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/pina-colada/"
   },
   {
     "id": "zombie",
@@ -2111,7 +2170,7 @@
       "rum",
       "expert"
     ],
-    "iba": false,
+    "iba": true,
     "story": "乍屍由提基文化之父 Don the Beachcomber（Ernest Gantt）在 1934 年的好萊塢同名餐廳創作。傳說他為一位宿醉嚴重、即將出差的商人調製了這杯酒，商人回來後抱怨這杯酒讓他「像殭屍一樣」度過了整趟旅程。因為酒精濃度極高，Don the Beachcomber 在酒吧實施了「每人限兩杯」的規定。原始配方是嚴格保密的，Don 甚至將部分材料用代號標記，防止競爭對手複製。Jeff \"Beachbum\" Berry 花了數十年才破解了原始配方，在他 2007 年的著作中公之於眾。",
     "origin": "Hollywood, 1934",
     "flavorProfile": {
@@ -2133,7 +2192,9 @@
       "泰式炸春捲",
       "夏威夷 Loco Moco",
       "芒果糯米飯"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/zombie/"
   },
   {
     "id": "french-75",
@@ -2207,7 +2268,9 @@
       "煙燻鮭魚布里尼",
       "生蠔配檸檬",
       "馬卡龍"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/french-75/"
   },
   {
     "id": "bees-knees",
@@ -2253,7 +2316,7 @@
       "gin",
       "beginner"
     ],
-    "iba": false,
+    "iba": true,
     "story": "蜂之膝誕生於 1920 年代美國禁酒令時期，當時合法酒類被禁止，人們只能喝到品質低劣的「浴缸琴酒」（Bathtub Gin）。為了掩蓋劣質酒的刺鼻味道，調酒師們開始使用蜂蜜和柑橘汁來調味。「Bee's Knees」是 1920 年代的俚語，意思是「最棒的東西」——而這杯酒確實名副其實。諷刺的是，這個為了掩蓋缺陷而誕生的配方，在使用優質琴酒後反而成為了展現蜂蜜與柑橘和諧之美的完美載體。",
     "origin": "United States, 1920s",
     "flavorProfile": {
@@ -2275,7 +2338,9 @@
       "檸檬塔",
       "香草冰淇淋",
       "法式薄餅配蜂蜜"
-    ]
+    ],
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/bees-knees/"
   },
   {
     "id": "gold-rush",
@@ -2321,8 +2386,8 @@
       "beginner"
     ],
     "iba": false,
-    "story": "淘金熱由紐約傳奇地下酒吧 Milk & Honey 的創辦人 Sasha Petraske 在 2000 年代初創作。它本質上是一杯用蜂蜜糖漿取代簡單糖漿的波本酸酒，但這個看似微小的替換帶來了巨大的風味升級——蜂蜜的花香甜韻與波本的香草焦糖完美互補。這杯酒體現了 Petraske 的調酒哲學：不需要花俏的材料或複雜的技巧，只需要最好的材料和精確的比例。Gold Rush 迅速成為新千年最具影響力的新經典之一。",
-    "origin": "New York, 2000s",
+    "story": "T.J. Siegal 於 2000 年前後創作。他是紐約酒吧 Milk & Honey 創辦人 Sasha Petraske 的兒時好友，某天下班後在吧台喝波本酸酒，聽說 Petraske 正在試做蜂蜜糖漿，便請對方用它再調一杯，並取名為 Gold Rush。",
+    "origin": "New York, c. 2000",
     "flavorProfile": {
       "primaryFlavors": [
         "honey",
@@ -2342,7 +2407,8 @@
       "焦糖蘋果派",
       "楓糖煎培根",
       "熟成高達起司"
-    ]
+    ],
+    "storySource": "https://punchdrink.com/articles/gold-rush-bourbon-cocktail-recipe-became-modern-classic/"
   },
   {
     "id": "amaretto-sour",
@@ -2400,7 +2466,7 @@
       "intermediate"
     ],
     "iba": false,
-    "story": "杏仁酸酒在 1970-80 年代的美國酒吧文化中廣泛流行，但因為大多數版本只是杏仁利口酒加酸甜混合液（Sour Mix），味道甜膩而被認真的調酒師們鄙視。2012 年，調酒師 Jeffrey Morgenthaler 在《Bartender's Choice》中發表了革命性的改良版本——加入波本威士忌提供酒體骨架、新鮮檸檬汁取代酸甜混合液、蛋白增添絲滑質感。這個版本徹底改變了杏仁酸酒的地位，從被嘲笑的「甜水」變成了受尊重的經典。這是調酒復興運動中最成功的「拯救」案例之一。",
+    "story": "杏仁酸酒在 1970-80 年代的美國酒吧文化中廣泛流行，但因為大多數版本只是杏仁利口酒加酸甜混合液（Sour Mix），味道甜膩而被認真的調酒師們鄙視。2012 年，調酒師 Jeffrey Morgenthaler 在自己的部落格發表了革命性的改良版本——加入波本威士忌提供酒體骨架、新鮮檸檬汁取代酸甜混合液、蛋白增添絲滑質感。這個版本徹底改變了杏仁酸酒的地位，從被嘲笑的「甜水」變成了受尊重的經典。這是調酒復興運動中最成功的「拯救」案例之一。",
     "origin": "United States, 1970s (modernized 2012)",
     "flavorProfile": {
       "primaryFlavors": [
@@ -2421,7 +2487,8 @@
       "提拉米蘇",
       "烤杏仁配蜂蜜",
       "義式奶酪"
-    ]
+    ],
+    "storySource": "https://jeffreymorgenthaler.com/?p=1919"
   },
   {
     "id": "white-russian",
@@ -2432,10 +2499,10 @@
     "method": "build",
     "glassType": "rocks_glass",
     "difficulty": 1,
-    "balanceScore": 84.0,
-    "grade": "B",
+    "balanceScore": 93.8,
+    "grade": "A",
     "description": "The Dude abides. Vodka, Kahlúa, and cream — a dessert cocktail immortalized by The Big Lebowski.",
-    "descriptionZh": "The Dude 的最愛。伏特加、卡魯哇與鮮奶油——被《乃乃乃乃》永垂不朽的甜點雞尾酒。",
+    "descriptionZh": "The Dude 的最愛。伏特加、卡魯哇與鮮奶油——被《謀殺綠腳趾》永垂不朽的甜點雞尾酒。",
     "ingredients": [
       {
         "slug": "vodka",
@@ -2448,7 +2515,7 @@
         "unit": "oz"
       },
       {
-        "slug": "coconut-cream",
+        "slug": "heavy-cream",
         "amount": 1.0,
         "unit": "oz"
       }
@@ -2469,8 +2536,8 @@
       "beginner"
     ],
     "iba": true,
-    "story": "白色俄羅斯人的前身是「黑色俄羅斯人」（Black Russian），由比利時布魯塞爾 Hotel Metropole 的調酒師 Gustave Tops 在 1949 年為美國駐盧森堡大使 Perle Mesta 創作——伏特加加 Kahlúa，代表冷戰時期東西方的碰撞。1960 年代有人加入鮮奶油，創造出「白色」版本。但真正讓這杯酒封神的是 1998 年科恩兄弟的電影《乃乃乃乃》——Jeff Bridges 飾演的「The Dude」在片中不停地喝白色俄羅斯人，讓這杯原本有些過時的飲品重新獲得了一整個世代的崇拜。",
-    "origin": "Brussels, 1960s",
+    "story": "白色俄羅斯人的前身是「黑色俄羅斯人」（Black Russian），由比利時布魯塞爾 Hotel Metropole 的調酒師 Gustave Tops 在 1949 年為美國駐盧森堡大使 Perle Mesta 創作——伏特加加 Kahlúa，代表冷戰時期東西方的碰撞。加入鮮奶油就成了「白色」版本，最早的文字紀錄見於 1965 年的《奧克蘭論壇報》。但真正讓這杯酒封神的是 1998 年科恩兄弟的電影《謀殺綠腳趾》——Jeff Bridges 飾演的「The Dude」在片中不停地喝白色俄羅斯人，讓這杯原本有些過時的飲品重新獲得了一整個世代的崇拜。",
+    "origin": "USA, 1960s",
     "flavorProfile": {
       "primaryFlavors": [
         "coffee",
@@ -2490,7 +2557,10 @@
       "提拉米蘇",
       "咖啡冰淇淋",
       "焦糖爆米花"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)",
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/black-russian/"
   },
   {
     "id": "gimlet",
@@ -2536,7 +2606,7 @@
       "gin",
       "beginner"
     ],
-    "iba": true,
+    "iba": false,
     "story": "琴蕾的起源與英國皇家海軍的壞血病預防有關。十九世紀後期，海軍軍醫 Thomas Gimlette 爵士據說鼓勵水手們將配給的琴酒與 Rose's 萊姆汁混合飲用，以確保他們攝取足夠的維他命 C。Raymond Chandler 在 1953 年的偵探小說《漫長的告別》中寫道：「一杯真正的琴蕾應該是一半琴酒、一半 Rose's 萊姆汁，別無他物。」現代版本使用新鮮萊姆汁取代了 Rose's，讓這杯酒從甜膩的懷舊飲品變成了清爽優雅的經典。",
     "origin": "British Royal Navy, late 1800s",
     "flavorProfile": {
@@ -2612,7 +2682,7 @@
       "beginner"
     ],
     "iba": true,
-    "story": "湯姆柯林斯的誕生與 1874 年紐約的一場大規模惡作劇有關——「Tom Collins Hoax」。人們會對朋友說：「Tom Collins 在到處說你壞話！」朋友急忙到處尋找這個不存在的人。精明的調酒師們趁機創造了一杯以此命名的飲品，讓憤怒的尋人者有東西喝。這杯酒的基礎其實是更早的「John Collins」——使用荷蘭琴酒的版本，而 Tom Collins 使用倫敦乾琴酒（Old Tom Gin），名稱也因此從 John 變成了 Tom。",
+    "story": "湯姆柯林斯的誕生與 1874 年紐約的一場大規模惡作劇有關——「Tom Collins Hoax」。人們會對朋友說：「Tom Collins 在到處說你壞話！」朋友急忙到處尋找這個不存在的人。精明的調酒師們趁機創造了一杯以此命名的飲品，讓憤怒的尋人者有東西喝。這杯酒的基礎其實是更早的「John Collins」——使用荷蘭琴酒的版本，而 Tom Collins 使用微甜的老湯姆琴酒（Old Tom Gin），名稱也因此從 John 變成了 Tom。",
     "origin": "New York, 1870s",
     "flavorProfile": {
       "primaryFlavors": [
@@ -2633,7 +2703,9 @@
       "凱撒沙拉",
       "炸魚薯條",
       "黃瓜三明治"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/john-collins/"
   },
   {
     "id": "moscow-mule",
@@ -2702,7 +2774,9 @@
       "薑汁燒肉",
       "辣味蝦餅",
       "壽司拼盤"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/moscow-mule/"
   },
   {
     "id": "mint-julep",
@@ -2750,7 +2824,7 @@
       "intermediate"
     ],
     "iba": true,
-    "story": "薄荷乃浦的歷史可追溯到十八世紀末的美國南方，是美國最古老的雞尾酒之一。1938 年起，它成為肯塔基德比（Kentucky Derby）賽馬會的官方飲品，每年賽事期間消耗超過 12 萬杯。傳統上使用銀杯盛裝，手持杯子時銀的導冷性讓杯壁迅速結霜，既美觀又實用。南方紳士們有一條不成文的規矩：喝薄荷乃浦時只能握住杯底或杯口，讓杯壁的霜花保持完整——這是優雅的象徵。Mark Twain 曾寫道：「過於溫暖的天氣太令人沮喪了，除非你有一杯 Mint Julep。」",
+    "story": "薄荷乃浦的歷史可追溯到十八世紀末的美國南方，是美國最古老的雞尾酒之一。1938 年起，它成為肯塔基德比（Kentucky Derby）賽馬會的官方飲品，每年賽事期間消耗超過 12 萬杯。傳統上使用銀杯盛裝，手持杯子時銀的導冷性讓杯壁迅速結霜，既美觀又實用。南方紳士們有一條不成文的規矩：喝薄荷乃浦時只能握住杯底或杯口，讓杯壁的霜花保持完整——這是優雅的象徵。",
     "origin": "American South, late 1700s",
     "flavorProfile": {
       "primaryFlavors": [
@@ -2771,7 +2845,9 @@
       "肯塔基煙燻火腿",
       "蜜桃派",
       "玉米麵包"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/mint-julep/"
   },
   {
     "id": "rusty-nail",
@@ -2834,7 +2910,9 @@
       "蜂蜜烤核桃",
       "燕麥餅乾",
       "煙燻鮭魚"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/rusty-nail/"
   },
   {
     "id": "sidecar",
@@ -2903,7 +2981,9 @@
       "柑橘鴨胸",
       "杏仁可頌",
       "橙皮巧克力"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/sidecar/"
   },
   {
     "id": "clover-club",
@@ -2977,7 +3057,9 @@
       "白巧克力慕斯",
       "法式草莓塔",
       "玫瑰花瓣土耳其軟糖"
-    ]
+    ],
+    "ibaCategory": "unforgettables",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/clover-club/"
   },
   {
     "id": "hemingway-daiquiri",
@@ -3050,7 +3132,9 @@
       "烤蝦佐萊姆奶油",
       "葡萄柚塔",
       "鮮蝦酪梨莎莎"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/hemingway-special/"
   },
   {
     "id": "blood-and-sand",
@@ -3077,7 +3161,7 @@
         "unit": "oz"
       },
       {
-        "slug": "maraschino",
+        "slug": "cherry-heering",
         "amount": 0.75,
         "unit": "oz"
       },
@@ -3101,7 +3185,7 @@
       "scotch",
       "advanced"
     ],
-    "iba": true,
+    "iba": false,
     "story": "血與沙以 1922 年由 Rudolph Valentino 主演的鬥牛電影《Blood and Sand》命名，酒譜首次出現在 1930 年 Harry Craddock 的《The Savoy Cocktail Book》中。這杯酒長期以來備受爭議——許多調酒師認為蘇格蘭威士忌和柳橙汁的搭配很奇怪，甚至稱它為「不該成功但偏偏成功了」的酒。在雞尾酒復興運動中，調酒師們重新審視這杯酒，發現使用高品質的材料（尤其是新鮮現榨柳橙汁和好的櫻桃利口酒）時，四種看似不搭的材料確實能達到出人意料的和諧。",
     "origin": "London, 1930",
     "flavorProfile": {
@@ -3117,7 +3201,7 @@
       "description": "櫻桃利口酒的甜美果香與蘇格蘭威士忌的煙燻麥芽形成戲劇性對比，甜香艾酒的草本深度在中段展開，柳橙汁的酸甜串連一切。"
     },
     "glassImage": "🍸",
-    "tips": "柳橙汁必須新鮮現榨——這杯酒用紙盒柳橙汁和用新鮮的完全是兩杯不同的酒。櫻桃利口酒建議用 Cherry Heering 而非 Maraschino（雖然 Maraschino 也可以接受），風味更飽滿。蘇格蘭威士忌選用調和型即可，不需要泥煤味太重的。",
+    "tips": "柳橙汁必須新鮮現榨——這杯酒用紙盒柳橙汁和用新鮮的完全是兩杯不同的酒。櫻桃利口酒建議用 Cherry Heering 而非 Maraschino，風味更飽滿。蘇格蘭威士忌選用調和型即可，不需要泥煤味太重的。",
     "pairings": [
       "西班牙火腿",
       "烤甜椒塔帕斯",
@@ -3134,7 +3218,7 @@
     "method": "build",
     "glassType": "rocks_glass",
     "difficulty": 2,
-    "balanceScore": 89.0,
+    "balanceScore": 94.6,
     "grade": "A",
     "description": "A British berry classic. Gin, lemon, and a cascade of blackberry liqueur — like foraging in an English hedgerow.",
     "descriptionZh": "英國莓果經典。琴酒、檸檬與傾瀉而下的黑莓利口酒——如同在英國樹籬間採集野果。",
@@ -3155,7 +3239,7 @@
         "unit": "oz"
       },
       {
-        "slug": "chambord",
+        "slug": "creme-de-mure",
         "amount": 0.5,
         "unit": "oz"
       }
@@ -3165,7 +3249,7 @@
       "倒入琴酒 2 oz、檸檬汁 ¾ oz、糖漿 ½ oz。",
       "輕輕攪拌混合。",
       "再堆上碎冰至杯口。",
-      "最後將 Chambord（或黑莓利口酒）½ oz 緩緩淋在碎冰上，讓它自然滲透形成漸層效果。",
+      "最後將黑莓利口酒（Crème de Mûre）½ oz 緩緩淋在碎冰上，讓它自然滲透形成漸層效果。",
       "以新鮮黑莓和檸檬輪切裝飾。"
     ],
     "garnish": "新鮮黑莓與檸檬輪切（Blackberry & Lemon Wheel）",
@@ -3175,7 +3259,7 @@
       "gin",
       "intermediate"
     ],
-    "iba": false,
+    "iba": true,
     "story": "荊棘由倫敦調酒傳奇 Dick Bradsell 在 1984 年的 Fred's Club 創作。靈感來自他小時候在英格蘭懷特島（Isle of Wight）的田園生活，在荊棘叢中採摘黑莓的記憶。Bradsell 將這份童年的鄉愁轉化為一杯琴酒雞尾酒，黑莓利口酒從碎冰頂端緩緩滲透的視覺效果，就像黑莓的汁液在荊棘叢中滴落。這杯酒是英國對世界調酒文化最重要的貢獻之一，Bradsell 也因此和 Espresso Martini 的發明一起，被尊為英國現代調酒之父。",
     "origin": "London, 1984",
     "flavorProfile": {
@@ -3191,13 +3275,16 @@
       "description": "黑莓利口酒的深紫莓果甜韻從冰層滲透，與琴酒的杜松子和檸檬的明亮酸度交織，碎冰的快速稀釋讓整體清爽易飲。"
     },
     "glassImage": "🥃",
-    "tips": "黑莓利口酒（Chambord 或 Crème de Mûre）要在最後一步淋上碎冰，讓它自然滲透——這個視覺效果是 Bramble 的標誌。不要攪拌黑莓利口酒，讓飲者在喝的過程中體驗從酸到甜的風味變化。碎冰要夠多夠碎，讓利口酒能緩慢滲透。",
+    "tips": "黑莓利口酒（Crème de Mûre）要在最後一步淋上碎冰，讓它自然滲透——這個視覺效果是 Bramble 的標誌。不要攪拌黑莓利口酒，讓飲者在喝的過程中體驗從酸到甜的風味變化。碎冰要夠多夠碎，讓利口酒能緩慢滲透。",
     "pairings": [
       "英式司康配果醬",
       "莓果優格帕菲",
       "烤鴨胸佐莓果醬",
       "檸檬磅蛋糕"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Bramble_(cocktail)",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/bramble/"
   },
   {
     "id": "pisco-sour",
@@ -3276,7 +3363,9 @@
       "安地斯烤玉米",
       "薄切生牛肉配萊姆",
       "炸魷魚圈"
-    ]
+    ],
+    "ibaCategory": "contemporary",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/pisco-sour/"
   },
   {
     "id": "harvey-wallbanger",
@@ -3323,7 +3412,7 @@
       "vodka",
       "beginner"
     ],
-    "iba": true,
+    "iba": false,
     "story": "哈維撞牆的故事帶有濃厚的 1970 年代加州文化色彩。據說有一位名叫 Harvey 的衝浪者在曼哈頓海灘的一場衝浪比賽中失利後，跑到當地酒吧猛灌加了 Galliano 的螺絲起子（Screwdriver），喝醉後不斷撞到牆壁，因此得名。但更可信的版本是，這杯酒其實是 Galliano 品牌在 1970 年代精心策劃的行銷活動，他們聘請了推銷員 George Bednar 在全美酒吧推廣這個配方，並製作了著名的「Harvey Wallbanger」卡通形象。無論如何，它成為了 1970 年代美國酒吧文化的標誌性飲品。",
     "origin": "California, 1970s",
     "flavorProfile": {
@@ -3402,8 +3491,8 @@
       "vodka",
       "intermediate"
     ],
-    "iba": false,
-    "story": "百香果馬丁尼由英國調酒傳奇 Douglas Ankrah 在 2002 年倫敦蘇荷區的 Townhouse 酒吧創作。Ankrah 曾說這杯酒的靈感來自他在南非開普敦一家脫衣舞俱樂部的經歷——大膽、華麗、毫不掩飾地追求感官愉悅。它搭配一小杯 Prosecco 作為 Sidecar 的獨特呈現方式（先喝一口氣泡酒清潔味蕾，再喝主酒）迅速成為英國酒吧文化的現象級飲品。2018 年的調查顯示它已超越 Mojito 成為英國最受歡迎的雞尾酒。Ankrah 在 2021 年不幸離世，但他的創作繼續征服全世界。",
+    "iba": true,
+    "story": "百香果馬丁尼由英國調酒傳奇 Douglas Ankrah 於 2002 年在自己位於倫敦的 Townhouse 酒吧創作。Ankrah 曾說這杯酒的靈感來自他在南非開普敦一家脫衣舞俱樂部的經歷——大膽、華麗、毫不掩飾地追求感官愉悅。它搭配一小杯 Prosecco 作為 Sidecar 的獨特呈現方式（先喝一口氣泡酒清潔味蕾，再喝主酒）迅速成為英國酒吧文化的現象級飲品。2018 年的調查顯示它已超越 Mojito 成為英國最受歡迎的雞尾酒。Ankrah 在 2021 年不幸離世，但他的創作繼續征服全世界。",
     "origin": "London, 2002",
     "flavorProfile": {
       "primaryFlavors": [
@@ -3424,7 +3513,10 @@
       "芒果糯米飯",
       "烤蝦佐熱帶莎莎",
       "馬卡龍拼盤"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Porn_star_martini",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/porn-star-martini/"
   },
   {
     "id": "penicillin-okinawa",
@@ -3551,7 +3643,7 @@
       "campari",
       "beginner"
     ],
-    "iba": true,
+    "iba": false,
     "story": "Negroni Sbagliato（義大利語「sbagliato」意為「錯誤的」）誕生於 1972 年米蘭的 Bar Basso，調酒師 Mirko Stocchetto 在忙碌中不小心拿了一瓶氣泡酒而非琴酒——這個美麗的錯誤創造了一杯全新的經典。Bar Basso 至今仍以超大號的 Negroni Sbagliato 聞名於世。2022 年，演員 Emma D'Arcy 在一段採訪中被問到最喜歡的飲品時回答「Negroni Sbagliato... with prosecco in it」，這段影片在 TikTok 上爆紅，讓這杯酒在全球的搜索量暴增 7,400%，成為當年最具病毒傳播力的雞尾酒時刻。",
     "origin": "Milan, 1972",
     "flavorProfile": {
@@ -3626,7 +3718,7 @@
       "intermediate"
     ],
     "iba": true,
-    "story": "濃縮咖啡馬丁尼由倫敦調酒傳奇 Dick Bradsell 在 1983 年的 Fred's Club 創作。傳說一位年輕的超級名模走到吧台前說：「給我一杯能讓我清醒、然後繼續瘋狂的東西。」（'Wake me up and then f**k me up.'）Bradsell 於是結合了當時 Fred's Club 新安裝的 Espresso 機和伏特加，創造了這杯劃時代的飲品。最初名為「Vodka Espresso」，後來改名為「Pharmaceutical Stimulant」，最後才定名為 Espresso Martini。Bradsell 同樣也是 Bramble 的發明者，被尊為英國現代調酒之父。這杯酒在 2020 年代經歷了爆發性的全球復興，成為社交媒體時代最上鏡的雞尾酒。",
+    "story": "濃縮咖啡馬丁尼由倫敦調酒傳奇 Dick Bradsell 於 1983 年前後在蘇荷區的 Soho Brasserie 創作。傳說一位年輕的模特兒走到吧台前說：「給我一杯能讓我清醒、然後繼續瘋狂的東西。」（'Wake me up and then f**k me up.'）Bradsell 於是結合了吧台旁的 Espresso 機和伏特加，創造了這杯劃時代的飲品。最初名為「Vodka Espresso」，後來改名為「Pharmaceutical Stimulant」，最後才定名為 Espresso Martini。Bradsell 同樣也是 Bramble 的發明者，被尊為英國現代調酒之父。這杯酒在 2020 年代經歷了爆發性的全球復興，成為社交媒體時代最上鏡的雞尾酒。",
     "origin": "London, 1983",
     "flavorProfile": {
       "primaryFlavors": [
@@ -3647,7 +3739,10 @@
       "黑巧克力松露",
       "焦糖堅果布朗尼",
       "義式脆餅（Biscotti）"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Espresso_martini",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/espresso-martini/"
   },
   {
     "id": "chartreuse-swizzle",
@@ -3698,9 +3793,9 @@
       "chartreuse",
       "advanced"
     ],
-    "iba": false,
-    "story": "夏翠絲旋轉由舊金山 Clock Bar 的調酒師 Marcovaldo Dionysos 在 2000 年代中期創作，是現代精品雞尾酒運動中最具創意的作品之一。它大膽地將綠色夏翠絲——這種由法國阿爾卑斯山 Grande Chartreuse 修道院的卡爾特修會修士釀造的利口酒——從配角推上了主角位置。綠色夏翠絲的配方包含 130 種草本植物，自 1737 年以來配方始終保密，全世界只有兩位修士知道完整配方。Falernum 的加勒比海辛香與鳳梨的熱帶甜美巧妙地馴服了夏翠絲的強勢草本風味，Swizzle 的碎冰呈現方式讓這杯酒同時具有提基的趣味和修道院的神秘。",
-    "origin": "San Francisco, 2000s",
+    "iba": true,
+    "story": "夏翠絲旋轉由舊金山調酒師 Marcovaldo Dionysos 於 2003 年前後為夏翠絲主辦的比賽創作，先放上 Harry Denton's Starlight Room 的酒單，2008 年登上 Clock Bar 的酒單後才廣為人知，是現代精品雞尾酒運動中最具創意的作品之一。它大膽地將綠色夏翠絲——這種由法國阿爾卑斯山 Grande Chartreuse 修道院的卡爾特修會修士釀造的利口酒——從配角推上了主角位置。綠色夏翠絲的配方包含 130 種草本植物，自 1737 年以來配方始終保密，全世界只有兩位修士知道完整配方。Falernum 的加勒比海辛香與鳳梨的熱帶甜美巧妙地馴服了夏翠絲的強勢草本風味，Swizzle 的碎冰呈現方式讓這杯酒同時具有提基的趣味和修道院的神秘。",
+    "origin": "San Francisco, c. 2003",
     "flavorProfile": {
       "primaryFlavors": [
         "herbal",
@@ -3720,6 +3815,4516 @@
       "鳳梨薄荷沙拉",
       "加勒比海辣蝦",
       "肉桂蘋果酥"
-    ]
+    ],
+    "storySource": "https://en.wikipedia.org/wiki/Chartreuse_swizzle",
+    "ibaCategory": "new_era",
+    "ibaUrl": "https://iba-world.com/iba-cocktail/chartreuse-swizzle/"
+  },
+  {
+    "id": "alexander",
+    "slug": "alexander",
+    "type": "classic",
+    "nameEn": "Alexander",
+    "nameZh": "亞歷山大",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 90.0,
+    "grade": "A",
+    "description": "Equal parts cognac, brown crème de cacao and cream, finished with fresh nutmeg.",
+    "descriptionZh": "干邑、深色可可利口酒與鮮奶油等量搖盪，表面撒上現磨肉豆蔻。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "creme-de-cacao",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "深色可可利口酒",
+        "name": "Crème de Cacao (Brown)"
+      },
+      {
+        "slug": "heavy-cream",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "鮮奶油",
+        "name": "Fresh Cream"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。",
+      "現磨肉豆蔻撒在表面。"
+    ],
+    "garnish": "現磨肉豆蔻",
+    "tags": [
+      "brandy",
+      "cream",
+      "after-dinner"
+    ],
+    "iba": true,
+    "story": "最早以琴酒調製，Hugo Ensslin 1915 年的《Recipes for Mixed Drinks》已收錄琴酒、白可可利口酒與鮮奶油等量的版本。現今通行的版本改用白蘭地，也稱為 Brandy Alexander。",
+    "storySource": "https://en.wikipedia.org/wiki/Alexander_(cocktail)",
+    "origin": "20 世紀初",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "caramel",
+        "nutty"
+      ],
+      "acid": 0.05,
+      "sweet": 0.45,
+      "bitter": 0.15,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/alexander/"
+    }
+  },
+  {
+    "id": "americano",
+    "slug": "americano",
+    "type": "classic",
+    "nameEn": "Americano",
+    "nameZh": "美國佬",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "description": "An Italian aperitivo of equal parts Campari and sweet vermouth with a splash of soda.",
+    "descriptionZh": "金巴利與甜香艾酒等量，加少許蘇打水的義式開胃酒。",
+    "ingredients": [
+      {
+        "slug": "campari",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "甜紅香艾酒",
+        "name": "Sweet Red Vermouth"
+      },
+      {
+        "slug": "soda-water",
+        "amount": 1,
+        "unit": "splash"
+      }
+    ],
+    "steps": [
+      "在裝滿冰塊的古典杯中直接倒入金巴利與甜香艾酒。",
+      "加入少許蘇打水，輕輕攪拌。"
+    ],
+    "garnish": "半片柳橙與檸檬皮",
+    "tags": [
+      "aperitif",
+      "campari",
+      "low-abv"
+    ],
+    "iba": true,
+    "story": "據傳首先出現在 Gaspare Campari 於米蘭的 Caffè Campari。前身是「米蘭－都靈」：以米蘭的金巴利配上都靈的香艾酒，但不加蘇打水。伊恩・佛萊明的首部 007 小說《皇家夜總會》中，龐德點的第一杯酒就是美國佬。",
+    "storySource": "https://en.wikipedia.org/wiki/Americano_(cocktail)",
+    "origin": "義大利米蘭",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "bitter",
+        "herbal",
+        "berry"
+      ],
+      "acid": 0.05,
+      "sweet": 0.5,
+      "bitter": 0.75,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/americano/"
+    }
+  },
+  {
+    "id": "angel-face",
+    "slug": "angel-face",
+    "type": "classic",
+    "nameEn": "Angel Face",
+    "nameZh": "天使面孔",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 92.4,
+    "grade": "A",
+    "description": "Equal parts gin, apricot brandy and Calvados.",
+    "descriptionZh": "琴酒、杏桃白蘭地與卡爾瓦多斯蘋果白蘭地等量搖盪。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "apricot-liqueur",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "杏桃白蘭地",
+        "name": "Apricot Brandy"
+      },
+      {
+        "slug": "calvados",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "卡爾瓦多斯",
+        "name": "Calvados"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "equal-parts",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "story": "最早見於 Harry Craddock 1930 年編纂的《The Savoy Cocktail Book》。",
+    "storySource": "https://en.wikipedia.org/wiki/Angel_face_(cocktail)",
+    "origin": "1930 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "stone_fruit",
+        "herbal",
+        "floral"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.8,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/angel-face/"
+    }
+  },
+  {
+    "id": "bellini",
+    "slug": "bellini",
+    "type": "classic",
+    "nameEn": "Bellini",
+    "nameZh": "貝里尼",
+    "method": "build",
+    "glassType": "flute",
+    "difficulty": 1,
+    "balanceScore": 81.3,
+    "grade": "B",
+    "description": "Two parts prosecco to one part white peach purée.",
+    "descriptionZh": "普賽克氣泡酒與白桃果泥以 2:1 調和。",
+    "ingredients": [
+      {
+        "slug": "prosecco",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "slug": "white-peach-puree",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "白桃果泥倒入裝有冰塊的調酒杯，再加入普賽克氣泡酒。",
+      "輕輕攪拌後倒入冰鎮過的笛型杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "sparkling",
+      "aperitif",
+      "low-abv",
+      "fruity"
+    ],
+    "iba": true,
+    "story": "由威尼斯 Harry's Bar 的創辦人 Giuseppe Cipriani 於 1934 至 1948 年間創作。粉紅的酒色令他想起 15 世紀威尼斯畫家喬凡尼・貝里尼的畫作，因此以其為名。",
+    "storySource": "https://en.wikipedia.org/wiki/Bellini_(cocktail)",
+    "origin": "義大利威尼斯",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "floral",
+        "stone_fruit",
+        "tropical"
+      ],
+      "acid": 0.35,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.35,
+      "description": ""
+    },
+    "glassImage": "🥂",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/bellini/"
+    }
+  },
+  {
+    "id": "between-the-sheets",
+    "slug": "between-the-sheets",
+    "type": "classic",
+    "nameEn": "Between the Sheets",
+    "nameZh": "床笫之間",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 87.5,
+    "grade": "B",
+    "description": "A Sidecar in which white rum replaces part of the cognac.",
+    "descriptionZh": "在側車的架構上，以白蘭姆取代一部分干邑。",
+    "ingredients": [
+      {
+        "slug": "bacardi-rum",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "白蘭姆酒",
+        "name": "White Rum"
+      },
+      {
+        "slug": "cognac",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "triple-sec",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "橙皮利口酒",
+        "name": "Triple Sec"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "sour",
+      "rum",
+      "cognac"
+    ],
+    "iba": true,
+    "story": "一般認為是 Harry MacElhone 於 1930 年代在巴黎的 Harry's New York Bar 由側車改編而來，但也有人主張更早的 1921 年左右出自倫敦的 The Berkeley。",
+    "storySource": "https://en.wikipedia.org/wiki/Between_the_sheets_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "vanilla",
+        "caramel"
+      ],
+      "acid": 0.45,
+      "sweet": 0.4,
+      "bitter": 0.15,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/between-the-sheets/"
+    }
+  },
+  {
+    "id": "black-russian",
+    "slug": "black-russian",
+    "type": "classic",
+    "nameEn": "Black Russian",
+    "nameZh": "黑色俄羅斯",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "balanceScore": 94.5,
+    "grade": "A",
+    "description": "Vodka and coffee liqueur, built over ice. Float cream on top and it becomes a White Russian.",
+    "descriptionZh": "伏特加與咖啡利口酒兩種材料的直調酒；在表面加上鮮奶油即為白色俄羅斯。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "kahlua",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "咖啡利口酒",
+        "name": "Coffee Liqueur"
+      }
+    ],
+    "steps": [
+      "在裝滿冰塊的古典杯中倒入伏特加與咖啡利口酒。",
+      "輕輕攪拌。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "vodka",
+      "coffee",
+      "after-dinner",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "1949 年由比利時調酒師 Gustave Tops 在布魯塞爾的 Metropole 飯店，為美國駐盧森堡大使 Perle Mesta 創作。名稱來自俄羅斯的代表烈酒伏特加，以及咖啡利口酒的黑色。",
+    "storySource": "https://en.wikipedia.org/wiki/Black_Russian",
+    "origin": "比利時布魯塞爾，1949 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "caramel",
+        "oak",
+        "vanilla"
+      ],
+      "acid": 0.05,
+      "sweet": 0.45,
+      "bitter": 0.15,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/black-russian/"
+    }
+  },
+  {
+    "id": "bloody-mary",
+    "slug": "bloody-mary",
+    "type": "classic",
+    "nameEn": "Bloody Mary",
+    "nameZh": "血腥瑪麗",
+    "method": "stir",
+    "glassType": "rocks_glass",
+    "difficulty": 2,
+    "description": "A savoury drink of vodka and tomato juice seasoned with lemon, Worcestershire sauce and spices.",
+    "descriptionZh": "伏特加與番茄汁為主體，以檸檬汁、伍斯特醬與辛香料調味的鹹味調酒。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "tomato-juice",
+        "amount": 90,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "worcestershire-sauce",
+        "amount": 2,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，輕輕攪拌。",
+      "依口味加入塔巴斯科辣椒醬、芹菜鹽與胡椒。",
+      "倒入古典杯；若要加冰飲用，改用高球杯。"
+    ],
+    "garnish": "芹菜、檸檬角（可選）",
+    "tags": [
+      "vodka",
+      "savoury",
+      "brunch"
+    ],
+    "iba": true,
+    "story": "起源與名稱都有多種說法。其中一說是 Fernand Petiot 於 1921 年在巴黎的 New York Bar（後來的 Harry's New York Bar）創作。以琴酒調製稱為 Red Snapper，以龍舌蘭調製則稱為 Bloody Maria。",
+    "storySource": "https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)",
+    "origin": "1920–1930 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "umami",
+        "earthy",
+        "citrus"
+      ],
+      "acid": 0.35,
+      "sweet": 0.35,
+      "bitter": 0.05,
+      "punch": 0.4,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/bloody-mary/"
+    }
+  },
+  {
+    "id": "brandy-crusta",
+    "slug": "brandy-crusta",
+    "type": "classic",
+    "nameEn": "Brandy Crusta",
+    "nameZh": "白蘭地庫斯塔",
+    "method": "stir",
+    "glassType": "coupe",
+    "difficulty": 3,
+    "balanceScore": 91.5,
+    "grade": "A",
+    "description": "Brandy with small measures of maraschino, curaçao and lemon. The sugared rim gives the drink its name.",
+    "descriptionZh": "白蘭地為基底，以少量櫻桃利口酒、庫拉索橙酒與檸檬汁調味，糖口是名稱的由來。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 52.5,
+        "unit": "ml",
+        "nameZh": "白蘭地",
+        "name": "Brandy"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "dry-curacao",
+        "amount": 1,
+        "unit": "bsp",
+        "nameZh": "庫拉索橙酒",
+        "name": "Curaçao"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 1,
+        "unit": "bsp"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes",
+        "nameZh": "芳香苦精",
+        "name": "Aromatic Bitters"
+      }
+    ],
+    "steps": [
+      "以柳橙或檸檬片塗抹細長雞尾酒杯的杯緣，沾上細白糖。",
+      "將一長條柳橙或檸檬皮沿杯內壁繞一圈。",
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入準備好的酒杯。"
+    ],
+    "garnish": "糖口杯緣與長條柑橘皮",
+    "tags": [
+      "brandy",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "由紐奧良 Jewel of the South 酒吧的調酒師 Joseph Santini 創作，因杯緣的糖殼（crust）得名。Jerry Thomas 在 1862 年的調酒手冊中首次刊出酒譜。",
+    "storySource": "https://en.wikipedia.org/wiki/Brandy_crusta",
+    "origin": "美國紐奧良",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "stone_fruit",
+        "caramel"
+      ],
+      "acid": 0.45,
+      "sweet": 0.4,
+      "bitter": 0.25,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/brandy-crusta/"
+    }
+  },
+  {
+    "id": "canchanchara",
+    "slug": "canchanchara",
+    "type": "classic",
+    "nameEn": "Canchanchara",
+    "nameZh": "坎恰恰拉",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 2,
+    "balanceScore": 93.3,
+    "grade": "A",
+    "description": "Cuban aguardiente built with lime, honey and water.",
+    "descriptionZh": "古巴甘蔗燒酒、萊姆、蜂蜜與水的直調酒。",
+    "ingredients": [
+      {
+        "slug": "cuban-aguardiente",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "生蜂蜜",
+        "name": "Raw Honey"
+      },
+      {
+        "slug": "water",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "蜂蜜與水、萊姆汁拌勻，讓混合液沾滿杯底與杯壁。",
+      "加入碎冰，再倒入古巴甘蔗燒酒。",
+      "由下往上用力攪拌。"
+    ],
+    "garnish": "萊姆角",
+    "tags": [
+      "rum",
+      "honey",
+      "cuban"
+    ],
+    "iba": true,
+    "story": "現存說法不一，多半將它與 19 世紀後半古巴獨立戰爭的士兵連在一起。這杯酒今日以千里達（Trinidad）城的同名酒吧最為知名。",
+    "storySource": "https://punchdrink.com/articles/original-cuban-cocktail-canchanchara-recipe/",
+    "origin": "古巴",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "tropical",
+        "herbal",
+        "caramel"
+      ],
+      "acid": 0.4,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/canchanchara/"
+    }
+  },
+  {
+    "id": "cardinale",
+    "slug": "cardinale",
+    "type": "classic",
+    "nameEn": "Cardinale",
+    "nameZh": "紅衣主教",
+    "method": "stir",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 93.3,
+    "grade": "A",
+    "description": "Built like a Negroni, but with dry vermouth and a larger share of gin.",
+    "descriptionZh": "與尼格羅尼同一組材料架構，但改用不甜香艾酒，且以琴酒為主。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 40,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "dry-vermouth",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "不甜香艾酒",
+        "name": "Dry Vermouth"
+      },
+      {
+        "slug": "campari",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "檸檬皮",
+    "tags": [
+      "gin",
+      "campari",
+      "spirit-forward",
+      "aperitif"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "bitter"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.45,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/cardinale/"
+    }
+  },
+  {
+    "id": "casino",
+    "slug": "casino",
+    "type": "classic",
+    "nameEn": "Casino",
+    "nameZh": "賭場",
+    "method": "shake",
+    "glassType": "rocks_glass",
+    "difficulty": 2,
+    "balanceScore": 84.7,
+    "grade": "B",
+    "description": "Old Tom gin with small measures of maraschino and lemon juice.",
+    "descriptionZh": "老湯姆琴酒搭配少量黑櫻桃利口酒與檸檬汁。",
+    "ingredients": [
+      {
+        "slug": "old-tom-gin",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "orange-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入裝有冰塊的冰鎮古典杯。"
+    ],
+    "garnish": "檸檬皮與酒漬櫻桃",
+    "tags": [
+      "gin",
+      "sour"
+    ],
+    "iba": true,
+    "story": "現行的版本最早見於 Jacob A. Didier 1909 年的《The Reminder》第三版。",
+    "storySource": "https://en.wikipedia.org/wiki/Casino_(cocktail)",
+    "origin": "1909 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.4,
+      "sweet": 0.4,
+      "bitter": 0.2,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/casino/"
+    }
+  },
+  {
+    "id": "champagne-cocktail",
+    "slug": "champagne-cocktail",
+    "type": "classic",
+    "nameEn": "Champagne Cocktail",
+    "nameZh": "香檳雞尾酒",
+    "method": "build",
+    "glassType": "flute",
+    "difficulty": 1,
+    "balanceScore": 92.3,
+    "grade": "A",
+    "description": "A bitters-soaked sugar cube topped with cognac and champagne.",
+    "descriptionZh": "以苦精浸透的方糖墊底，注入干邑與香檳。",
+    "ingredients": [
+      {
+        "slug": "champagne-moet",
+        "amount": 90,
+        "unit": "ml",
+        "nameZh": "冰鎮香檳",
+        "name": "Chilled Champagne"
+      },
+      {
+        "slug": "cognac",
+        "amount": 10,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      },
+      {
+        "slug": "white-sugar",
+        "amount": 1,
+        "unit": "cube",
+        "nameZh": "方糖",
+        "name": "Sugar Cube"
+      },
+      {
+        "slug": "grand-marnier",
+        "amount": 1,
+        "unit": "few_drops",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "方糖放入香檳杯，滴上 2 抖振苦精，再加入干邑。",
+      "緩緩倒入冰鎮香檳；可另加數滴柑曼怡。"
+    ],
+    "garnish": "橙皮與酒漬櫻桃",
+    "tags": [
+      "sparkling",
+      "celebration"
+    ],
+    "iba": true,
+    "story": "Jerry Thomas 1862 年的《The Bon Vivant's Companion》已收錄，當時的配方沒有白蘭地。",
+    "storySource": "https://en.wikipedia.org/wiki/Champagne_cocktail",
+    "origin": "19 世紀",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "floral",
+        "citrus",
+        "stone_fruit"
+      ],
+      "acid": 0.45,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🥂",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/champagne-cocktail/"
+    }
+  },
+  {
+    "id": "cuba-libre",
+    "slug": "cuba-libre",
+    "type": "classic",
+    "nameEn": "Cuba Libre",
+    "nameZh": "自由古巴",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "description": "A highball of white rum, cola and lime. The lime juice is what sets it apart from a plain rum and coke.",
+    "descriptionZh": "白蘭姆、可樂與萊姆汁的高球；與單純的蘭姆可樂差在萊姆汁。",
+    "ingredients": [
+      {
+        "slug": "bacardi-rum",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "白蘭姆酒",
+        "name": "White Rum"
+      },
+      {
+        "slug": "cola",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入裝滿冰塊的高球杯。"
+    ],
+    "garnish": "萊姆角",
+    "tags": [
+      "rum",
+      "highball",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "20 世紀初誕生於古巴，當時西班牙殖民剛結束，瓶裝可口可樂也在 1900 年左右首次由美國輸入。名稱意為「自由的古巴」，確切的創作者並無定論。",
+    "storySource": "https://en.wikipedia.org/wiki/Rum_and_Coke",
+    "origin": "古巴，約 1900 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "caramel",
+        "citrus",
+        "vanilla"
+      ],
+      "acid": 1.0,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.4,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/cuba-libre/"
+    }
+  },
+  {
+    "id": "dons-special-daiquiri",
+    "slug": "dons-special-daiquiri",
+    "type": "classic",
+    "nameEn": "Don's Special Daiquiri",
+    "nameZh": "唐的特調黛綺麗",
+    "method": "blend",
+    "glassType": "goblet",
+    "difficulty": 3,
+    "balanceScore": 90.5,
+    "grade": "A",
+    "description": "A tiki-style Daiquiri with two rums, passion fruit and honey.",
+    "descriptionZh": "兩種蘭姆搭配百香果與蜂蜜的提基風格黛綺麗。",
+    "ingredients": [
+      {
+        "slug": "aged-rum",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "牙買加金蘭姆酒",
+        "name": "Gold Jamaican Rum"
+      },
+      {
+        "slug": "havana-club-7",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "古巴蘭姆酒",
+        "name": "Cuban Rum"
+      },
+      {
+        "slug": "passion-fruit-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey-syrup",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與碎冰放入奶昔機，攪打數秒。",
+      "倒入高腳杯，再以碎冰補滿。"
+    ],
+    "garnish": "半顆百香果",
+    "tags": [
+      "rum",
+      "tiki",
+      "tropical"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "caramel",
+        "tropical",
+        "vanilla"
+      ],
+      "acid": 0.6,
+      "sweet": 0.5,
+      "bitter": 0.1,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍷",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/dons-special-daiquiri/"
+    }
+  },
+  {
+    "id": "dry-martini",
+    "slug": "dry-martini",
+    "type": "classic",
+    "nameEn": "Dry Martini",
+    "nameZh": "不甜馬丁尼",
+    "method": "stir",
+    "glassType": "martini",
+    "difficulty": 2,
+    "description": "Gin and dry vermouth stirred at six to one.",
+    "descriptionZh": "琴酒與不甜香艾酒以 6:1 攪拌。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "dry-vermouth",
+        "amount": 10,
+        "unit": "ml",
+        "nameZh": "不甜香艾酒",
+        "name": "Dry Vermouth"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的馬丁尼杯。",
+      "將檸檬皮的油擠在酒面上，或依喜好改放綠橄欖。"
+    ],
+    "garnish": "檸檬皮或綠橄欖",
+    "tags": [
+      "gin",
+      "stirred",
+      "spirit-forward",
+      "aperitif"
+    ],
+    "iba": true,
+    "story": "1922 年左右已是今日熟悉的樣貌，當時琴酒與不甜香艾酒的比例為 2:1。此後香艾酒的用量逐年減少，1930 年代約為 3:1。",
+    "storySource": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "spicy"
+      ],
+      "acid": 0.05,
+      "sweet": 0.35,
+      "bitter": 0.25,
+      "punch": 0.85,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/dry-martini/"
+    }
+  },
+  {
+    "id": "fernandito",
+    "slug": "fernandito",
+    "type": "classic",
+    "nameEn": "Fernandito",
+    "nameZh": "費南迪多",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "balanceScore": 81.1,
+    "grade": "B",
+    "description": "Fernet and cola, known in Argentina as fernet con coca.",
+    "descriptionZh": "費奈特苦酒加可樂，在阿根廷稱為 Fernet con Coca。",
+    "ingredients": [
+      {
+        "slug": "fernet-branca",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "slug": "cola",
+        "amount": 1,
+        "unit": "top"
+      }
+    ],
+    "steps": [
+      "費奈特布蘭卡倒入裝有冰塊的雙份古典杯。",
+      "以可樂補滿，輕輕攪拌。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "amaro",
+      "highball",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "1980 年代先在阿根廷大學城科爾多瓦的年輕人之間流行，之後在 Fratelli Branca 的廣告推動下普及全國。阿根廷消費了全球七成五以上的費奈特。",
+    "storySource": "https://en.wikipedia.org/wiki/Fernet_con_coca",
+    "origin": "阿根廷科爾多瓦",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "bitter",
+        "spicy",
+        "herbal"
+      ],
+      "acid": 1.0,
+      "sweet": 0.45,
+      "bitter": 0.8,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/fernandito/"
+    }
+  },
+  {
+    "id": "french-connection",
+    "slug": "french-connection",
+    "type": "classic",
+    "nameEn": "French Connection",
+    "nameZh": "法蘭西集團",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "balanceScore": 82.1,
+    "grade": "B",
+    "description": "Equal parts cognac and amaretto, built over ice.",
+    "descriptionZh": "干邑與杏仁利口酒等量直調。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 35,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "amaretto",
+        "amount": 35,
+        "unit": "ml",
+        "nameZh": "杏仁利口酒",
+        "name": "Amaretto"
+      }
+    ],
+    "steps": [
+      "干邑與杏仁利口酒直接倒入裝滿冰塊的古典杯。",
+      "輕輕攪拌。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "cognac",
+      "after-dinner",
+      "equal-parts",
+      "beginner"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "nutty",
+        "caramel"
+      ],
+      "acid": 0.05,
+      "sweet": 0.5,
+      "bitter": 0.2,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/french-connection/"
+    }
+  },
+  {
+    "id": "french-martini",
+    "slug": "french-martini",
+    "type": "classic",
+    "nameEn": "French Martini",
+    "nameZh": "法式馬丁尼",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 89.1,
+    "grade": "B",
+    "description": "Vodka, raspberry liqueur and pineapple juice. Despite the name it contains neither gin nor vermouth.",
+    "descriptionZh": "伏特加、覆盆子利口酒與鳳梨汁；名稱有馬丁尼，但不含琴酒與香艾酒。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "chambord",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "覆盆子利口酒",
+        "name": "Raspberry Liqueur"
+      },
+      {
+        "slug": "pineapple-juice",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。",
+      "將檸檬皮的油擠在酒面上。"
+    ],
+    "garnish": "檸檬皮油",
+    "tags": [
+      "vodka",
+      "fruity"
+    ],
+    "iba": true,
+    "story": "1980 年代出自 Keith McNally 在紐約的一家酒吧，1996 年登上他在蘇活區 Balthazar 的酒單。「法式」指的是法國的黑覆盆子利口酒 Chambord。",
+    "storySource": "https://en.wikipedia.org/wiki/French_martini",
+    "origin": "美國紐約，1980 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "berry",
+        "tropical",
+        "caramel"
+      ],
+      "acid": 0.2,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.65,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/french-martini/"
+    }
+  },
+  {
+    "id": "garibaldi",
+    "slug": "garibaldi",
+    "type": "classic",
+    "nameEn": "Garibaldi",
+    "nameZh": "加里波底",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "description": "A two-ingredient Italian aperitivo of Campari and fresh orange juice.",
+    "descriptionZh": "金巴利與現榨柳橙汁兩種材料的義式開胃酒。",
+    "ingredients": [
+      {
+        "slug": "campari",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 120,
+        "unit": "ml",
+        "nameZh": "現榨柳橙汁",
+        "name": "Freshly Squeezed Orange Juice"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入裝滿冰塊的高球杯。"
+    ],
+    "garnish": "柳橙角",
+    "tags": [
+      "campari",
+      "aperitif",
+      "highball",
+      "low-abv",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "以推動義大利統一的將領朱塞佩・加里波底命名。米蘭的金巴利代表北方，西西里的柳橙代表南方，合在一起象徵統一。約在 1960 年代流行開來，2024 年重回 IBA 名單。",
+    "storySource": "https://en.wikipedia.org/wiki/Garibaldi_(cocktail)",
+    "origin": "義大利",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "bitter",
+        "tropical"
+      ],
+      "acid": 0.25,
+      "sweet": 0.45,
+      "bitter": 0.45,
+      "punch": 0.35,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/garibaldi/"
+    }
+  },
+  {
+    "id": "gin-basil-smash",
+    "slug": "gin-basil-smash",
+    "type": "classic",
+    "nameEn": "Gin Basil Smash",
+    "nameZh": "琴酒羅勒斯瑪旭",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 94.8,
+    "grade": "A",
+    "description": "A gin sour shaken with a generous amount of fresh basil, which turns it green.",
+    "descriptionZh": "琴酒酸酒加上大量新鮮羅勒，酒色翠綠。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-basil",
+        "amount": 10,
+        "unit": "leaves",
+        "nameZh": "義大利羅勒葉",
+        "name": "Italian Basil Leaves"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，用力搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "sour",
+      "herbal",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "2008 年由 Jörg Meyer 在漢堡的 Le Lion 酒吧創作，靈感來自威士忌斯瑪旭。最初以「Gin Pesto」之名販售，後來才改為現在的名稱。",
+    "storySource": "https://en.wikipedia.org/wiki/Gin_basil_smash",
+    "origin": "德國漢堡，2008 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "citrus"
+      ],
+      "acid": 0.5,
+      "sweet": 0.45,
+      "bitter": 0.15,
+      "punch": 0.65,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/gin-basil-smash/"
+    }
+  },
+  {
+    "id": "gin-fizz",
+    "slug": "gin-fizz",
+    "type": "classic",
+    "nameEn": "Gin Fizz",
+    "nameZh": "琴費茲",
+    "method": "shake",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 92.9,
+    "grade": "A",
+    "description": "Gin, lemon and syrup shaken and topped with soda. Close to a Tom Collins, but served without ice.",
+    "descriptionZh": "琴酒、檸檬汁與糖漿搖盪後加入蘇打水；與湯姆柯林斯相近，但不加冰飲用。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "soda-water",
+        "amount": 1,
+        "unit": "splash"
+      }
+    ],
+    "steps": [
+      "除蘇打水外，所有材料與冰塊搖盪。",
+      "倒入細長的平底杯，加入少許蘇打水。飲用時不加冰。"
+    ],
+    "garnish": "檸檬片，可另加檸檬皮",
+    "tags": [
+      "gin",
+      "fizz",
+      "refreshing"
+    ],
+    "iba": true,
+    "story": "費茲在 1900 至 1940 年代的美國廣為流行，尤其是紐奧良的地方特色。酒吧甚至得派整組調酒師輪流搖盪。",
+    "storySource": "https://en.wikipedia.org/wiki/Fizz_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.6,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/gin-fizz/"
+    }
+  },
+  {
+    "id": "grand-margarita",
+    "slug": "grand-margarita",
+    "type": "classic",
+    "nameEn": "Grand Margarita",
+    "nameZh": "豪華瑪格麗特",
+    "method": "shake",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "balanceScore": 86.3,
+    "grade": "B",
+    "description": "A Margarita that uses Grand Marnier as its orange liqueur.",
+    "descriptionZh": "以柑曼怡取代一般橙酒的瑪格麗特。",
+    "ingredients": [
+      {
+        "slug": "el-jimador-blanco-tequila",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "100% 龍舌蘭酒",
+        "name": "Tequila 100% Agave"
+      },
+      {
+        "slug": "grand-marnier",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "古典杯緣沾上海鹽。",
+      "材料倒入雪克杯，酒杯與雪克杯都加入冰塊。",
+      "用力搖盪 10 秒，濾入酒杯。"
+    ],
+    "garnish": "萊姆片",
+    "tags": [
+      "tequila",
+      "sour",
+      "beginner"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "earthy",
+        "spicy"
+      ],
+      "acid": 0.55,
+      "sweet": 0.4,
+      "bitter": 0.15,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/grand-margarita/"
+    }
+  },
+  {
+    "id": "grasshopper",
+    "slug": "grasshopper",
+    "type": "classic",
+    "nameEn": "Grasshopper",
+    "nameZh": "綠色蚱蜢",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "description": "An after-dinner drink of equal parts white crème de cacao, green crème de menthe and cream, named for its colour.",
+    "descriptionZh": "白可可利口酒、綠薄荷利口酒與鮮奶油等量的餐後酒，因酒色翠綠得名。",
+    "ingredients": [
+      {
+        "slug": "creme-de-cacao",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "白可可利口酒",
+        "name": "Crème de Cacao (White)"
+      },
+      {
+        "slug": "creme-de-menthe",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "綠薄荷利口酒",
+        "name": "Crème de Menthe (Green)"
+      },
+      {
+        "slug": "heavy-cream",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "鮮奶油",
+        "name": "Fresh Cream"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，快速搖盪數秒。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "可選：薄荷葉",
+    "tags": [
+      "cream",
+      "mint",
+      "after-dinner",
+      "equal-parts"
+    ],
+    "iba": true,
+    "story": "紐奧良法國區的 Tujague's 酒吧稱，由店主 Philip Guichet 於 1918 年創作。1950 至 1960 年代在美國南方流行。",
+    "storySource": "https://en.wikipedia.org/wiki/Grasshopper_(cocktail)",
+    "origin": "美國紐奧良",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "vanilla",
+        "caramel"
+      ],
+      "acid": 0.05,
+      "sweet": 0.55,
+      "bitter": 0.1,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/grasshopper/"
+    }
+  },
+  {
+    "id": "hanky-panky",
+    "slug": "hanky-panky",
+    "type": "classic",
+    "nameEn": "Hanky Panky",
+    "nameZh": "漢基帕基",
+    "method": "stir",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 97.4,
+    "grade": "A",
+    "description": "Equal parts gin and sweet vermouth, given its character by a small measure of fernet.",
+    "descriptionZh": "琴酒與甜香艾酒等量，以少量費奈特苦酒點出個性。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "倫敦乾琴酒",
+        "name": "London Dry Gin"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "甜紅香艾酒",
+        "name": "Sweet Red Vermouth"
+      },
+      {
+        "slug": "fernet-branca",
+        "amount": 7.5,
+        "unit": "ml",
+        "nameZh": "費奈特苦酒",
+        "name": "Fernet"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "橙皮",
+    "tags": [
+      "gin",
+      "stirred",
+      "amaro",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "story": "由倫敦 Savoy 飯店首席調酒師 Ada Coleman 創作。她自 1903 年起在 Savoy 任職，酒譜後來收錄於 Harry Craddock 的《The Savoy Cocktail Book》。",
+    "storySource": "https://en.wikipedia.org/wiki/Hanky_panky_(cocktail)",
+    "origin": "英國倫敦 Savoy 飯店",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "spicy",
+        "bitter"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.45,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/hanky-panky/"
+    }
+  },
+  {
+    "id": "horses-neck",
+    "slug": "horses-neck",
+    "type": "classic",
+    "nameEn": "Horse's Neck",
+    "nameZh": "馬頸",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 90.2,
+    "grade": "A",
+    "description": "A cognac and ginger ale highball, recognisable by its long curl of lemon peel.",
+    "descriptionZh": "干邑加薑汁汽水的長飲，特徵是垂掛杯緣的長條檸檬皮。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 40,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "ginger-ale",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 1,
+        "unit": "dash",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "干邑與薑汁汽水直接倒入裝有冰塊的高球杯。",
+      "輕輕攪拌；可依喜好加入安格斯圖拉苦精。"
+    ],
+    "garnish": "一整條螺旋檸檬皮",
+    "tags": [
+      "brandy",
+      "highball",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "至少可追溯到 1900 年代，原本是薑汁汽水、冰塊與檸檬皮的無酒精飲料。1910 年代開始加入白蘭地或波本。",
+    "storySource": "https://en.wikipedia.org/wiki/Horse%27s_neck",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "spicy",
+        "caramel",
+        "vanilla"
+      ],
+      "acid": 0.6,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.4,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/horses-neck/"
+    }
+  },
+  {
+    "id": "illegal",
+    "slug": "illegal",
+    "type": "classic",
+    "nameEn": "Illegal",
+    "nameZh": "違禁",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 3,
+    "balanceScore": 96.2,
+    "grade": "A",
+    "description": "A sour built on mezcal and overproof Jamaican rum, with falernum and maraschino.",
+    "descriptionZh": "以梅斯卡爾與牙買加高濃度蘭姆為底，加上法勒南與黑櫻桃利口酒的酸酒。",
+    "ingredients": [
+      {
+        "slug": "del-maguey-vida-mezcal",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "Espadín 梅斯卡爾",
+        "name": "Espadín Mezcal"
+      },
+      {
+        "slug": "overproof-white-rum",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "falernum",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 1,
+        "unit": "bsp"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "egg-white",
+        "amount": 1,
+        "unit": "few_drops",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，用力搖盪。",
+      "濾入冰鎮過的雞尾酒杯，或加冰裝入傳統陶杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "mezcal",
+      "rum",
+      "sour",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "1990 年代末，義大利調酒師 Samuele Ambrosi 在 Cison di Valmarino 的 Castel Brando 飯店，為一位喜愛黛綺麗與中南美洲的美國客人創作。",
+    "storySource": "https://en.wikipedia.org/wiki/Illegal_(cocktail)",
+    "origin": "義大利，1990 年代末",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "smoky",
+        "earthy"
+      ],
+      "acid": 0.65,
+      "sweet": 0.45,
+      "bitter": 0.2,
+      "punch": 0.6,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/illegal/"
+    }
+  },
+  {
+    "id": "irish-coffee",
+    "slug": "irish-coffee",
+    "type": "classic",
+    "nameEn": "Irish Coffee",
+    "nameZh": "愛爾蘭咖啡",
+    "method": "build",
+    "glassType": "irish_coffee_glass",
+    "difficulty": 2,
+    "description": "Hot coffee, Irish whiskey and sugar under a layer of chilled cream.",
+    "descriptionZh": "熱咖啡、愛爾蘭威士忌與糖，表面浮一層冰鎮鮮奶油。",
+    "ingredients": [
+      {
+        "slug": "irish-whiskey",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "愛爾蘭威士忌",
+        "name": "Irish Whiskey"
+      },
+      {
+        "slug": "hot-coffee",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "slug": "heavy-cream",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "冰鎮鮮奶油",
+        "name": "Chilled Fresh Cream"
+      },
+      {
+        "slug": "white-sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "nameZh": "糖",
+        "name": "Sugar"
+      }
+    ],
+    "steps": [
+      "熱黑咖啡倒入預熱過的愛爾蘭咖啡杯。",
+      "加入威士忌與至少 1 茶匙糖，攪拌至溶解。糖可改用糖漿。",
+      "將冰鎮的濃稠鮮奶油沿著貼近液面的匙背慢慢倒入，使其浮在咖啡上而不混合。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "whiskey",
+      "coffee",
+      "hot",
+      "after-dinner"
+    ],
+    "iba": true,
+    "story": "多個地方自稱是現代配方的發源地。其中一說是福因斯（Foynes）水上機場的主廚 Joe Sheridan，於 1942 或 1943 年在咖啡中加入威士忌招待下機的旅客。",
+    "storySource": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "origin": "愛爾蘭福因斯",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "bitter",
+        "caramel",
+        "nutty"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.3,
+      "punch": 0.35,
+      "description": ""
+    },
+    "glassImage": "☕",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/irish-coffee/"
+    }
+  },
+  {
+    "id": "john-collins",
+    "slug": "john-collins",
+    "type": "classic",
+    "nameEn": "John Collins",
+    "nameZh": "約翰柯林斯",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 92.9,
+    "grade": "A",
+    "description": "A long drink of gin, lemon, syrup and soda. Made with Old Tom gin it is a Tom Collins.",
+    "descriptionZh": "琴酒、檸檬汁、糖漿與蘇打水的長飲；改用老湯姆琴酒即為湯姆柯林斯。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "soda-water",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入裝滿冰塊的高球杯。",
+      "輕輕攪拌。"
+    ],
+    "garnish": "檸檬片與酒漬櫻桃",
+    "tags": [
+      "gin",
+      "highball",
+      "refreshing",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "據信源自倫敦 Limmer's Old House 一位同名的領班侍者，該店約在 1790 至 1817 年間頗負盛名。《Steward and Barkeeper's Manual》於 1869 年已載有酒譜。",
+    "storySource": "https://en.wikipedia.org/wiki/John_Collins_(cocktail)",
+    "origin": "英國倫敦",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.45,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/john-collins/"
+    }
+  },
+  {
+    "id": "kir",
+    "slug": "kir",
+    "type": "classic",
+    "nameEn": "Kir",
+    "nameZh": "基爾",
+    "method": "build",
+    "glassType": "wine_glass",
+    "difficulty": 1,
+    "balanceScore": 96.2,
+    "grade": "A",
+    "description": "Dry white wine with a little crème de cassis. With champagne it becomes a Kir Royal.",
+    "descriptionZh": "不甜白酒加少量黑醋栗利口酒；改用香檳即為皇家基爾。",
+    "ingredients": [
+      {
+        "slug": "chardonnay-burgundy",
+        "amount": 90,
+        "unit": "ml",
+        "nameZh": "不甜白酒",
+        "name": "Dry White Wine"
+      },
+      {
+        "slug": "creme-de-cassis",
+        "amount": 10,
+        "unit": "ml",
+        "nameZh": "黑醋栗利口酒",
+        "name": "Crème de Cassis"
+      }
+    ],
+    "steps": [
+      "黑醋栗利口酒倒入酒杯，以白酒補滿。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "wine",
+      "aperitif",
+      "low-abv",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "原名 blanc-cassis，後來以第戎市長 Félix Kir（1876–1968）命名——他常以這杯酒款待來訪的代表團。最初使用勃艮第的 Aligoté 白酒。",
+    "storySource": "https://en.wikipedia.org/wiki/Kir_(cocktail)",
+    "origin": "法國勃艮第",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "oak",
+        "vanilla",
+        "stone_fruit"
+      ],
+      "acid": 0.35,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🍷",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/kir/"
+    }
+  },
+  {
+    "id": "lemon-drop-martini",
+    "slug": "lemon-drop-martini",
+    "type": "classic",
+    "nameEn": "Lemon Drop Martini",
+    "nameZh": "檸檬糖馬丁尼",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 92.2,
+    "grade": "A",
+    "description": "Vodka, triple sec and lemon. Structurally it is closer to a White Lady than to a martini.",
+    "descriptionZh": "伏特加、橙酒與檸檬汁；結構上更接近白色佳人，而不是馬丁尼。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "triple-sec",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "橙皮利口酒",
+        "name": "Triple Sec"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "vodka",
+      "sour",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "1970 年代由舊金山 Henry Africa's 酒吧的創辦人 Norman Jay Hobday 創作。",
+    "storySource": "https://en.wikipedia.org/wiki/Lemon_drop_(cocktail)",
+    "origin": "美國舊金山，1970 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "floral",
+        "caramel"
+      ],
+      "acid": 0.5,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/lemon-drop-martini/"
+    }
+  },
+  {
+    "id": "long-island-iced-tea",
+    "slug": "long-island-iced-tea",
+    "type": "classic",
+    "nameEn": "Long Island Iced Tea",
+    "nameZh": "長島冰茶",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 2,
+    "balanceScore": 92.3,
+    "grade": "A",
+    "description": "15 ml each of four spirits and Cointreau with lemon, syrup and cola. It looks like iced tea but contains none.",
+    "descriptionZh": "四種烈酒與君度橙酒各 15 ml，以檸檬汁、糖漿與可樂調和。顏色像冰茶，但不含茶。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "el-jimador-blanco-tequila",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "龍舌蘭酒",
+        "name": "Tequila"
+      },
+      {
+        "slug": "bacardi-rum",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "白蘭姆酒",
+        "name": "White Rum"
+      },
+      {
+        "slug": "tanqueray-gin",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "triple-sec",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "君度橙酒",
+        "name": "Cointreau"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "cola",
+        "amount": 1,
+        "unit": "top"
+      }
+    ],
+    "steps": [
+      "所有材料倒入裝滿冰塊的高球杯，以可樂補滿。",
+      "輕輕攪拌。"
+    ],
+    "garnish": "檸檬片（可選）",
+    "tags": [
+      "vodka",
+      "rum",
+      "tequila",
+      "gin",
+      "highball",
+      "strong"
+    ],
+    "iba": true,
+    "story": "有兩種起源說法。其一是 Robert \"Rosebud\" Butt 於 1972 年在紐約長島的 Oak Beach Inn，為一場以橙皮利口酒為題的比賽創作；其二是 1920 年代禁酒時期，出自田納西州金斯波特名為 Long Island 的社區。",
+    "storySource": "https://en.wikipedia.org/wiki/Long_Island_iced_tea",
+    "origin": "美國",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "caramel",
+        "spicy"
+      ],
+      "acid": 0.85,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/long-island-iced-tea/"
+    }
+  },
+  {
+    "id": "martinez",
+    "slug": "martinez",
+    "type": "classic",
+    "nameEn": "Martinez",
+    "nameZh": "馬丁尼茲",
+    "method": "stir",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 97.9,
+    "grade": "A",
+    "description": "Equal parts gin and sweet vermouth with a spoonful of maraschino, widely seen as the precursor to the martini.",
+    "descriptionZh": "琴酒與甜香艾酒等量，加一匙黑櫻桃利口酒，被視為馬丁尼的前身。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "倫敦乾琴酒",
+        "name": "London Dry Gin"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "甜紅香艾酒",
+        "name": "Sweet Red Vermouth"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 1,
+        "unit": "bsp"
+      },
+      {
+        "slug": "orange-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "檸檬皮",
+    "tags": [
+      "gin",
+      "stirred",
+      "spirit-forward",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "確切來源不明。Jerry Thomas 的《The Bar-Tender's Guide》1887 年版已收錄，當時使用老湯姆琴酒；O.H. Byron 1884 年的調酒書也有同名酒譜。",
+    "storySource": "https://en.wikipedia.org/wiki/Martinez_(cocktail)",
+    "origin": "19 世紀美國",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "spicy",
+        "bitter"
+      ],
+      "acid": 0.05,
+      "sweet": 0.45,
+      "bitter": 0.35,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/martinez/"
+    }
+  },
+  {
+    "id": "mary-pickford",
+    "slug": "mary-pickford",
+    "type": "classic",
+    "nameEn": "Mary Pickford",
+    "nameZh": "瑪麗畢克馥",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 87.0,
+    "grade": "B",
+    "description": "Equal parts white rum and pineapple juice with a little maraschino and grenadine.",
+    "descriptionZh": "白蘭姆與鳳梨汁等量，以少量黑櫻桃利口酒與紅石榴糖漿調味。",
+    "ingredients": [
+      {
+        "slug": "bacardi-rum",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "白蘭姆酒",
+        "name": "White Rum"
+      },
+      {
+        "slug": "pineapple-juice",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "grenadine",
+        "amount": 5,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "rum",
+      "tropical",
+      "prohibition"
+    ],
+    "iba": true,
+    "story": "以加拿大裔美國女星瑪麗・畢克馥（1892–1979）命名。常見的說法是 1920 年代在古巴國家飯店為來訪的她創作，但查考行程紀錄後並未發現這趟旅行。",
+    "storySource": "https://en.wikipedia.org/wiki/Mary_Pickford_(cocktail)",
+    "origin": "古巴，1920 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "tropical",
+        "caramel",
+        "citrus"
+      ],
+      "acid": 0.25,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/mary-pickford/"
+    }
+  },
+  {
+    "id": "mimosa",
+    "slug": "mimosa",
+    "type": "classic",
+    "nameEn": "Mimosa",
+    "nameZh": "含羞草",
+    "method": "build",
+    "glassType": "flute",
+    "difficulty": 1,
+    "description": "Equal parts orange juice and sparkling wine, also known as Buck's Fizz.",
+    "descriptionZh": "柳橙汁與氣泡酒等量，也稱為巴克費茲（Buck's Fizz）。",
+    "ingredients": [
+      {
+        "slug": "orange-juice",
+        "amount": 75,
+        "unit": "ml",
+        "nameZh": "現榨柳橙汁",
+        "name": "Freshly Squeezed Orange Juice"
+      },
+      {
+        "slug": "prosecco",
+        "amount": 75,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "柳橙汁倒入笛型杯，再緩緩倒入普賽克氣泡酒。",
+      "輕輕攪拌。"
+    ],
+    "garnish": "柳橙皮捲（可選）",
+    "tags": [
+      "sparkling",
+      "brunch",
+      "low-abv",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "名稱取自花朵鮮黃的銀荊（Acacia dealbata）。創作者並無定論；極為相近的巴克費茲約始於 1921 年。",
+    "storySource": "https://en.wikipedia.org/wiki/Mimosa_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "floral",
+        "tropical"
+      ],
+      "acid": 0.35,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.3,
+      "description": ""
+    },
+    "glassImage": "🥂",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/mimosa/"
+    }
+  },
+  {
+    "id": "missionarys-downfall",
+    "slug": "missionarys-downfall",
+    "type": "classic",
+    "nameEn": "Missionary's Downfall",
+    "nameZh": "傳教士的墮落",
+    "method": "blend",
+    "glassType": "goblet",
+    "difficulty": 3,
+    "description": "A blended tiki drink with plenty of fresh mint and pineapple.",
+    "descriptionZh": "以大量新鮮薄荷與鳳梨攪打的提基調酒。",
+    "ingredients": [
+      {
+        "slug": "bacardi-rum",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "白蘭姆酒",
+        "name": "White Rum"
+      },
+      {
+        "slug": "peach-liqueur",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "水蜜桃白蘭地",
+        "name": "Peach Brandy"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey-syrup",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-mint",
+        "amount": 10,
+        "unit": "leaves"
+      },
+      {
+        "slug": "fresh-pineapple",
+        "amount": 3,
+        "unit": "pieces"
+      }
+    ],
+    "steps": [
+      "所有材料與半杯碎冰一起以果汁機攪打；鳳梨塊用 3 至 4 塊。",
+      "倒入大型高腳杯。"
+    ],
+    "garnish": "薄荷枝與鳳梨片",
+    "tags": [
+      "rum",
+      "tiki",
+      "mint",
+      "tropical"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "tropical",
+        "caramel"
+      ],
+      "acid": 0.55,
+      "sweet": 0.55,
+      "bitter": 0.05,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🍷",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/missionarys-downfall/"
+    }
+  },
+  {
+    "id": "monkey-gland",
+    "slug": "monkey-gland",
+    "type": "classic",
+    "nameEn": "Monkey Gland",
+    "nameZh": "猴子腺",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 90.1,
+    "grade": "A",
+    "description": "Equal parts gin and orange juice, flavoured with absinthe and grenadine.",
+    "descriptionZh": "琴酒與柳橙汁等量，以苦艾酒與紅石榴糖漿調味。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "倫敦乾琴酒",
+        "name": "Dry Gin"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "absinthe",
+        "amount": 1,
+        "unit": "tbsp",
+        "nameZh": "苦艾酒",
+        "name": "Absinthe"
+      },
+      {
+        "slug": "grenadine",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "fruity",
+      "prohibition"
+    ],
+    "iba": true,
+    "story": "名稱取自外科醫師 Serge Voronoff 在 1920 年代施行的猴子腺體移植手術。",
+    "storySource": "https://en.wikipedia.org/wiki/Monkey_gland_(cocktail)",
+    "origin": "1920 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.25,
+      "sweet": 0.45,
+      "bitter": 0.2,
+      "punch": 0.6,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/monkey-gland/"
+    }
+  },
+  {
+    "id": "new-york-sour",
+    "slug": "new-york-sour",
+    "type": "classic",
+    "nameEn": "New York Sour",
+    "nameZh": "紐約酸酒",
+    "method": "shake",
+    "glassType": "rocks_glass",
+    "difficulty": 3,
+    "balanceScore": 95.5,
+    "grade": "A",
+    "description": "A whiskey sour with a float of dry red wine.",
+    "descriptionZh": "威士忌酸酒的表面再浮一層不甜紅酒。",
+    "ingredients": [
+      {
+        "slug": "rye-whiskey",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "裸麥威士忌或波本",
+        "name": "Rye Whiskey or Bourbon"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "egg-white",
+        "amount": 1,
+        "unit": "few_drops"
+      },
+      {
+        "slug": "malbec-mendoza",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "紅酒（希哈或馬爾貝克）",
+        "name": "Red Wine (Shiraz or Malbec)"
+      }
+    ],
+    "steps": [
+      "除紅酒外，所有材料與冰塊放入雪克杯，用力搖盪。",
+      "濾入裝滿冰塊的冰鎮古典杯。",
+      "讓紅酒浮在表面。"
+    ],
+    "garnish": "檸檬皮或柳橙皮與櫻桃",
+    "tags": [
+      "whiskey",
+      "sour",
+      "wine",
+      "layered"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "spicy",
+        "oak",
+        "caramel"
+      ],
+      "acid": 0.5,
+      "sweet": 0.45,
+      "bitter": 0.25,
+      "punch": 0.6,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/new-york-sour/"
+    }
+  },
+  {
+    "id": "old-cuban",
+    "slug": "old-cuban",
+    "type": "classic",
+    "nameEn": "Old Cuban",
+    "nameZh": "老古巴",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 3,
+    "balanceScore": 95.2,
+    "grade": "A",
+    "description": "Aged rum, lime and mint, lengthened with sparkling wine instead of soda.",
+    "descriptionZh": "陳年蘭姆、萊姆與薄荷，以氣泡酒取代蘇打水。",
+    "ingredients": [
+      {
+        "slug": "fresh-mint",
+        "amount": 6,
+        "unit": "leaves"
+      },
+      {
+        "slug": "havana-club-7",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "陳年蘭姆酒",
+        "name": "Aged Rum"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      },
+      {
+        "slug": "champagne-moet",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "不甜香檳或普賽克",
+        "name": "Brut Champagne or Prosecco"
+      }
+    ],
+    "steps": [
+      "除氣泡酒外，所有材料與冰塊搖盪；薄荷用 6 至 8 片。",
+      "濾入冰鎮過的雞尾酒杯。",
+      "以氣泡酒補滿。"
+    ],
+    "garnish": "薄荷枝",
+    "tags": [
+      "rum",
+      "sparkling",
+      "mint",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "2001 年由調酒師 Audrey Saunders 創作。",
+    "storySource": "https://en.wikipedia.org/wiki/Old_Cuban",
+    "origin": "2001 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "caramel",
+        "vanilla"
+      ],
+      "acid": 0.6,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/old-cuban/"
+    }
+  },
+  {
+    "id": "paradise",
+    "slug": "paradise",
+    "type": "classic",
+    "nameEn": "Paradise",
+    "nameZh": "天堂",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 96.9,
+    "grade": "A",
+    "description": "A short pre-dinner drink of gin, apricot brandy and orange juice.",
+    "descriptionZh": "琴酒、杏桃白蘭地與柳橙汁的餐前短飲。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "apricot-liqueur",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "杏桃白蘭地",
+        "name": "Apricot Brandy"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "fruity",
+      "aperitif"
+    ],
+    "iba": true,
+    "story": "已知最早的印刷酒譜出自 Harry MacElhone 1922 年的著作；較通行的版本則與 1930 年的 Harry Craddock 有關。",
+    "storySource": "https://en.wikipedia.org/wiki/Paradise_(cocktail)",
+    "origin": "1922 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "stone_fruit"
+      ],
+      "acid": 0.2,
+      "sweet": 0.45,
+      "bitter": 0.15,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/paradise/"
+    }
+  },
+  {
+    "id": "pisco-punch",
+    "slug": "pisco-punch",
+    "type": "classic",
+    "nameEn": "Pisco Punch",
+    "nameZh": "皮斯可潘趣",
+    "method": "shake",
+    "glassType": "goblet",
+    "difficulty": 3,
+    "balanceScore": 90.7,
+    "grade": "A",
+    "description": "A punch of pisco, pineapple and lemon, scented with clove and finished with white wine.",
+    "descriptionZh": "皮斯可、鳳梨與檸檬的潘趣，以丁香增香，最後倒入白酒。",
+    "ingredients": [
+      {
+        "slug": "aperture-pisco",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "皮斯可",
+        "name": "Pisco"
+      },
+      {
+        "slug": "pineapple-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "chardonnay-burgundy",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "不甜白酒",
+        "name": "Dry White Wine"
+      },
+      {
+        "slug": "clove",
+        "amount": 3,
+        "unit": "pieces"
+      }
+    ],
+    "steps": [
+      "將糖漿與丁香輕輕搗壓，加入白酒以外的其他材料。",
+      "用力搖盪後雙重過濾，倒入大型高腳杯。",
+      "倒入白酒，輕輕攪拌。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "pisco",
+      "punch",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "19 世紀末由 Duncan Nicol 在舊金山的 Bank Exchange Saloon 發揚光大。皮斯可自 1830 年代起即由秘魯船運至舊金山。",
+    "storySource": "https://en.wikipedia.org/wiki/Pisco_punch",
+    "origin": "美國舊金山，19 世紀末",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "stone_fruit",
+        "floral",
+        "citrus"
+      ],
+      "acid": 0.4,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍷",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/pisco-punch/"
+    }
+  },
+  {
+    "id": "planters-punch",
+    "slug": "planters-punch",
+    "type": "classic",
+    "nameEn": "Planter's Punch",
+    "nameZh": "農場主潘趣",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 93.8,
+    "grade": "A",
+    "description": "A punch of Jamaican rum, lime and sugar cane juice.",
+    "descriptionZh": "牙買加蘭姆、萊姆汁與甘蔗汁的潘趣。",
+    "ingredients": [
+      {
+        "slug": "aged-rum",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "牙買加蘭姆酒",
+        "name": "Jamaican Rum"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "sugarcane-juice",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入小型平底杯或傳統陶杯。",
+      "依口味以水、冰塊或新鮮果汁稀釋。"
+    ],
+    "garnish": "橙皮",
+    "tags": [
+      "rum",
+      "punch",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "源自牙買加。倫敦雜誌《Fun》於 1878 年 9 月號已刊出酒譜。",
+    "storySource": "https://en.wikipedia.org/wiki/Planter%27s_punch",
+    "origin": "牙買加",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "caramel",
+        "tropical",
+        "vanilla"
+      ],
+      "acid": 0.55,
+      "sweet": 0.4,
+      "bitter": 0.1,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/planters-punch/"
+    }
+  },
+  {
+    "id": "porto-flip",
+    "slug": "porto-flip",
+    "type": "classic",
+    "nameEn": "Porto Flip",
+    "nameZh": "波特蛋酒",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 88.3,
+    "grade": "B",
+    "description": "A rich after-dinner drink of port, brandy and egg yolk.",
+    "descriptionZh": "波特酒、白蘭地與蛋黃搖盪成的濃稠餐後酒。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "白蘭地",
+        "name": "Brandy"
+      },
+      {
+        "slug": "port-tawny-20",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "茶色波特酒",
+        "name": "Tawny Port"
+      },
+      {
+        "slug": "egg-yolk",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。",
+      "撒上現磨肉豆蔻。"
+    ],
+    "garnish": "現磨肉豆蔻",
+    "tags": [
+      "port",
+      "flip",
+      "after-dinner",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "最早由 Jerry Thomas 記錄於 1862 年的《The Bartender's Guide》，當時稱為「Coffee Cocktail」——指的是外觀像咖啡，材料中並沒有咖啡。",
+    "storySource": "https://en.wikipedia.org/wiki/Porto_flip",
+    "origin": "1862 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "caramel",
+        "oak",
+        "vanilla"
+      ],
+      "acid": 0.25,
+      "sweet": 0.4,
+      "bitter": 0.15,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/porto-flip/"
+    }
+  },
+  {
+    "id": "rabo-de-galo",
+    "slug": "rabo-de-galo",
+    "type": "classic",
+    "nameEn": "Rabo de Galo",
+    "nameZh": "公雞尾巴",
+    "method": "build",
+    "glassType": "rocks_glass",
+    "difficulty": 2,
+    "balanceScore": 96.0,
+    "grade": "A",
+    "description": "A Brazilian drink of cachaça, sweet vermouth and Cynar. The Portuguese name means \"rooster's tail\".",
+    "descriptionZh": "卡夏莎、甜香艾酒與朝鮮薊苦酒的巴西調酒；葡萄牙文名稱即「公雞的尾巴」。",
+    "ingredients": [
+      {
+        "slug": "leblon-cachaca",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "卡夏莎",
+        "name": "Cachaça"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "甜香艾酒",
+        "name": "Sweet Vermouth"
+      },
+      {
+        "slug": "cynar",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "drops",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "所有材料倒入古典杯，加入冰塊後短暫攪拌。"
+    ],
+    "garnish": "柳橙皮捲",
+    "tags": [
+      "cachaça",
+      "stirred",
+      "amaro",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "caramel",
+        "earthy"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.25,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/rabo-de-galo/"
+    }
+  },
+  {
+    "id": "ramos-fizz",
+    "slug": "ramos-fizz",
+    "type": "classic",
+    "nameEn": "Ramos Fizz",
+    "nameZh": "拉莫斯費茲",
+    "method": "shake",
+    "glassType": "highball",
+    "difficulty": 5,
+    "balanceScore": 88.7,
+    "grade": "B",
+    "description": "A gin fizz with cream, egg white and orange flower water, shaken at length for a dense foam.",
+    "descriptionZh": "加入鮮奶油、蛋白與橙花水的琴費茲，以長時間搖盪做出綿密泡沫。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "heavy-cream",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "鮮奶油",
+        "name": "Cream"
+      },
+      {
+        "slug": "egg-white",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "orange-flower-water",
+        "amount": 3,
+        "unit": "dashes"
+      },
+      {
+        "slug": "vanilla-extract",
+        "amount": 2,
+        "unit": "drops"
+      },
+      {
+        "slug": "soda-water",
+        "amount": 1,
+        "unit": "top"
+      }
+    ],
+    "steps": [
+      "除蘇打水外，所有材料與冰塊放入雪克杯，搖盪 2 分鐘。",
+      "雙重過濾後倒回雪克杯，不加冰再用力搖盪 1 分鐘。",
+      "濾入高球杯，以蘇打水補滿。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "fizz",
+      "cream",
+      "egg",
+      "advanced"
+    ],
+    "iba": true,
+    "story": "1888 年由 Henry Ramos 在紐奧良的 Meyer's Table d'Hôtel Internationale 創作。最初一杯要搖 12 分鐘，由 30 位調酒師輪流接手雪克杯。",
+    "storySource": "https://iba-world.com/iba-cocktail/ramos-fizz/",
+    "origin": "美國紐奧良，1888 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.4,
+      "sweet": 0.4,
+      "bitter": 0.05,
+      "punch": 0.35,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/ramos-fizz/"
+    }
+  },
+  {
+    "id": "remember-the-maine",
+    "slug": "remember-the-maine",
+    "type": "classic",
+    "nameEn": "Remember the Maine",
+    "nameZh": "毋忘緬因號",
+    "method": "stir",
+    "glassType": "coupe",
+    "difficulty": 3,
+    "balanceScore": 89.3,
+    "grade": "B",
+    "description": "A rye Manhattan with cherry brandy, served in an absinthe-rinsed glass.",
+    "descriptionZh": "裸麥曼哈頓加上櫻桃白蘭地，酒杯以苦艾酒潤洗。",
+    "ingredients": [
+      {
+        "slug": "rye-whiskey",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "裸麥威士忌",
+        "name": "Rye Whiskey"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 22.5,
+        "unit": "ml",
+        "nameZh": "甜香艾酒",
+        "name": "Sweet Vermouth"
+      },
+      {
+        "slug": "cherry-liqueur",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "櫻桃白蘭地",
+        "name": "Cherry Brandy"
+      },
+      {
+        "slug": "absinthe",
+        "amount": 7.5,
+        "unit": "ml",
+        "nameZh": "苦艾酒",
+        "name": "Absinthe"
+      }
+    ],
+    "steps": [
+      "苦艾酒倒入碟型杯，旋轉使其沾滿杯壁後倒掉，酒杯備用。",
+      "其他材料倒入調酒杯，冰塊加到四分之三滿，攪拌至冰涼。",
+      "濾入以苦艾酒潤過的酒杯。"
+    ],
+    "garnish": "檸檬皮",
+    "tags": [
+      "rye",
+      "stirred",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "story": "Charles H. Baker Jr. 在 1939 年的《The Gentleman's Companion》中記下這杯酒，稱是 1933 年在哈瓦那喝到的。名稱取自 1898 年緬因號軍艦在哈瓦那港爆炸後的口號，該事件促成了美西戰爭。",
+    "storySource": "https://en.wikipedia.org/wiki/Remember_the_Maine_(cocktail)",
+    "origin": "1939 年出版",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "spicy",
+        "caramel",
+        "oak"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.4,
+      "punch": 0.85,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/remember-the-maine/"
+    }
+  },
+  {
+    "id": "russian-spring-punch",
+    "slug": "russian-spring-punch",
+    "type": "classic",
+    "nameEn": "Russian Spring Punch",
+    "nameZh": "俄羅斯春天潘趣",
+    "method": "shake",
+    "glassType": "highball",
+    "difficulty": 2,
+    "balanceScore": 96.8,
+    "grade": "A",
+    "description": "Vodka, lemon and crème de cassis lengthened with sparkling wine.",
+    "descriptionZh": "伏特加、檸檬與黑醋栗利口酒，以氣泡酒補滿的長飲。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 25,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "slug": "creme-de-cassis",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "prosecco",
+        "amount": 1,
+        "unit": "top",
+        "nameZh": "氣泡酒",
+        "name": "Sparkling Wine"
+      }
+    ],
+    "steps": [
+      "除氣泡酒外，所有材料與冰塊搖盪。",
+      "濾入裝滿冰塊的冰鎮高平底杯，以氣泡酒補滿。"
+    ],
+    "garnish": "黑莓，可另加檸檬片",
+    "tags": [
+      "vodka",
+      "sparkling",
+      "fruity",
+      "modern-classic"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "floral",
+        "berry"
+      ],
+      "acid": 0.55,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/russian-spring-punch/"
+    }
+  },
+  {
+    "id": "sea-breeze",
+    "slug": "sea-breeze",
+    "type": "classic",
+    "nameEn": "Sea Breeze",
+    "nameZh": "海風",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "description": "A long drink of vodka, cranberry and grapefruit juice.",
+    "descriptionZh": "伏特加、蔓越莓汁與葡萄柚汁的長飲。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 40,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "cranberry-juice",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "slug": "grapefruit-juice",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "葡萄柚汁",
+        "name": "Grapefruit Juice"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入裝滿冰塊的高球杯。"
+    ],
+    "garnish": "橙皮與櫻桃",
+    "tags": [
+      "vodka",
+      "highball",
+      "fruity",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "誕生於 1920 年代末，但當時的配方用的是琴酒與紅石榴糖漿，與今日通行的版本不同。",
+    "storySource": "https://en.wikipedia.org/wiki/Sea_breeze_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "berry",
+        "citrus",
+        "bitter"
+      ],
+      "acid": 0.95,
+      "sweet": 0.4,
+      "bitter": 0.15,
+      "punch": 0.35,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/sea-breeze/"
+    }
+  },
+  {
+    "id": "sex-on-the-beach",
+    "slug": "sex-on-the-beach",
+    "type": "classic",
+    "nameEn": "Sex on the Beach",
+    "nameZh": "性感海灘",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 98.4,
+    "grade": "A",
+    "description": "Vodka and peach schnapps with equal parts orange and cranberry juice.",
+    "descriptionZh": "伏特加與水蜜桃利口酒，搭配等量的柳橙汁與蔓越莓汁。",
+    "ingredients": [
+      {
+        "slug": "vodka",
+        "amount": 40,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "peach-liqueur",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "水蜜桃利口酒",
+        "name": "Peach Schnapps"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "slug": "cranberry-juice",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料直接倒入裝滿冰塊的高球杯。"
+    ],
+    "garnish": "半片柳橙",
+    "tags": [
+      "vodka",
+      "highball",
+      "fruity",
+      "beginner"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "berry",
+        "tropical"
+      ],
+      "acid": 0.55,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.45,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/sex-on-the-beach/"
+    }
+  },
+  {
+    "id": "sherry-cobbler",
+    "slug": "sherry-cobbler",
+    "type": "classic",
+    "nameEn": "Sherry Cobbler",
+    "nameZh": "雪莉考伯勒",
+    "method": "shake",
+    "glassType": "julep_cup",
+    "difficulty": 2,
+    "balanceScore": 93.1,
+    "grade": "A",
+    "description": "Two dry sherries shaken with citrus and served over crushed ice.",
+    "descriptionZh": "兩種不甜雪莉酒與柑橘搖盪，倒在碎冰上飲用。",
+    "ingredients": [
+      {
+        "slug": "sherry-amontillado",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "sherry-palo-cortado",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "white-sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "nameZh": "細白糖",
+        "name": "Superfine Sugar"
+      },
+      {
+        "slug": "fresh-orange",
+        "amount": 0.5,
+        "unit": "slice",
+        "nameZh": "柳橙片",
+        "name": "Orange Wheel"
+      },
+      {
+        "slug": "fresh-lemon",
+        "amount": 0.5,
+        "unit": "slice",
+        "nameZh": "檸檬片",
+        "name": "Lemon Wheel"
+      }
+    ],
+    "steps": [
+      "雪莉酒、糖與柳橙、檸檬片各兩小塊連同冰塊放入雪克杯，快速搖盪。",
+      "濾入裝滿碎冰的朱利普杯，附上吸管。"
+    ],
+    "garnish": "新鮮莓果與柳橙、檸檬片",
+    "tags": [
+      "sherry",
+      "cobbler",
+      "low-abv",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "相信出現於 19 世紀初的美國，1830 年代起成為當時最受歡迎的調酒之一；約在同時期發明的吸管，讓碎冰飲料更容易飲用。狄更斯在小說《馬丁・翟述偉》中也寫到這杯酒。",
+    "storySource": "https://en.wikipedia.org/wiki/Sherry_cobbler",
+    "origin": "美國，19 世紀初",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "nutty",
+        "oak",
+        "umami"
+      ],
+      "acid": 0.35,
+      "sweet": 0.4,
+      "bitter": 0.2,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/sherry-cobbler/"
+    }
+  },
+  {
+    "id": "singapore-sling",
+    "slug": "singapore-sling",
+    "type": "classic",
+    "nameEn": "Singapore Sling",
+    "nameZh": "新加坡司令",
+    "method": "shake",
+    "glassType": "hurricane",
+    "difficulty": 4,
+    "balanceScore": 95.9,
+    "grade": "A",
+    "description": "A long drink of gin, cherry liqueur and plenty of pineapple juice.",
+    "descriptionZh": "琴酒、櫻桃利口酒與大量鳳梨汁的長飲。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "cherry-liqueur",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "triple-sec",
+        "amount": 7.5,
+        "unit": "ml",
+        "nameZh": "君度橙酒",
+        "name": "Cointreau"
+      },
+      {
+        "slug": "benedictine",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "pineapple-juice",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "grenadine",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 1,
+        "unit": "dash"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入颶風杯。"
+    ],
+    "garnish": "鳳梨與酒漬櫻桃",
+    "tags": [
+      "gin",
+      "tropical",
+      "sling"
+    ],
+    "iba": true,
+    "story": "一般認為由 Raffles 飯店 Long Bar 的調酒師 Ngiam Tong Boon 於 1915 年左右創作，但確切年份與原始酒譜都有爭議：飯店在 1930 年代停售後，原配方已經失傳。",
+    "storySource": "https://en.wikipedia.org/wiki/Singapore_sling",
+    "origin": "新加坡 Raffles 飯店",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "tropical",
+        "citrus",
+        "stone_fruit"
+      ],
+      "acid": 0.4,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.4,
+      "description": ""
+    },
+    "glassImage": "🍹",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/singapore-sling/"
+    }
+  },
+  {
+    "id": "south-side",
+    "slug": "south-side",
+    "type": "classic",
+    "nameEn": "South Side",
+    "nameZh": "南方",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 95.4,
+    "grade": "A",
+    "description": "A gin sour with mint. Topped with soda it becomes a Southside Fizz.",
+    "descriptionZh": "加入薄荷的琴酒酸酒；加蘇打水則稱為南方費茲。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "倫敦乾琴酒",
+        "name": "London Dry Gin"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "simple-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-mint",
+        "amount": 5,
+        "unit": "leaves"
+      },
+      {
+        "slug": "egg-white",
+        "amount": 1,
+        "unit": "few_drops",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯充分搖盪，薄荷用 5 至 6 片；若加蛋白則需更用力。",
+      "雙重過濾，倒入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "薄荷枝",
+    "tags": [
+      "gin",
+      "sour",
+      "mint"
+    ],
+    "iba": true,
+    "story": "名稱來源沒有定論，可能取自芝加哥的南區，也可能是長島的 Southside Sportsmen's Club。",
+    "storySource": "https://en.wikipedia.org/wiki/South_Side_(cocktail)",
+    "origin": "美國",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.6,
+      "sweet": 0.4,
+      "bitter": 0.15,
+      "punch": 0.65,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/south-side/"
+    }
+  },
+  {
+    "id": "spicy-fifty",
+    "slug": "spicy-fifty",
+    "type": "classic",
+    "nameEn": "Spicy Fifty",
+    "nameZh": "辛辣五十",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 3,
+    "balanceScore": 93.8,
+    "grade": "A",
+    "description": "Vanilla vodka, elderflower and honey, with chili heat on the finish.",
+    "descriptionZh": "香草伏特加、接骨木花與蜂蜜的甜香，尾韻帶辣椒的辣度。",
+    "ingredients": [
+      {
+        "slug": "vanilla-vodka",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "slug": "elderflower-cordial",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey-syrup",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "slug": "red-chili",
+        "amount": 2,
+        "unit": "slices"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "雙重過濾，倒入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "紅辣椒",
+    "tags": [
+      "vodka",
+      "spicy",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "Salvatore Calabrese 為倫敦酒吧 FIFTY 的首份酒單創作，該店於 2005 年 2 月開幕，名稱也由此而來。",
+    "storySource": "https://en.wikipedia.org/wiki/Spicy_Fifty",
+    "origin": "英國倫敦，2005 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "citrus",
+        "floral"
+      ],
+      "acid": 0.6,
+      "sweet": 0.45,
+      "bitter": 0.05,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/spicy-fifty/"
+    }
+  },
+  {
+    "id": "stinger",
+    "slug": "stinger",
+    "type": "classic",
+    "nameEn": "Stinger",
+    "nameZh": "毒刺",
+    "method": "stir",
+    "glassType": "martini",
+    "difficulty": 1,
+    "balanceScore": 95.3,
+    "grade": "A",
+    "description": "A two-ingredient after-dinner drink of cognac and white crème de menthe.",
+    "descriptionZh": "干邑與白薄荷利口酒兩種材料的餐後酒。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "干邑白蘭地",
+        "name": "Cognac"
+      },
+      {
+        "slug": "creme-de-menthe",
+        "amount": 20,
+        "unit": "ml",
+        "nameZh": "白薄荷利口酒",
+        "name": "White Crème de Menthe"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的馬丁尼杯。"
+    ],
+    "garnish": "可選：薄荷葉",
+    "tags": [
+      "cognac",
+      "mint",
+      "after-dinner",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "約始於 1890 年，可能改編自 William Schmidt 1892 年著作中的 The Judge。在紐約迅速走紅，被視為上流社會的飲品，並持續流行到 1970 年代。",
+    "storySource": "https://en.wikipedia.org/wiki/Stinger_(cocktail)",
+    "origin": "美國，約 1890 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "stone_fruit",
+        "oak"
+      ],
+      "acid": 0.05,
+      "sweet": 0.45,
+      "bitter": 0.2,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/stinger/"
+    }
+  },
+  {
+    "id": "suffering-bastard",
+    "slug": "suffering-bastard",
+    "type": "classic",
+    "nameEn": "Suffering Bastard",
+    "nameZh": "受難的混蛋",
+    "method": "shake",
+    "glassType": "collins",
+    "difficulty": 2,
+    "balanceScore": 90.2,
+    "grade": "A",
+    "description": "Equal parts brandy and gin with lime and ginger beer.",
+    "descriptionZh": "白蘭地與琴酒各半，加萊姆與薑汁啤酒的長飲。",
+    "ingredients": [
+      {
+        "slug": "cognac",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "干邑或白蘭地",
+        "name": "Cognac or Brandy"
+      },
+      {
+        "slug": "tanqueray-gin",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      },
+      {
+        "slug": "ginger-beer",
+        "amount": 1,
+        "unit": "top"
+      }
+    ],
+    "steps": [
+      "除薑汁啤酒外，所有材料與冰塊搖盪。",
+      "不濾冰，直接倒入柯林斯杯或原版馬克杯，以薑汁啤酒補滿。"
+    ],
+    "garnish": "薄荷枝，可另加柳橙片",
+    "tags": [
+      "gin",
+      "brandy",
+      "ginger",
+      "highball"
+    ],
+    "iba": true,
+    "story": "調酒師 Joe Scialom 於二戰期間在開羅的 Shepheard's 飯店創作。據說是為抱怨當地酒質低劣、飽受宿醉之苦的盟軍士兵而調。",
+    "storySource": "https://en.wikipedia.org/wiki/Suffering_bastard",
+    "origin": "埃及開羅，1942 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "spicy",
+        "herbal",
+        "citrus"
+      ],
+      "acid": 0.45,
+      "sweet": 0.4,
+      "bitter": 0.2,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/suffering-bastard/"
+    }
+  },
+  {
+    "id": "tequila-sunrise",
+    "slug": "tequila-sunrise",
+    "type": "classic",
+    "nameEn": "Tequila Sunrise",
+    "nameZh": "龍舌蘭日出",
+    "method": "build",
+    "glassType": "highball",
+    "difficulty": 1,
+    "balanceScore": 95.0,
+    "grade": "A",
+    "description": "Tequila and orange juice, with grenadine sinking to form a gradient.",
+    "descriptionZh": "龍舌蘭酒與柳橙汁，紅石榴糖漿沉底形成漸層。",
+    "ingredients": [
+      {
+        "slug": "el-jimador-blanco-tequila",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "龍舌蘭酒",
+        "name": "Tequila"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 90,
+        "unit": "ml"
+      },
+      {
+        "slug": "grenadine",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "龍舌蘭酒與柳橙汁直接倒入裝滿冰塊的高球杯。",
+      "加入紅石榴糖漿做出日出般的漸層，不要攪拌。"
+    ],
+    "garnish": "半片柳橙或橙皮",
+    "tags": [
+      "tequila",
+      "highball",
+      "fruity",
+      "beginner"
+    ],
+    "iba": true,
+    "story": "今日的版本由 Bobby Lozoff 與 Billy Rice 於 1970 年代初在加州索薩利托的 The Trident 創作。1972 年滾石樂團巡演前的派對上，米克・傑格喝到後十分喜愛，一行人在全美各地點這杯酒。",
+    "storySource": "https://en.wikipedia.org/wiki/Tequila_sunrise",
+    "origin": "美國加州索薩利托，1970 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "tropical",
+        "earthy"
+      ],
+      "acid": 0.25,
+      "sweet": 0.45,
+      "bitter": 0.1,
+      "punch": 0.4,
+      "description": ""
+    },
+    "glassImage": "🥤",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/"
+    }
+  },
+  {
+    "id": "three-dots-and-a-dash",
+    "slug": "three-dots-and-a-dash",
+    "type": "classic",
+    "nameEn": "Three Dots and a Dash",
+    "nameZh": "三點一劃",
+    "method": "blend",
+    "glassType": "goblet",
+    "difficulty": 4,
+    "balanceScore": 95.5,
+    "grade": "A",
+    "description": "The garnish spells out the name: three cherries for the dots, a stick of pineapple for the dash.",
+    "descriptionZh": "裝飾本身就是謎底：三顆櫻桃是三個點，長條鳳梨是一劃。",
+    "ingredients": [
+      {
+        "slug": "agricole-rhum",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "馬丁尼克農業蘭姆酒",
+        "name": "Martinique Rhum Agricole"
+      },
+      {
+        "slug": "aged-rum",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "陳年調和蘭姆酒",
+        "name": "Blended Aged Rum"
+      },
+      {
+        "slug": "falernum",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "allspice-dram",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "orange-juice",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與 12 盎司碎冰放入果汁機，短暫攪打。",
+      "倒入高腳杯，再以碎冰補滿。"
+    ],
+    "garnish": "三顆櫻桃與一塊長方形鳳梨",
+    "tags": [
+      "rum",
+      "tiki",
+      "tropical"
+    ],
+    "iba": true,
+    "story": "「三點一劃」是摩斯密碼的 V，代表勝利（Victory）。這道失傳的提基調酒後來由 Jeff Berry 重新找回。",
+    "storySource": "https://en.wikipedia.org/wiki/Three_Dots_and_a_Dash",
+    "origin": "二戰時期",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "citrus",
+        "tropical"
+      ],
+      "acid": 0.45,
+      "sweet": 0.45,
+      "bitter": 0.1,
+      "punch": 0.6,
+      "description": ""
+    },
+    "glassImage": "🍷",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"
+    }
+  },
+  {
+    "id": "tipperary",
+    "slug": "tipperary",
+    "type": "classic",
+    "nameEn": "Tipperary",
+    "nameZh": "蒂珀雷里",
+    "method": "stir",
+    "glassType": "martini",
+    "difficulty": 2,
+    "balanceScore": 96.0,
+    "grade": "A",
+    "description": "Irish whiskey and sweet vermouth with green Chartreuse for a herbal layer.",
+    "descriptionZh": "愛爾蘭威士忌與甜香艾酒，以綠夏翠絲增添草本層次。",
+    "ingredients": [
+      {
+        "slug": "irish-whiskey",
+        "amount": 50,
+        "unit": "ml",
+        "nameZh": "愛爾蘭威士忌",
+        "name": "Irish Whiskey"
+      },
+      {
+        "slug": "sweet-vermouth",
+        "amount": 25,
+        "unit": "ml",
+        "nameZh": "甜紅香艾酒",
+        "name": "Sweet Red Vermouth"
+      },
+      {
+        "slug": "chartreuse-green",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "angostura-bitters",
+        "amount": 2,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的馬丁尼杯。"
+    ],
+    "garnish": "柳橙片",
+    "tags": [
+      "whiskey",
+      "stirred",
+      "herbal",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "flavorProfile": {
+      "primaryFlavors": [
+        "vanilla",
+        "caramel",
+        "spicy"
+      ],
+      "acid": 0.05,
+      "sweet": 0.4,
+      "bitter": 0.35,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/tipperary/"
+    }
+  },
+  {
+    "id": "tommys-margarita",
+    "slug": "tommys-margarita",
+    "type": "classic",
+    "nameEn": "Tommy's Margarita",
+    "nameZh": "湯米瑪格麗特",
+    "method": "shake",
+    "glassType": "rocks_glass",
+    "difficulty": 1,
+    "balanceScore": 91.7,
+    "grade": "A",
+    "description": "A Margarita with agave nectar in place of orange liqueur, which brings out the tequila.",
+    "descriptionZh": "以龍舌蘭糖漿取代橙酒的瑪格麗特，突顯龍舌蘭本身的風味。",
+    "ingredients": [
+      {
+        "slug": "el-jimador-blanco-tequila",
+        "amount": 60,
+        "unit": "ml",
+        "nameZh": "100% 龍舌蘭酒",
+        "name": "Tequila 100% Agave"
+      },
+      {
+        "slug": "fresh-lime-juice",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "agave-syrup",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "龍舌蘭糖漿",
+        "name": "Agave Nectar"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入裝滿冰塊的冰鎮古典杯。"
+    ],
+    "garnish": "萊姆片",
+    "tags": [
+      "tequila",
+      "sour",
+      "beginner",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "1990 年由 Julio Bermejo 在舊金山的 Tommy's Mexican Restaurant 創作。2008 年成為第一款以特定店家命名而列入 IBA 名單的調酒。",
+    "storySource": "https://en.wikipedia.org/wiki/Tommy%27s_margarita",
+    "origin": "美國舊金山，1990 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "earthy",
+        "spicy"
+      ],
+      "acid": 0.75,
+      "sweet": 0.5,
+      "bitter": 0.1,
+      "punch": 0.55,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/tommys-margarita/"
+    }
+  },
+  {
+    "id": "trinidad-sour",
+    "slug": "trinidad-sour",
+    "type": "classic",
+    "nameEn": "Trinidad Sour",
+    "nameZh": "千里達酸酒",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "balanceScore": 94.7,
+    "grade": "A",
+    "description": "Unusually, Angostura bitters is the largest ingredient here rather than a few dashes.",
+    "descriptionZh": "罕見地以安格斯圖拉苦精作為用量最大的主角，而不是只滴幾抖振。",
+    "ingredients": [
+      {
+        "slug": "angostura-bitters",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "slug": "orgeat",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "rye-whiskey",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "裸麥威士忌",
+        "name": "Rye Whiskey"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "bitters",
+      "sour",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "Giuseppe Gonzalez 於 2009 年的比賽中發表，當時連前十名都沒進，後來卻逐漸受到喜愛，成為現代經典。",
+    "storySource": "https://en.wikipedia.org/wiki/Trinidad_sour",
+    "origin": "2009 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "bitter",
+        "spicy",
+        "nutty"
+      ],
+      "acid": 0.45,
+      "sweet": 0.45,
+      "bitter": 0.8,
+      "punch": 0.6,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/trinidad-sour/"
+    }
+  },
+  {
+    "id": "tuxedo",
+    "slug": "tuxedo",
+    "type": "classic",
+    "nameEn": "Tuxedo",
+    "nameZh": "燕尾服",
+    "method": "stir",
+    "glassType": "martini",
+    "difficulty": 3,
+    "balanceScore": 90.6,
+    "grade": "A",
+    "description": "Equal parts Old Tom gin and dry vermouth, accented with maraschino and absinthe.",
+    "descriptionZh": "老湯姆琴酒與不甜香艾酒等量，以少量黑櫻桃利口酒與苦艾酒點綴。",
+    "ingredients": [
+      {
+        "slug": "old-tom-gin",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "slug": "dry-vermouth",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "不甜香艾酒",
+        "name": "Dry Vermouth"
+      },
+      {
+        "slug": "maraschino",
+        "amount": 0.5,
+        "unit": "bsp"
+      },
+      {
+        "slug": "absinthe",
+        "amount": 0.25,
+        "unit": "bsp",
+        "nameZh": "苦艾酒",
+        "name": "Absinthe"
+      },
+      {
+        "slug": "orange-bitters",
+        "amount": 3,
+        "unit": "dashes"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入調酒杯，充分攪拌。",
+      "濾入冰鎮過的馬丁尼杯。"
+    ],
+    "garnish": "櫻桃與檸檬皮",
+    "tags": [
+      "gin",
+      "stirred",
+      "spirit-forward",
+      "19th-century"
+    ],
+    "iba": true,
+    "story": "以紐約州 Orange County 的 Tuxedo Club 命名，1880 年代在該處首次調製。同名的禮服約在同一時期源自同一個俱樂部。",
+    "storySource": "https://en.wikipedia.org/wiki/Tuxedo_(cocktail)",
+    "origin": "美國紐約州，1880 年代",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "citrus"
+      ],
+      "acid": 0.2,
+      "sweet": 0.4,
+      "bitter": 0.3,
+      "punch": 0.7,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/tuxedo/"
+    }
+  },
+  {
+    "id": "ve-n-to",
+    "slug": "ve-n-to",
+    "type": "classic",
+    "nameEn": "Ve.n.to",
+    "nameZh": "風鐸",
+    "method": "shake",
+    "glassType": "rocks_glass",
+    "difficulty": 3,
+    "balanceScore": 90.1,
+    "grade": "A",
+    "description": "The only grappa-based cocktail on the IBA list, with honey and chamomile.",
+    "descriptionZh": "IBA 名單中唯一以格拉帕為基酒的調酒，搭配蜂蜜與洋甘菊。",
+    "ingredients": [
+      {
+        "slug": "grappa",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "未陳年格拉帕",
+        "name": "White Smooth Grappa"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "slug": "honey-syrup",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "chamomile-cordial",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "slug": "egg-white",
+        "amount": 1,
+        "unit": "few_drops",
+        "isOptional": true
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，用力搖盪。蜂蜜糖漿的水可改用洋甘菊茶。",
+      "濾入裝滿冰塊的冰鎮小平底杯。"
+    ],
+    "garnish": "檸檬皮與白葡萄",
+    "tags": [
+      "grappa",
+      "sour",
+      "honey",
+      "modern-classic"
+    ],
+    "iba": true,
+    "story": "由義大利調酒師 Samuele Ambrosi 與 Leonardo Veronesi 創作，2020 年列入 IBA 名單。名稱取自兩個格拉帕產區 Veneto 與 Trentino 的字首。",
+    "storySource": "https://en.wikipedia.org/wiki/Ve.n.to",
+    "origin": "義大利",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "floral",
+        "herbal",
+        "citrus"
+      ],
+      "acid": 0.55,
+      "sweet": 0.5,
+      "bitter": 0.1,
+      "punch": 0.5,
+      "description": ""
+    },
+    "glassImage": "🥃",
+    "ibaCategory": "new_era",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/ve-n-to/"
+    }
+  },
+  {
+    "id": "vesper",
+    "slug": "vesper",
+    "type": "classic",
+    "nameEn": "Vesper",
+    "nameZh": "薇絲朋",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 2,
+    "description": "A martini variation with gin, vodka and Lillet Blanc.",
+    "descriptionZh": "琴酒、伏特加與力麗白開胃酒的馬丁尼變化。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 45,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "vodka",
+        "amount": 15,
+        "unit": "ml",
+        "nameZh": "伏特加",
+        "name": "Vodka"
+      },
+      {
+        "slug": "lillet-blanc",
+        "amount": 7.5,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "檸檬皮",
+    "tags": [
+      "gin",
+      "vodka",
+      "spirit-forward"
+    ],
+    "iba": true,
+    "story": "出自伊恩・佛萊明 1953 年的小說《皇家夜總會》，由詹姆士・龐德自創，並以薇絲朋・琳德（Vesper Lynd）命名。原配方使用的 Kina Lillet 已經停產，現今多以力麗白或可奇美式開胃酒代替。",
+    "storySource": "https://en.wikipedia.org/wiki/Vesper_(cocktail)",
+    "origin": "1953 年",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "herbal",
+        "floral",
+        "spicy"
+      ],
+      "acid": 0.2,
+      "sweet": 0.35,
+      "bitter": 0.2,
+      "punch": 0.85,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "contemporary",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/vesper/"
+    }
+  },
+  {
+    "id": "white-lady",
+    "slug": "white-lady",
+    "type": "classic",
+    "nameEn": "White Lady",
+    "nameZh": "白色佳人",
+    "method": "shake",
+    "glassType": "coupe",
+    "difficulty": 1,
+    "balanceScore": 81.4,
+    "grade": "B",
+    "description": "A Sidecar made with gin in place of brandy.",
+    "descriptionZh": "以琴酒取代白蘭地的側車。",
+    "ingredients": [
+      {
+        "slug": "tanqueray-gin",
+        "amount": 40,
+        "unit": "ml",
+        "nameZh": "琴酒",
+        "name": "Gin"
+      },
+      {
+        "slug": "triple-sec",
+        "amount": 30,
+        "unit": "ml",
+        "nameZh": "橙皮利口酒",
+        "name": "Triple Sec"
+      },
+      {
+        "slug": "fresh-lemon-juice",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "所有材料與冰塊放入雪克杯，充分搖盪。",
+      "濾入冰鎮過的雞尾酒杯。"
+    ],
+    "garnish": "無裝飾",
+    "tags": [
+      "gin",
+      "sour"
+    ],
+    "iba": true,
+    "story": "Harry MacElhone 於 1919 年在倫敦的 Ciro's Club 創作最初的版本，用的是薄荷利口酒；1929 年在巴黎改用琴酒。倫敦 Savoy 飯店則主張出自該店的 Harry Craddock。",
+    "storySource": "https://en.wikipedia.org/wiki/White_Lady_(cocktail)",
+    "flavorProfile": {
+      "primaryFlavors": [
+        "citrus",
+        "herbal",
+        "floral"
+      ],
+      "acid": 0.5,
+      "sweet": 0.45,
+      "bitter": 0.2,
+      "punch": 0.75,
+      "description": ""
+    },
+    "glassImage": "🍸",
+    "ibaCategory": "unforgettables",
+    "source": {
+      "name": "IBA 官方酒譜",
+      "url": "https://iba-world.com/iba-cocktail/white-lady/"
+    }
   }
 ]

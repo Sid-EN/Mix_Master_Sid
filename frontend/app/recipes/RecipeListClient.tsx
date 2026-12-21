@@ -3,11 +3,12 @@
 import { useState, useMemo } from 'react'
 import Link from 'next/link'
 import { useFavorites } from '../../components/FavoritesContext'
+import { detectBaseSpirit } from '@/lib/baseSpirit'
+import { IBA_CATEGORY_ZH } from '@/lib/iba'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
 
 /* ── Constants ─────────────────────────────────────────────── */
 
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃', roll: '🏺' }
-const METHOD_ZH: Record<string, string>   = { shake: '搖盪法', stir: '攪拌法', build: '直調法', roll: '擲壺法' }
 const GRADE_CLR: Record<string, string>    = { A: '#2ECC71', B: '#F1C40F', C: '#E67E22', D: '#E74C3C' }
 
 const METHOD_OPTIONS = [
@@ -15,7 +16,13 @@ const METHOD_OPTIONS = [
   { key: 'shake', labelZh: '搖盪',   labelEn: 'Shake' },
   { key: 'stir',  labelZh: '攪拌',   labelEn: 'Stir' },
   { key: 'build', labelZh: '直調',   labelEn: 'Build' },
-  { key: 'roll',  labelZh: '擲壺',   labelEn: 'Roll' },
+  { key: 'blend', labelZh: '攪打',   labelEn: 'Blend' },
+]
+
+const IBA_OPTIONS = [
+  { key: 'all', label: '全部 All' },
+  ...Object.entries(IBA_CATEGORY_ZH).map(([key, label]) => ({ key, label })),
+  { key: 'none', label: '非 IBA 酒譜' },
 ]
 
 type RangeKey = 'all' | 'low' | 'mid' | 'high'
@@ -49,20 +56,6 @@ const SORT_OPTIONS = [
   { key: 'punch-desc',      label: '酒精感 高→低' },
   { key: 'sweet-asc',       label: '甜度 低→高' },
 ]
-
-const SPIRIT_KEYWORDS = ['gin', 'vodka', 'rum', 'tequila', 'whiskey', 'whisky', 'bourbon', 'rye', 'scotch', 'mezcal', 'brandy', 'cognac'] as const
-
-function detectBaseSpirit(ingredients: { slug?: string }[]): string {
-  if (!ingredients || ingredients.length === 0) return 'other'
-  const firstSlug = (ingredients[0].slug || '').toLowerCase()
-  if (firstSlug.includes('gin')) return 'gin'
-  if (firstSlug.includes('vodka')) return 'vodka'
-  if (firstSlug.includes('rum') || firstSlug.includes('rhum')) return 'rum'
-  if (firstSlug.includes('tequila') || firstSlug.includes('mezcal')) return 'tequila'
-  if (firstSlug.includes('whiskey') || firstSlug.includes('whisky') || firstSlug.includes('bourbon') || firstSlug.includes('rye') || firstSlug.includes('scotch')) return 'whiskey'
-  if (firstSlug.includes('brandy') || firstSlug.includes('cognac')) return 'brandy'
-  return 'other'
-}
 
 const SPIRIT_LABELS: Record<string, string> = {
   gin: 'Gin 琴酒',
@@ -136,6 +129,7 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
   const [acid, setAcid] = useState<RangeKey>('all')
   const [selectedTags, setSelectedTags] = useState<Set<string>>(new Set())
   const [baseSpirit, setBaseSpirit] = useState('all')
+  const [iba, setIba] = useState('all')
 
   // Sort state
   const [sortKey, setSortKey] = useState('name-az')
@@ -167,8 +161,9 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
     if (acid !== 'all') count++
     if (selectedTags.size > 0) count++
     if (baseSpirit !== 'all') count++
+    if (iba !== 'all') count++
     return count
-  }, [method, diffMin, diffMax, punch, sweet, acid, selectedTags, baseSpirit])
+  }, [method, diffMin, diffMax, punch, sweet, acid, selectedTags, baseSpirit, iba])
 
   // Reset all filters
   const resetFilters = () => {
@@ -180,6 +175,7 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
     setAcid('all')
     setSelectedTags(new Set())
     setBaseSpirit('all')
+    setIba('all')
   }
 
   const toggleTag = (tag: string) => {
@@ -238,6 +234,9 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
         if (detectBaseSpirit(r.ingredients || []) !== baseSpirit) return false
       }
 
+      // IBA 分類
+      if (iba !== 'all' && (r.ibaCategory ?? 'none') !== iba) return false
+
       return true
     })
 
@@ -259,7 +258,7 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
     })
 
     return list
-  }, [recipes, search, method, diffMin, diffMax, punch, sweet, acid, selectedTags, baseSpirit, sortKey])
+  }, [recipes, search, method, diffMin, diffMax, punch, sweet, acid, selectedTags, baseSpirit, iba, sortKey])
 
   return (
     <>
@@ -335,6 +334,15 @@ export default function RecipeListClient({ recipes }: RecipeListClientProps) {
               <Chip key={opt.key} active={method === opt.key} onClick={() => setMethod(opt.key)}>
                 {opt.key !== 'all' && <span className="mr-1">{METHOD_ICON[opt.key]}</span>}
                 {opt.labelZh} {opt.labelEn}
+              </Chip>
+            ))}
+          </FilterSection>
+
+          {/* IBA */}
+          <FilterSection label="IBA 分類 IBA Category">
+            {IBA_OPTIONS.map(opt => (
+              <Chip key={opt.key} active={iba === opt.key} onClick={() => setIba(opt.key)}>
+                {opt.label}
               </Chip>
             ))}
           </FilterSection>

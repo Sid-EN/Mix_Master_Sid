@@ -5,6 +5,8 @@ import { IS_STATIC } from '@/lib/staticMode'
 import Link from 'next/link'
 import { clientUrl } from '@/lib/api'
 import { loadIngredients } from '@/lib/ingredientData'
+import { glassLabel } from '@/lib/glass'
+import { formatAmount } from '@/lib/units'
 import { useState, useRef, useEffect } from 'react'
 import {
   RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis,
@@ -327,7 +329,7 @@ function EnginePageInner() {
             <div className="flex flex-wrap gap-3">
               {[
                 { label: '手法', value: result.recipe.method?.toUpperCase(), color: 'neon-cyan' },
-                { label: '杯型', value: result.recipe.glassType },
+                { label: '杯型', value: glassLabel(result.recipe.glassType) },
                 { label: '裝飾', value: result.recipe.garnish },
               ]
                 .filter(t => t.value)
@@ -362,7 +364,7 @@ function EnginePageInner() {
                     {ing.ingredient_name_zh || ing.ingredient_name}
                   </span>
                   <span className="font-mono text-neon-amber text-sm tracking-wide">
-                    {ing.amount} {ing.unit}
+                    {formatAmount(ing.amount, ing.unit)}
                   </span>
                 </div>
               ))}

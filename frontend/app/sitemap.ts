@@ -5,7 +5,7 @@ import { getClassicRecipes, getPrepRecipes } from '@/lib/staticData'
 /**
  * sitemap.xml
  *
- * 於建置期把 51 道配方與 18 種備料的網址全部列出，
+ * 於建置期把所有配方與備料的網址全部列出，
  * 搜尋引擎才找得到這些頁面——它們只從配方庫的清單連過去，
  * 少了 sitemap 會被視為深層頁面而收錄得很慢。
  */

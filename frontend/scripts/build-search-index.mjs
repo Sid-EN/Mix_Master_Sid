@@ -36,7 +36,7 @@ const cocktails = read('classic_recipes.json').map(r => ({
   origin: r.origin ?? '',
   ingredients: (r.ingredients ?? []).flatMap(ing => {
     const info = byId.get(ing.slug)
-    return [ing.slug, info?.name, info?.nameZh].filter(Boolean)
+    return [...new Set([ing.slug, ing.name, ing.nameZh, info?.name, info?.nameZh].filter(Boolean))]
   }),
 }))
 
@@ -111,6 +111,9 @@ const detailRecipes = read('classic_recipes.json').map(r => ({
     slug: ing.slug,
     amount: ing.amount,
     unit: ing.unit ?? 'oz',
+    // 只在有值時輸出，避免每項材料都多帶兩個空欄位
+    ...(ing.nameZh && { nameZh: ing.nameZh }),
+    ...(ing.isOptional && { isOptional: true }),
   })),
 }))
 

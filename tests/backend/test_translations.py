@@ -27,8 +27,10 @@ class TestCoverage:
         assert orphans == [], f"找不到對應配方的翻譯：{orphans}"
 
     def test_every_translatable_field_is_present(self, entries):
+        """原文有的欄位譯文都要有；沒有可靠來源而留空的欄位（典故、小技巧）不需要譯文。"""
+        by_id = {r["id"]: r for r in cocktails()}
         incomplete = {
-            key: [f for f in TRANSLATABLE_FIELDS if not entry.get("en", {}).get(f)]
+            key: [f for f in TRANSLATABLE_FIELDS if by_id.get(key, {}).get(f) and not entry.get("en", {}).get(f)]
             for key, entry in entries.items()
         }
         incomplete = {k: v for k, v in incomplete.items() if v}
@@ -52,7 +54,7 @@ class TestCoverage:
         offenders = []
         for key, entry in entries.items():
             for field in TRANSLATABLE_FIELDS:
-                value = entry["en"][field]
+                value = entry["en"].get(field, "")
                 texts = value if isinstance(value, list) else [value]
                 if any(has_cjk(t) for t in texts):
                     offenders.append(f"{key}.{field}")

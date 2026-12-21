@@ -3,10 +3,10 @@
 import { fetchRecipes } from '@/lib/recipeCache'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
+import { glassLabel } from '@/lib/glass'
 
 /* ── Lookup maps (consistent with project conventions) ───── */
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃', roll: '🌀', throw: '✨' }
-const METHOD_ZH: Record<string, string>   = { shake: '搖盪法', stir: '攪拌法', build: '直調法', roll: '滾動法', throw: '拋接法' }
 const GRADE_CLR: Record<string, string>   = { A: '#2ECC71', B: '#F39C12', C: '#E67E22', D: '#E74C3C' }
 
 const FLAVOR_COLORS: Record<string, string> = {
@@ -178,7 +178,7 @@ export default function CocktailOfTheDay() {
           <Stars count={difficulty} />
           {glass && (
             <span className="font-mono text-xs text-charcoal-500">
-              🥂 {glass}
+              🥂 {glassLabel(glass)}
             </span>
           )}
         </div>

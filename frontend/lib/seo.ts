@@ -6,11 +6,13 @@
  * 這裡集中管理各頁的標題、描述與 Open Graph 資訊。
  */
 import type { Metadata } from 'next'
+import { RECIPE_COUNT } from './counts'
+import { formatAmount } from './units'
 
 export const SITE_NAME = 'MixMaster'
 export const SITE_TAGLINE = '智慧調酒平台'
 export const SITE_DESCRIPTION =
-  '從認識一瓶酒，到掌握一杯酒的藝術。51 道經典配方、風味分析、調酒學院與實用計算器。'
+  `從認識一瓶酒，到掌握一杯酒的藝術。${RECIPE_COUNT} 道經典配方、風味分析、調酒學院與實用計算器。`
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
@@ -123,7 +125,7 @@ export interface RecipeLd {
   description?: string
   slug?: string
   method?: string
-  ingredients?: { nameZh?: string; name?: string; amount?: number | string; unit?: string }[]
+  ingredients?: { nameZh?: string; name?: string; amount?: number | string; unit?: string; isOptional?: boolean }[]
   steps?: string[]
   garnish?: string
 }
@@ -138,7 +140,7 @@ export function recipeJsonLd(r: RecipeLd): Record<string, unknown> {
   const name = r.nameZh || r.nameEn || '調酒配方'
   const ingredients = (r.ingredients ?? []).map(ing => {
     const label = ing.nameZh || ing.name || ''
-    const amount = ing.amount ? `${ing.amount}${ing.unit ? ` ${ing.unit}` : ''}` : ''
+    const amount = ing.amount ? formatAmount(ing.amount, ing.unit, ing.isOptional) : ''
     return amount ? `${label} ${amount}`.trim() : label
   }).filter(Boolean)
 

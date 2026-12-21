@@ -1,4 +1,5 @@
 import type { TranslationSet } from '../i18n'
+import { RECIPE_COUNT } from '../counts'
 
 const zhTW: TranslationSet = {
   // Navigation
@@ -26,7 +27,7 @@ const zhTW: TranslationSet = {
 
   // Mega menu items
   mega_engineDesc: 'AI 驅動風味配對',
-  mega_recipesDesc: '51+ 經典與創意酒譜',
+  mega_recipesDesc: `${RECIPE_COUNT} 道經典與創意酒譜`,
   mega_prepDesc: '糖漿・苦精・浸泡酒',
   mega_compareDesc: '雷達圖並排比較',
   mega_dashboardLabel: '個人儀表板',

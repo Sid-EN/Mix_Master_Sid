@@ -4,11 +4,10 @@ import { loadRecipeData } from '@/lib/recipeData'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { useFavorites, type FavoriteData } from '../../components/FavoritesContext'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
 
 type SortKey = 'date' | 'rating' | 'name'
 
-const METHOD_ICON: Record<string, string> = { shake: '🧊', stir: '🥄', build: '🥃' }
-const METHOD_ZH: Record<string, string>   = { shake: '搖盪法', stir: '攪拌法', build: '直調法' }
 const GRADE_CLR: Record<string, string>    = { A: '#2ECC71', B: '#F1C40F', C: '#E67E22', D: '#E74C3C' }
 
 function RatingStars({ rating }: { rating: number }) {

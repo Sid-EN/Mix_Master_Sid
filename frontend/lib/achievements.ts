@@ -1,5 +1,7 @@
 /* ── Achievement Badge System ─────────────────────────────── */
 
+import { RECIPE_COUNT } from './counts'
+
 export interface UserStats {
   recipesViewed: number
   recipesTried: number
@@ -413,7 +415,7 @@ export function gatherUserStats(store: AchievementStore): UserStats {
     favoritesCount,
     ratingsCount,
     myBarCount,
-    totalRecipes: 51,
+    totalRecipes: RECIPE_COUNT,
     totalAcademySections: 10,
     hour,
     currentMonth: month,

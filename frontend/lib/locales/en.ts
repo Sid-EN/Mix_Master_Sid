@@ -1,4 +1,5 @@
 import type { TranslationSet } from '../i18n'
+import { RECIPE_COUNT } from '../counts'
 
 const en: TranslationSet = {
   // Navigation
@@ -26,7 +27,7 @@ const en: TranslationSet = {
 
   // Mega menu items
   mega_engineDesc: 'AI-driven flavor pairing',
-  mega_recipesDesc: '51+ classic & creative recipes',
+  mega_recipesDesc: `${RECIPE_COUNT} classic & creative recipes`,
   mega_prepDesc: 'Syrups · Bitters · Infusions',
   mega_compareDesc: 'Side-by-side radar charts',
   mega_dashboardLabel: 'Dashboard',

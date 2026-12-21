@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { clientUrl } from '@/lib/api'
 import { useAuth } from './AuthContext'
+import { METHOD_ZH } from '@/lib/method'
 
 interface Item {
   slug: string
@@ -30,7 +31,6 @@ const FLAVOR_ZH: Record<string, string> = {
   bitter: '苦韻', umami: '鮮味', oak: '橡木',
 }
 
-const METHOD_ZH: Record<string, string> = { shake: '搖盪法', stir: '攪拌法', build: '直調法' }
 
 /**
  * 依使用者收藏產生的個人化推薦。

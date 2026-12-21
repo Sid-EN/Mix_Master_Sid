@@ -9,6 +9,7 @@ import {
 } from '@/components/charts/LazyCharts'
 import { userMessage } from '@/lib/errorMessage'
 import { loadRecipeData } from '@/lib/recipeData'
+import { formatAmount } from '@/lib/units'
 
 /* ── Types ────────────────────────────────────────────────── */
 interface FlavorProfile {
@@ -21,8 +22,11 @@ interface FlavorProfile {
 
 interface Ingredient {
   slug: string
+  name?: string
+  nameZh?: string
   amount: number
   unit: string
+  isOptional?: boolean
 }
 
 interface Recipe {
@@ -140,6 +144,7 @@ function Stars({ count }: { count: number }) {
 /* ── Page ─────────────────────────────────────────────────── */
 export default function ComparePage() {
   const [recipes, setRecipes] = useState<Recipe[]>([])
+  const [ingredientNames, setIngredientNames] = useState<Record<string, string>>({})
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [slotCount, setSlotCount] = useState(2)
@@ -155,7 +160,10 @@ export default function ComparePage() {
   */
   useEffect(() => {
     loadRecipeData()
-      .then(data => setRecipes(data.recipes as unknown as Recipe[]))
+      .then(data => {
+        setRecipes(data.recipes as unknown as Recipe[])
+        setIngredientNames(data.ingredientNames ?? {})
+      })
       .catch(e => setError(userMessage(e, '配方載入失敗')))
       .finally(() => setLoading(false))
   }, [])
@@ -194,14 +202,14 @@ export default function ComparePage() {
 
     return Array.from(allSlugs).map(slug => ({
       slug,
-      label: slug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+      label: ingredientNames[slug] ?? slug.replace(/-/g, ' '),
       recipes: selectedRecipes.map(r => {
         const ing = r.ingredients?.find(i => i.slug === slug)
-        return ing ? `${ing.amount} ${ing.unit}` : null
+        return ing ? formatAmount(ing.amount, ing.unit, ing.isOptional) : null
       }),
       shared: selectedRecipes.filter(r => r.ingredients?.some(i => i.slug === slug)).length > 1,
     }))
-  }, [selectedRecipes])
+  }, [selectedRecipes, ingredientNames])
 
   /* ── Handlers ── */
   const handleSelect = (slotIndex: number, id: string) => {

@@ -7,6 +7,8 @@ import ComboBox from '@/components/ComboBox'
 import StaticModeNotice from '@/components/StaticModeNotice'
 import { IS_STATIC } from '@/lib/staticMode'
 import { userMessage } from '@/lib/errorMessage'
+import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
+import { formatAmount } from '@/lib/units'
 
 /* ── Types ────────────────────────────────────────────────── */
 interface RecipeOption {
@@ -51,10 +53,6 @@ interface BatchResult {
 type Mode = 'cocktail' | 'prep'
 
 const API = `${CLIENT_API}/api/v1`
-
-const METHOD_ICONS: Record<string, string> = {
-  shake: '🧊', stir: '🥄', build: '🥃', roll: '🌀', throw: '✨',
-}
 
 const PRESETS = [2, 5, 10, 25, 50]
 
@@ -352,7 +350,7 @@ function BatchCalculator() {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <StatBox label="總體積" value={`${result.totalVolume.oz} oz`} sub={`${result.totalVolume.ml} ml`} />
                 <StatBox label="預估產出" value={`${result.estimatedOutput.ml} ml`} sub={`${result.estimatedOutput.servings} 杯`} />
-                <StatBox label="製作方式" value={METHOD_ZH(result.estimatedOutput.method)} sub={result.estimatedOutput.method} />
+                <StatBox label="製作方式" value={METHOD_ZH[result.estimatedOutput.method] ?? result.estimatedOutput.method} sub={result.estimatedOutput.method} />
                 <StatBox label="稀釋係數" value={`×${result.estimatedOutput.dilutionFactor}`} sub="dilution" />
               </div>
             </section>
@@ -385,13 +383,13 @@ function BatchCalculator() {
                           )}
                         </td>
                         <td className="text-right px-6 py-3 font-mono text-text-secondary">
-                          {ing.originalAmount} {ing.unit}
+                          {formatAmount(ing.originalAmount, ing.unit)}
                         </td>
                         <td className="text-right px-6 py-3 font-mono text-neon-amber font-bold">
-                          {ing.scaledAmount} {ing.unit}
+                          {formatAmount(ing.scaledAmount, ing.unit)}
                         </td>
                         <td className="text-right px-6 py-3 font-mono text-text-secondary">
-                          {ing.scaledMl} ml
+                          {ing.scaledMl > 0 ? `${ing.scaledMl} ml` : '—'}
                         </td>
                       </tr>
                     ))}
@@ -465,13 +463,6 @@ function StatBox({ label, value, sub }: { label: string; value: string; sub: str
 
 /* ── Helpers ──────────────────────────────────────────────── */
 function MODE_TAG_ICON(mode: Mode, tag: string) {
-  if (mode === 'cocktail') return METHOD_ICONS[tag] ?? ''
+  if (mode === 'cocktail') return METHOD_ICON[tag] ?? ''
   return ''
-}
-
-function METHOD_ZH(method: string) {
-  const map: Record<string, string> = {
-    shake: '搖盪法', stir: '攪拌法', build: '直調法', roll: '滾動法', throw: '拋接法',
-  }
-  return map[method] ?? method
 }
