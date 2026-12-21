@@ -69,15 +69,19 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     fetch(clientUrl('/api/v1/auth/me'), {
       headers: { Authorization: `Bearer ${stored}` },
     })
-      .then(res => (res.ok ? res.json() : Promise.reject(new Error('token invalid'))))
-      .then((u: AuthUser) => {
+      .then(async res => {
+        // 權杖過期或帳號已刪除：清掉以免每次載入都重試
+        if (res.status === 401) {
+          try { localStorage.removeItem(TOKEN_KEY) } catch { /* 無痕模式可能拋錯 */ }
+        }
+        if (!res.ok) return
+        const u: AuthUser = await res.json()
         setUser(u)
         setToken(stored)
       })
-      .catch(() => {
-        // 權杖過期或帳號已刪除：清掉以免每次載入都重試
-        try { localStorage.removeItem(TOKEN_KEY) } catch { /* 無痕模式可能拋錯 */ }
-      })
+      // 離線、伺服器暫時無法回應，或載入途中就換頁使請求中斷：
+      // 權杖仍然有效，此時清掉等於把使用者登出
+      .catch(() => undefined)
       .finally(() => setReady(true))
   }, [])
 

@@ -69,6 +69,22 @@ describe('初始狀態', () => {
     expect(localStorage.getItem('mixmaster-token')).toBeNull()
     expect(screen.getByTestId('email')).toHaveTextContent('-')
   })
+
+  it('離線或換頁使請求中斷時保留權杖，不把使用者登出', async () => {
+    localStorage.setItem('mixmaster-token', 'still-valid')
+    global.fetch = jest.fn(() => Promise.reject(new TypeError('Failed to fetch'))) as any
+    renderProbe()
+    await waitFor(() => expect(screen.getByTestId('ready')).toHaveTextContent('true'))
+    expect(localStorage.getItem('mixmaster-token')).toBe('still-valid')
+  })
+
+  it('伺服器暫時無法回應時保留權杖', async () => {
+    localStorage.setItem('mixmaster-token', 'still-valid')
+    mockJson({}, false, 503)
+    renderProbe()
+    await waitFor(() => expect(screen.getByTestId('ready')).toHaveTextContent('true'))
+    expect(localStorage.getItem('mixmaster-token')).toBe('still-valid')
+  })
 })
 
 describe('登入與註冊', () => {
