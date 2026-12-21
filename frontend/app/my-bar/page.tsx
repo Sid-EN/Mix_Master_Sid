@@ -84,7 +84,7 @@ function loadOwned(): string[] {
 }
 
 function saveOwned(ids: string[]) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(ids))
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(ids)) } catch { /* 僅本次有效 */ }
 }
 
 /* ── Page Component ─────────────────────────────────────────── */

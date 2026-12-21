@@ -51,7 +51,9 @@ export const metadata: Metadata = {
   manifest: `${BASE_PATH}/manifest.json`,
   appleWebApp: {
     capable: true,
-    statusBarStyle: 'black-translucent',
+    // 不用 black-translucent：它讓網頁延伸到狀態列底下，
+    // 固定在頂端的導覽列會與時間、電量重疊
+    statusBarStyle: 'black',
     title: 'MixMaster',
   },
   icons: {

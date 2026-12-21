@@ -107,7 +107,7 @@ export function loadPref(): FlavorPref | null {
 }
 
 function savePref(p: FlavorPref) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(p))
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)) } catch { /* 僅本次有效 */ }
 }
 
 /* ── Scoring algorithm ───────────────────────────────────── */
@@ -259,7 +259,7 @@ export default function FlavorPreference({ isOpen, onClose }: FlavorPreferencePr
   */
   const handleReset = () => {
     setPref(DEFAULT_PREF)
-    localStorage.removeItem(STORAGE_KEY)
+    try { localStorage.removeItem(STORAGE_KEY) } catch { /* 忽略 */ }
     window.dispatchEvent(new Event('flavor-pref-changed'))
     setNote('已重置為預設偏好')
   }

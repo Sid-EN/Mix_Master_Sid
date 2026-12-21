@@ -4,7 +4,8 @@
  * 離線內容設定
  *
  * Service Worker 原本只快取造訪過的頁面；出門在外想查一杯沒看過的酒
- * 就沒轍。這裡讓使用者主動把全部配方下載下來。
+ * 就沒轍。這裡讓使用者主動下載：靜態版是整個站台，完整版是全部配方。
+ * 安裝為應用程式時會自動下載，此處仍可查看狀態、重新下載或清除。
  */
 import { useCallback, useEffect, useState } from 'react'
 import { fetchRecipes } from '@/lib/recipeCache'
@@ -50,10 +51,14 @@ export default function OfflineSettings() {
     setError('')
     setProgress(null)
     try {
-      const recipes = await fetchRecipes()
-      const slugs = recipes.map(r => r.slug ?? r.id).filter(Boolean)
-      // 靜態版的網址帶結尾斜線；少了它會存到重新導向而非頁面本身
-      await downloadOffline(offlineUrls(slugs, IS_STATIC), setProgress)
+      if (IS_STATIC) {
+        // 清單在建置期就已產生，涵蓋每一頁與其 JS、CSS
+        await downloadOffline(null, setProgress)
+      } else {
+        const recipes = await fetchRecipes()
+        const slugs = recipes.map(r => r.slug ?? r.id).filter(Boolean)
+        await downloadOffline(offlineUrls(slugs, false), setProgress)
+      }
       await refresh()
     } catch (err) {
       setError(userMessage(err, '下載失敗，請稍後再試'))
@@ -96,7 +101,9 @@ export default function OfflineSettings() {
       </div>
 
       <p className="text-text-secondary text-sm mb-1">
-        下載全部配方後，沒有網路也能查閱——包含你還沒看過的頁面。
+        {IS_STATIC
+          ? '下載後整個網站沒有網路也能使用——包含你還沒看過的頁面。安裝為應用程式時會自動下載。'
+          : '下載全部配方後，沒有網路也能查閱——包含你還沒看過的頁面。'}
       </p>
       <p className="font-mono text-[11px] text-charcoal-500 mb-4">
         {cached === null
@@ -109,7 +116,9 @@ export default function OfflineSettings() {
       {progress && (
         <div className="mb-4">
           <div className="flex justify-between font-mono text-[11px] text-charcoal-500 mb-1">
-            <span>{progress.finished ? '下載完成' : '下載中…'}</span>
+            <span>
+              {!progress.finished ? '下載中…' : progress.failed > 0 ? '未全部完成' : '下載完成'}
+            </span>
             <span>{progress.done} / {progress.total}</span>
           </div>
           <div

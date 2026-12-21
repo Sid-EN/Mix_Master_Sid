@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { isStandalone, isSupported } from '@/lib/offline'
 
 const DISMISSED_KEY = 'mixmaster-install-dismissed'
 
@@ -9,13 +10,10 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>
 }
 
-function isStandalone(): boolean {
-  return window.matchMedia?.('(display-mode: standalone)').matches
-    || (window.navigator as any).standalone === true
-}
-
 function isIOS(): boolean {
   return /iphone|ipad|ipod/i.test(navigator.userAgent)
+    // iPadOS 的 Safari 自稱是 Mac；Mac 沒有觸控螢幕，以此區分
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
 }
 
 /**
@@ -24,6 +22,8 @@ function isIOS(): boolean {
  * Chrome 系瀏覽器提供 beforeinstallprompt 事件可直接觸發安裝；
  * iOS Safari 不支援該事件，只能引導使用者手動加入主畫面。
  * 已安裝或使用者關閉過提示時不再顯示。
+ * LINE、Facebook 等 App 的內建瀏覽器沒有「加入主畫面」，也不支援
+ * Service Worker，以後者判斷並略過，免得指引使用者去找不存在的按鈕。
  */
 export default function InstallPrompt() {
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null)
@@ -38,7 +38,7 @@ export default function InstallPrompt() {
     if (isStandalone()) return
 
     if (isIOS()) {
-      setShowIOSHint(true)
+      setShowIOSHint(isSupported())
       return
     }
 
@@ -78,11 +78,12 @@ export default function InstallPrompt() {
           <p className="font-display text-base text-text-warm mb-1">安裝 MixMaster</p>
           {showIOSHint ? (
             <p className="font-mono text-[11px] text-text-muted leading-relaxed">
-              點選下方的「分享」按鈕，選擇「加入主畫面」即可安裝。
+              點選瀏覽器的「分享」按鈕，選擇「加入主畫面」。
+              加入後請先連網開啟一次，內容下載完就能離線使用。
             </p>
           ) : (
             <p className="font-mono text-[11px] text-text-muted leading-relaxed">
-              安裝後可離線瀏覽配方，並從主畫面直接開啟。
+              安裝後會自動下載內容，沒有網路也能使用。
             </p>
           )}
 

@@ -28,7 +28,9 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY)
+    // 封鎖網站資料的瀏覽器連讀取都會拋錯；這裡沒接住會讓整站無法顯示
+    let stored: string | null = null
+    try { stored = localStorage.getItem(STORAGE_KEY) } catch { /* 使用預設語言 */ }
     if (stored && LOCALES.includes(stored as Locale)) {
       setLocaleState(stored as Locale)
     }
@@ -37,7 +39,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l)
-    localStorage.setItem(STORAGE_KEY, l)
+    try { localStorage.setItem(STORAGE_KEY, l) } catch { /* 僅本次有效 */ }
     // Update html lang attribute
     const langMap: Record<Locale, string> = {
       'zh-TW': 'zh-Hant',

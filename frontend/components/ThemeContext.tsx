@@ -19,7 +19,9 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY) as Theme | null
+    // 封鎖網站資料的瀏覽器連讀取都會拋錯；這裡沒接住會讓整站無法顯示
+    let stored: string | null = null
+    try { stored = localStorage.getItem(STORAGE_KEY) } catch { /* 使用預設主題 */ }
     const initial = stored === 'light' ? 'light' : 'dark'
     setThemeState(initial)
     document.documentElement.setAttribute('data-theme', initial)
@@ -28,7 +30,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   const setTheme = useCallback((t: Theme) => {
     setThemeState(t)
-    localStorage.setItem(STORAGE_KEY, t)
+    try { localStorage.setItem(STORAGE_KEY, t) } catch { /* 僅本次有效 */ }
     document.documentElement.setAttribute('data-theme', t)
   }, [])
 

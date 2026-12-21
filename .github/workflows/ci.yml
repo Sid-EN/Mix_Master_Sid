@@ -158,13 +158,19 @@ jobs:
         run: npm run build:static
         working-directory: frontend
         env:
-          NEXT_PUBLIC_BASE_PATH: ''
+          # 必須與 pages.yml 相同。先前在根路徑測試，漏掉 basePath 的連結
+          # 恰好都能通過，部署後首頁與導覽列幾乎每個連結都是 404。
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
 
-      - name: 啟動靜態站
+      - name: 啟動靜態站（以子路徑模擬 Pages 的目錄結構）
+        env:
+          REPO: ${{ github.event.repository.name }}
         run: |
-          python3 -m http.server 4321 --directory frontend/out > /dev/null 2>&1 &
+          mkdir -p "$RUNNER_TEMP/pages"
+          cp -r frontend/out "$RUNNER_TEMP/pages/$REPO"
+          python3 -m http.server 4321 --directory "$RUNNER_TEMP/pages" > /dev/null 2>&1 &
           for i in $(seq 1 20); do
-            curl -sf http://127.0.0.1:4321/ > /dev/null && break
+            curl -sf "http://127.0.0.1:4321/$REPO/" > /dev/null && break
             sleep 1
           done
 
@@ -176,7 +182,12 @@ jobs:
             | sed 's|$|/|; s|^//$|/|' | tr '\n' ' ')
           node scripts/audit-static-build.mjs $ROUTES
         env:
-          AUDIT_BASE: http://127.0.0.1:4321
+          AUDIT_BASE: http://127.0.0.1:4321/${{ github.event.repository.name }}
+
+      - name: 離線檢查（安裝後關閉伺服器，逐頁開啟）
+        run: node scripts/audit-offline.mjs frontend/out "/$REPO"
+        env:
+          REPO: ${{ github.event.repository.name }}
 
   e2e:
     name: 端對端測試 (Playwright)

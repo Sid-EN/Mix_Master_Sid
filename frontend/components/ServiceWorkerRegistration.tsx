@@ -1,6 +1,8 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
+import { usePathname } from 'next/navigation';
+import { ensureOffline, rememberPage } from '../lib/offline';
 
 /**
  * GitHub Pages 的專案站台位於 /<repo>/ 之下。
@@ -8,20 +10,38 @@ import { useEffect } from 'react';
  */
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
+function isEnabled(): boolean {
+  return (
+    'serviceWorker' in navigator &&
+    (process.env.NODE_ENV === 'production' ||
+      process.env.NEXT_PUBLIC_ENABLE_SW === 'true')
+  );
+}
+
 export default function ServiceWorkerRegistration() {
+  const pathname = usePathname();
+  const firstPage = useRef(true);
+
   useEffect(() => {
-    if (
-      typeof window === 'undefined' ||
-      !('serviceWorker' in navigator)
-    ) {
-      return;
+    if (!isEnabled()) return;
+    if (firstPage.current) {
+      firstPage.current = false;
+      // Service Worker 已接管時，開啟此頁的導覽請求就已存進快取
+      if (navigator.serviceWorker.controller) return;
     }
+    rememberPage().catch(() => undefined);
+  }, [pathname]);
 
-    const isEnabled =
-      process.env.NODE_ENV === 'production' ||
-      process.env.NEXT_PUBLIC_ENABLE_SW === 'true';
+  useEffect(() => {
+    if (!isEnabled()) return;
 
-    if (!isEnabled) return;
+    const sync = () => { ensureOffline().catch(() => undefined); };
+    const onInstalled = () => { ensureOffline(true).catch(() => undefined); };
+    sync();
+    // 新版 Service Worker 接管後再確認一次；第一次詢問的對象可能還是舊版
+    navigator.serviceWorker.addEventListener('controllerchange', sync);
+    window.addEventListener('online', sync);
+    window.addEventListener('appinstalled', onInstalled);
 
     navigator.serviceWorker
       .register(`${BASE_PATH}/sw.js`, { scope: `${BASE_PATH}/` })
@@ -45,6 +65,12 @@ export default function ServiceWorkerRegistration() {
       .catch((error) => {
         console.error('[SW] Registration failed:', error);
       });
+
+    return () => {
+      navigator.serviceWorker.removeEventListener('controllerchange', sync);
+      window.removeEventListener('online', sync);
+      window.removeEventListener('appinstalled', onInstalled);
+    };
   }, []);
 
   return null;
