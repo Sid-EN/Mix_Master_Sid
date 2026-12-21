@@ -17,10 +17,15 @@ export const VOLUME_ML: Record<string, number> = {
   cl: 10,
   tsp: OZ_TO_ML / 6,
   bsp: OZ_TO_ML / 8,
+  tbsp: OZ_TO_ML / 2,
   dash: OZ_TO_ML / 32,
   dashes: OZ_TO_ML / 32,
   drop: OZ_TO_ML / 600,
   drops: OZ_TO_ML / 600,
+  // 酒譜只寫「補滿」「少許」「數滴」時沒有明確用量，以下為估計值
+  top: OZ_TO_ML * 2,
+  splash: OZ_TO_ML / 2,
+  few_drops: OZ_TO_ML / 100,
   // 糖、鹽等以重量計的材料，於調酒用量下以 1 g ≈ 1 ml 近似
   g: 1,
 }
@@ -28,7 +33,7 @@ export const VOLUME_ML: Record<string, number> = {
 /** 無法換算成容積的單位 */
 export const NON_VOLUME_UNITS = new Set([
   'whole', 'leaf', 'leaves', 'slice', 'slices', 'sprig', 'sprigs',
-  'wedge', 'wedges', 'pinch', 'piece', 'pieces', '個', '根', '枝', '顆',
+  'wedge', 'wedges', 'pinch', 'piece', 'pieces', 'cube', 'cubes', '個', '根', '枝', '顆',
 ])
 
 /**
@@ -56,6 +61,28 @@ export function formatMl(ml: number): string {
   if (ml >= 1000) return `${(ml / 1000).toFixed(2)} L`
   if (ml >= 10) return `${Math.round(ml)} ml`
   return `${ml.toFixed(1)} ml`
+}
+
+/** 沒有明確用量的寫法：只顯示文字，不顯示數字 */
+const UNMEASURED: Record<string, string> = { top: '補滿', splash: '少許', few_drops: '數滴' }
+
+const UNIT_ZH: Record<string, string> = {
+  tsp: '茶匙', bsp: '吧匙', tbsp: '湯匙', dash: '抖', dashes: '抖', drop: '滴', drops: '滴',
+  leaf: '片', leaves: '片', slice: '片', slices: '片', piece: '塊', pieces: '塊',
+  sprig: '枝', sprigs: '枝', wedge: '角', wedges: '角', whole: '顆', cube: '顆', cubes: '顆', pinch: '撮',
+}
+
+const FRACTIONS: Record<string, string> = { '0.25': '¼', '0.5': '½', '0.75': '¾' }
+
+/** 材料用量的顯示文字，例如「45 ml」「2 抖」「½ 片」「補滿」 */
+export function formatAmount(amount: unknown, unit?: string | null, optional = false): string {
+  const u = (unit ?? '').trim()
+  const suffix = optional ? '（可選）' : ''
+  if (u in UNMEASURED) return UNMEASURED[u] + suffix
+  if (amount === null || amount === undefined || amount === '') return (UNIT_ZH[u] ?? u) + suffix
+  const label = UNIT_ZH[u]
+  const value = label ? FRACTIONS[String(amount)] ?? String(amount) : String(amount)
+  return [value, label ?? u].filter(Boolean).join(' ') + suffix
 }
 
 /** 解析配方中的用量欄位；資料中同時存在數字與字串（例如 "0.75"） */

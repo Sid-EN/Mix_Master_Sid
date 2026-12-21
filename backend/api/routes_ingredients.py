@@ -9,7 +9,7 @@ router = APIRouter(prefix="/ingredients", tags=["Ingredients 🧂"])
 @router.get("", summary="全部材料列表")
 async def list_ingredients(
     category: str | None = Query(None, description="base_spirit | liqueur | wine | syrup | juice | mixer | fresh | bitter | fortified_wine | dairy | egg"),
-    limit: int = Query(200, ge=1, le=500),
+    limit: int = Query(500, ge=1, le=500),
     offset: int = Query(0, ge=0),
 ):
     """取得材料列表，可依類別篩選"""

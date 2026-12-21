@@ -13,15 +13,16 @@ from ..data_store import (
 from ..data_store import (
     preps as _load_prep,
 )
+from ..engine.balance_model import OZ_TO_ML, to_oz
 
 router = APIRouter(prefix="/batch", tags=["Batch Calculator 🧮"])
-
-OZ_TO_ML = 29.5735
 
 DILUTION_FACTORS = {
     "shake": 1.25,
     "stir": 1.15,
     "build": 1.0,
+    # 碎冰幾乎全數化入酒中，與搖盪相比稀釋更多
+    "blend": 1.4,
 }
 
 
@@ -54,7 +55,7 @@ def _round2(v: float) -> float:
 
 def _dilution_note(method: str, factor: float, ml: float, servings: int) -> str:
     pct = round((factor - 1) * 100)
-    method_zh = {"shake": "搖盪法", "stir": "攪拌法", "build": "直調法"}.get(method, method)
+    method_zh = {"shake": "搖盪法", "stir": "攪拌法", "build": "直調法", "blend": "攪打法"}.get(method, method)
     if pct > 0:
         return f"{method_zh}預計稀釋約 {pct}%，實際產出約 {round(ml)}ml，可供 {servings} 杯標準份量。"
     return f"{method_zh}無額外稀釋，實際產出約 {round(ml)}ml，可供 {servings} 杯標準份量。"
@@ -80,19 +81,17 @@ async def calculate_batch(req: BatchRequest):
         unit = ing.get("unit", "oz")
         scaled = _round2(amount * req.multiplier)
 
-        if unit == "oz":
-            ml = _round2(scaled * OZ_TO_ML)
-            total_oz += amount * req.multiplier
-        else:
-            ml = scaled
-            total_oz += scaled / OZ_TO_ML
+        # 葉片、整顆等非容積單位為 0，不計入總量
+        oz = to_oz(amount * req.multiplier, unit)
+        ml = _round2(oz * OZ_TO_ML)
+        total_oz += oz
 
         slug = ing.get("slug", "")
         meta = ing_index.get(slug, {})
         scaled_ingredients.append({
             "slug": slug,
-            "name": meta.get("name") or ing.get("name") or slug,
-            "nameZh": meta.get("nameZh") or ing.get("nameZh") or "",
+            "name": ing.get("name") or meta.get("name") or slug,
+            "nameZh": ing.get("nameZh") or meta.get("nameZh") or "",
             "originalAmount": amount,
             "scaledAmount": scaled,
             "unit": unit,

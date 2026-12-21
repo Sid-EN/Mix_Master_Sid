@@ -80,6 +80,20 @@ class TestBatch:
             assert ing["nameZh"], "缺少中文名稱"
             assert ing["name"] != ing.get("slug"), "name 不應只是 slug"
 
+    def test_non_volume_units_are_not_counted_as_ml(self, client):
+        """迴歸：8 片薄荷葉曾被算成 8 ml，1 抖苦精被算成 1 ml。"""
+        body = client.post("/api/v1/batch/calculate",
+                           json={"recipeId": "old-cuban", "multiplier": 1}).json()
+        ml = {i["slug"]: i["scaledMl"] for i in body["ingredients"]}
+        assert ml["fresh-mint"] == 0
+        assert ml["angostura-bitters"] == pytest.approx(2 * 29.5735 / 32, abs=0.01)
+        assert ml["havana-club-7"] == pytest.approx(45, abs=0.01)
+
+    def test_recipe_names_override_brand_names(self, client):
+        """酒譜寫「伏特加」時不應顯示成某個品牌。"""
+        body = client.get("/api/v1/recipes/black-russian").json()
+        assert [i["nameZh"] for i in body["ingredients"]] == ["伏特加", "咖啡利口酒"]
+
     def test_unknown_recipe_returns_404(self, client):
         r = client.post("/api/v1/batch/calculate",
                         json={"recipeId": "nope", "multiplier": 2})

@@ -21,10 +21,11 @@ CASES = [
     (1, "oz"), (2, "oz"), (0.75, "oz"), (30, "ml"), (1, "cl"),
     (1, "tsp"), (1, "bsp"), (1, "dash"), (2, "dashes"),
     (1, "drop"), (3, "drops"), (10, "g"),
+    (1, "tbsp"), (1, "top"), (1, "splash"), (1, "few_drops"),
     (1, "OZ"), (1, " ml "), (2, None),
 ]
 
-NON_VOLUME = ["whole", "leaves", "slice", "sprig", "顆", "wedges", "pinch"]
+NON_VOLUME = ["whole", "leaves", "slice", "sprig", "顆", "wedges", "pinch", "cube"]
 
 
 def build() -> dict:

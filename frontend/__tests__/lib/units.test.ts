@@ -5,7 +5,7 @@
  * 否則同一份配方在購物清單與平衡分析中會得到不同用量。
  */
 import parity from '../../../tests/fixtures/unit_parity.json'
-import { OZ_TO_ML, formatMl, isVolumeUnit, parseAmount, toMl } from '@/lib/units'
+import { OZ_TO_ML, formatAmount, formatMl, isVolumeUnit, parseAmount, toMl } from '@/lib/units'
 
 describe('toMl', () => {
   it('換算常見容積單位', () => {
@@ -76,6 +76,29 @@ describe('formatMl', () => {
 
   it('小量保留一位小數', () => {
     expect(formatMl(0.92)).toBe('0.9 ml')
+  })
+})
+
+describe('formatAmount', () => {
+  it('容積單位照原樣顯示', () => {
+    expect(formatAmount(22.5, 'ml')).toBe('22.5 ml')
+    expect(formatAmount('0.75', 'oz')).toBe('0.75 oz')
+  })
+
+  it('其他單位顯示中文，半片以分數表示', () => {
+    expect(formatAmount(2, 'dashes')).toBe('2 抖')
+    expect(formatAmount(0.5, 'slice')).toBe('½ 片')
+    expect(formatAmount(1, 'whole', true)).toBe('1 顆（可選）')
+  })
+
+  it('沒有明確用量的寫法不顯示數字', () => {
+    expect(formatAmount(1, 'top')).toBe('補滿')
+    expect(formatAmount(4, 'few_drops')).toBe('數滴')
+  })
+
+  it('只有數量或只有單位時不留多餘空白', () => {
+    expect(formatAmount(3, undefined)).toBe('3')
+    expect(formatAmount('', 'oz')).toBe('oz')
   })
 })
 

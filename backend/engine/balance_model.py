@@ -105,14 +105,16 @@ OZ_TO_ML = 29.5735
 
 VOLUME_OZ = {
     "oz": 1.0, "ml": 1.0 / OZ_TO_ML, "cl": 10.0 / OZ_TO_ML,
-    "tsp": 1.0 / 6, "bsp": 1.0 / 8,
+    "tsp": 1.0 / 6, "bsp": 1.0 / 8, "tbsp": 0.5,
     "dash": 1.0 / 32, "dashes": 1.0 / 32,
     "drop": 1.0 / 600, "drops": 1.0 / 600,
+    # 酒譜只寫「補滿」「少許」「數滴」時沒有明確用量，以下為估計值（60 ml／15 ml／0.3 ml）
+    "top": 2.0, "splash": 0.5, "few_drops": 1.0 / 100,
     "g": 1.0 / OZ_TO_ML,
 }
 NON_VOLUME_UNITS = {
     "whole", "leaf", "leaves", "slice", "slices", "sprig", "sprigs",
-    "wedge", "wedges", "pinch", "piece", "pieces", "個", "根", "枝", "顆",
+    "wedge", "wedges", "pinch", "piece", "pieces", "cube", "cubes", "個", "根", "枝", "顆",
 }
 
 LIME_PH = 2.2  # 以新鮮萊姆汁作為酸度強度 1.0 的基準

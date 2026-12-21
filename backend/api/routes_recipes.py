@@ -81,7 +81,7 @@ def _validate(body: UserRecipeIn) -> dict:
 
 
 # 列表視圖實際會用到的欄位。完整配方平均 2.4 KB，其中 story、steps、tips
-# 等詳情欄位在列表中並不顯示——51 道配方的完整清單達 121 KB，
+# 等詳情欄位在列表中並不顯示——完整清單有數百 KB，
 # 僅取這些欄位則為 7 KB。
 SUMMARY_FIELDS = {
     "id", "slug", "type", "nameZh", "nameEn", "method", "glassType",
@@ -99,13 +99,14 @@ def _with_ingredient_names(recipe: dict, index: dict[str, dict]) -> dict:
 
     配方只以 slug 參照材料，前端無從得知名稱，先前因此在每一列都顯示
     佔位字串「材料」。名稱在此解析後回傳，前端不需再自行 join。
+    配方自帶的名稱優先：酒譜寫的是「白蘭姆酒」，不應顯示成某個特定品牌。
     """
     out = dict(recipe)
     out["ingredients"] = [
         {
             **ing,
-            "name": (index.get(ing.get("slug"), {}).get("name") or ing.get("name") or ing.get("slug", "")),
-            "nameZh": (index.get(ing.get("slug"), {}).get("nameZh") or ing.get("nameZh") or ""),
+            "name": (ing.get("name") or index.get(ing.get("slug"), {}).get("name") or ing.get("slug", "")),
+            "nameZh": (ing.get("nameZh") or index.get(ing.get("slug"), {}).get("nameZh") or ""),
         }
         for ing in recipe.get("ingredients", [])
     ]

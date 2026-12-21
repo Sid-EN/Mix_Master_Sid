@@ -63,7 +63,7 @@ def build_taste_profile(favorites: dict) -> tuple[list[float] | None, int]:
 
 
 def _makeable_ratio(recipe: dict, owned: set[str]) -> float:
-    slugs = [i.get("slug") for i in recipe.get("ingredients", []) if i.get("slug")]
+    slugs = [i["slug"] for i in recipe.get("ingredients", []) if i.get("slug") and not i.get("isOptional")]
     if not slugs:
         return 0.0
     return sum(1 for s in slugs if s in owned) / len(slugs)
@@ -102,7 +102,7 @@ def recommend(
 
         if profile is None:
             # 尚無收藏可供推論，改以資料集既有的評分排序
-            score = (recipe.get("balanceScore") or 0) / 100.0
+            score = recipe.get("balanceScore", 85) / 100.0  # 未評分的配方取中間值
             similarity = None
         else:
             vec = recipe_vector(recipe)

@@ -95,7 +95,7 @@ class TestIngredients:
 class TestSummaryFields:
     """
     列表視圖只顯示名稱、手法與等第，卻傳回含 story、steps、tips 的完整配方，
-    51 道即達 121 KB。fields=summary 僅回傳列表所需欄位。
+    體積可達數百 KB。fields=summary 僅回傳列表所需欄位。
     """
 
     def test_summary_is_much_smaller(self, client):
