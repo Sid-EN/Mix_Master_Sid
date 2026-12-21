@@ -19,6 +19,9 @@ export interface IngredientRecord {
   abv: number | null
   colorHex: string | null
   flavorTags: string[]
+  subcategory: string
+  aroma: string[]
+  taste: string[]
 }
 
 let pending: Promise<IngredientRecord[]> | null = null
@@ -44,6 +47,9 @@ export function loadIngredients(): Promise<IngredientRecord[]> {
           abv: i.abv ?? null,
           colorHex: i.colorHex ?? null,
           flavorTags: i.flavorTags || [],
+          subcategory: i.subcategory || '',
+          aroma: i.aroma || [],
+          taste: i.taste || [],
         })),
       )
       .catch(err => {

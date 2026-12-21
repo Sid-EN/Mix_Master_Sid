@@ -1,7 +1,8 @@
 'use client'
 
 import Link from 'next/link'
-import { clientUrl } from '@/lib/api'
+import { loadIngredients } from '@/lib/ingredientData'
+import { loadRecipeData } from '@/lib/recipeData'
 import { useState, useEffect, useMemo } from 'react'
 
 /* ================================================================
@@ -154,17 +155,14 @@ export default function FlavorWheelPage() {
   /* ---------- data fetching ---------- */
   useEffect(() => {
     let cancelled = false
+    // 兩個載入函式在靜態版會改讀建置期產生的檔案；其中一份失敗時另一份仍可用
     Promise.all([
-      fetch(clientUrl('/api/v1/recipes?limit=200'))
-        .then(r => r.ok ? r.json() : { items: [] })
-        .catch(() => ({ items: [] })),
-      fetch(clientUrl('/api/v1/ingredients?limit=500'))
-        .then(r => r.ok ? r.json() : { items: [] })
-        .catch(() => ({ items: [] })),
-    ]).then(([rd, id]) => {
+      loadRecipeData().then(d => d.recipes).catch(() => []),
+      loadIngredients().catch(() => []),
+    ]).then(([recipeList, ingredientList]) => {
       if (cancelled) return
-      setRecipes(Array.isArray(rd) ? rd : (rd.items || []))
-      setIngredients(Array.isArray(id) ? id : (id.items || []))
+      setRecipes(recipeList as unknown as Record<string, unknown>[])
+      setIngredients(ingredientList as unknown as Record<string, unknown>[])
       setLoading(false)
     })
     return () => { cancelled = true }
@@ -649,7 +647,7 @@ export default function FlavorWheelPage() {
                   const flavors = ((fp?.primaryFlavors || []) as string[]).slice(0, 3)
 
                   return (
-                    <a
+                    <Link
                       key={`r-${i}`}
                       href={slug ? `/recipes/${slug}` : '#'}
                       className="glass-card p-4 hover:border-neon-amber-glow transition-all duration-300 group block"
@@ -684,7 +682,7 @@ export default function FlavorWheelPage() {
                           ))}
                         </div>
                       )}
-                    </a>
+                    </Link>
                   )
                 })}
               </div>

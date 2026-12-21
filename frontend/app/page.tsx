@@ -1,5 +1,7 @@
+import Link from 'next/link'
 import { serverUrl, fetchWithTimeout, DECORATIVE_TIMEOUT_MS } from '../lib/api'
 import { getIngredients, getClassicRecipes } from '../lib/staticData'
+import { IS_STATIC } from '../lib/staticMode'
 import HomeRecommendations from '../components/HomeRecommendations'
 import PersonalRecommendations from '../components/PersonalRecommendations'
 import CocktailOfTheDay from '../components/CocktailOfTheDay'
@@ -47,18 +49,18 @@ const FEATURES = [
 
 /* ── Explore More secondary features ────────────────────── */
 const EXPLORE_ITEMS = [
-  { icon: '🧊', title: '冰塊百科', desc: '不同冰型對稀釋度與溫度的影響', href: '/academy/techniques' },
-  { icon: '🥂', title: '杯型百科', desc: '每種杯型的設計原理與適用調酒', href: '/academy/techniques' },
-  { icon: '🎨', title: '裝飾藝術', desc: '從柑橘皮到可食花卉的裝飾技法', href: '/prep' },
-  { icon: '🧪', title: '分子調酒', desc: '球化、泡沫、凝膠的前沿技術', href: '/academy' },
-  { icon: '💊', title: '宿醉指南', desc: '科學解析與預防宿醉的實用建議', href: '/glossary' },
+  { icon: '🧊', title: '冰塊百科', desc: '不同冰型對稀釋度與溫度的影響', href: '/academy/ice' },
+  { icon: '🥂', title: '杯型百科', desc: '每種杯型的設計原理與適用調酒', href: '/academy/glassware' },
+  { icon: '🎨', title: '裝飾藝術', desc: '從柑橘皮到可食花卉的裝飾技法', href: '/academy/garnish' },
+  { icon: '🧪', title: '分子調酒', desc: '球化、泡沫、凝膠的前沿技術', href: '/academy/molecular' },
+  { icon: '💊', title: '宿醉指南', desc: '科學解析與預防宿醉的實用建議', href: '/academy/hangover' },
   { icon: '🏪', title: '經典酒吧', desc: '環遊世界造訪傳奇雞尾酒吧', href: '/famous-bars' },
   { icon: '🏆', title: '名人堂', desc: '調酒界傳奇人物與經典故事', href: '/hall-of-fame' },
   { icon: '📜', title: '歷史時間軸', desc: '從古埃及到現代的調酒演進史', href: '/history' },
   { icon: '🎡', title: '風味輪', desc: '視覺化探索 15 維風味空間', href: '/flavor-wheel' },
   { icon: '🧉', title: 'Mocktails', desc: '零酒精也能享受調酒樂趣', href: '/mocktails' },
   { icon: '🎵', title: '情境酒單', desc: '依場景心情推薦最搭調酒', href: '/mood' },
-  { icon: '🔬', title: '稀釋模擬器', desc: '模擬冰塊融化對風味的即時影響', href: '/tools/abv' },
+  { icon: '🔬', title: '稀釋模擬器', desc: '模擬冰塊融化對風味的即時影響', href: '/tools/dilution' },
 ]
 
 const ACCENT_CLASSES = {
@@ -138,7 +140,7 @@ export default async function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {FEATURES.map((f) => (
-              <a
+              <Link
                 key={f.href}
                 href={f.href}
                 className={`glass-card p-8 transition-all duration-300 group hover:scale-[1.02] ${ACCENT_CLASSES[f.accent]}`}
@@ -148,7 +150,7 @@ export default async function HomePage() {
                 </div>
                 <h3 className="font-display text-xl text-neon-amber mb-3">{f.title}</h3>
                 <p className="text-text-secondary text-sm leading-relaxed">{f.desc}</p>
-              </a>
+              </Link>
             ))}
           </div>
         </section>
@@ -185,7 +187,7 @@ export default async function HomePage() {
           {/* Horizontal scroll on mobile, wrapping grid on desktop */}
           <div className="flex gap-4 overflow-x-auto pb-4 md:grid md:grid-cols-3 lg:grid-cols-4 md:overflow-x-visible scrollbar-thin">
             {EXPLORE_ITEMS.map((item) => (
-              <a
+              <Link
                 key={item.title}
                 href={item.href}
                 className="glass-card flex-shrink-0 w-56 md:w-auto p-5 hover:border-neon-amber/50 transition-all duration-300 group hover:scale-[1.02]"
@@ -197,7 +199,7 @@ export default async function HomePage() {
                   {item.title}
                 </h3>
                 <p className="text-text-muted text-xs leading-relaxed">{item.desc}</p>
-              </a>
+              </Link>
             ))}
           </div>
         </section>
@@ -232,9 +234,9 @@ export default async function HomePage() {
                   { href: '/favorites', icon: '⭐', label: '我的收藏' },
                 ].map(l => (
                   <li key={l.href}>
-                    <a href={l.href} className="text-text-muted text-sm hover:text-neon-amber transition-colors duration-200">
+                    <Link href={l.href} className="text-text-muted text-sm hover:text-neon-amber transition-colors duration-200">
                       <span className="mr-1.5 text-xs">{l.icon}</span>{l.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -254,9 +256,9 @@ export default async function HomePage() {
                   { href: '/compare', icon: '📊', label: '配方比較器' },
                 ].map(l => (
                   <li key={l.href}>
-                    <a href={l.href} className="text-text-muted text-sm hover:text-neon-cyan transition-colors duration-200">
+                    <Link href={l.href} className="text-text-muted text-sm hover:text-neon-cyan transition-colors duration-200">
                       <span className="mr-1.5 text-xs">{l.icon}</span>{l.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -276,9 +278,9 @@ export default async function HomePage() {
                   { href: '/academy', icon: '🎓', label: '更多課程' },
                 ].map(l => (
                   <li key={l.href}>
-                    <a href={l.href} className="text-text-muted text-sm hover:text-neon-purple transition-colors duration-200">
+                    <Link href={l.href} className="text-text-muted text-sm hover:text-neon-purple transition-colors duration-200">
                       <span className="mr-1.5 text-xs">{l.icon}</span>{l.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -286,27 +288,32 @@ export default async function HomePage() {
 
             {/* Column 4 */}
             <div>
-              <h4 className="font-mono text-[10px] text-charcoal-400 tracking-[0.25em] uppercase mb-4">
-                開發者
-              </h4>
-              <ul className="space-y-2.5">
-                {[
-                  { href: '/docs', icon: '📖', label: 'API 文件', external: true },
-                  { href: '/health', icon: '💚', label: '服務狀態' },
-                ].map(l => (
-                  <li key={l.href}>
-                    <a href={l.href}
-                       {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                       className="text-text-muted text-sm hover:text-charcoal-300 transition-colors duration-200">
-                      <span className="mr-1.5 text-xs">{l.icon}</span>{l.label}
-                      {l.external && <span className="text-[10px] ml-1">↗</span>}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              {/* /docs 與 /health 由後端提供，靜態版沒有這兩頁 */}
+              {!IS_STATIC && (
+                <>
+                  <h4 className="font-mono text-[10px] text-charcoal-400 tracking-[0.25em] uppercase mb-4">
+                    開發者
+                  </h4>
+                  <ul className="space-y-2.5 mb-6">
+                    {[
+                      { href: '/docs', icon: '📖', label: 'API 文件', external: true },
+                      { href: '/health', icon: '💚', label: '服務狀態' },
+                    ].map(l => (
+                      <li key={l.href}>
+                        <a href={l.href}
+                           {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                           className="text-text-muted text-sm hover:text-charcoal-300 transition-colors duration-200">
+                          <span className="mr-1.5 text-xs">{l.icon}</span>{l.label}
+                          {l.external && <span className="text-[10px] ml-1">↗</span>}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
 
               {/* Stats */}
-              <div className="mt-6 p-3 rounded bg-bg-tertiary/50 border border-charcoal-700/50">
+              <div className="p-3 rounded bg-bg-tertiary/50 border border-charcoal-700/50">
                 <p className="font-mono text-[10px] text-charcoal-500 tracking-widest uppercase mb-2">平台數據</p>
                 <div className="grid grid-cols-2 gap-2 text-center">
                   <div>

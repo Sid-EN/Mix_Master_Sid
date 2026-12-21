@@ -27,7 +27,8 @@ interface PersonalityProfile {
   bgAccent: string
   borderAccent: string
   description: string
-  cocktails: string[]
+  /** slug 對應配方庫；沒有收錄的調酒不填，畫面上只顯示名稱而不連結 */
+  cocktails: { name: string; slug?: string }[]
   spirits: string[]
   bars: string[]
 }
@@ -139,7 +140,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#F5A623]/50',
     description:
       '你是調酒界的老靈魂。你相信完美來自於傳統，一杯做到極致的 Old Fashioned 勝過任何花俏的分子調酒。你欣賞歷史、工藝與不受時間考驗的經典。',
-    cocktails: ['Old Fashioned', 'Manhattan', 'Martini'],
+    cocktails: [{ name: 'Old Fashioned', slug: 'old-fashioned' }, { name: 'Manhattan', slug: 'manhattan' }, { name: 'Martini' }],
     spirits: ['Bourbon', 'Rye Whiskey'],
     bars: ['The Connaught', 'Bar High Five'],
   },
@@ -154,7 +155,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#00D4AA]/50',
     description:
       '你的血液裡流著椰子水和蘭姆酒。你相信人生苦短，應該永遠在度假狀態。色彩繽紛、果香四溢、帶著小傘的調酒才是你的菜。',
-    cocktails: ['Mai Tai', 'Piña Colada', 'Zombie'],
+    cocktails: [{ name: 'Mai Tai', slug: 'mai-tai' }, { name: 'Piña Colada', slug: 'pina-colada' }, { name: 'Zombie', slug: 'zombie' }],
     spirits: ['Rum', 'Tequila'],
     bars: ["Smuggler's Cove", 'Three Dots and a Dash'],
   },
@@ -169,7 +170,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#FF6B9D]/50',
     description:
       '哪裡有你，哪裡就是派對。你喜歡容易分享、大家一起喝的調酒。你是那個會帶一大壺 Sangria 去朋友家的人。',
-    cocktails: ['Margarita', 'Aperol Spritz', 'Punch'],
+    cocktails: [{ name: 'Margarita', slug: 'classic-margarita' }, { name: 'Aperol Spritz', slug: 'aperol-spritz' }, { name: 'Punch' }],
     spirits: ['Tequila', 'Prosecco'],
     bars: ['Employees Only', 'Paradiso'],
   },
@@ -184,7 +185,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#A855F7]/50',
     description:
       '你不滿足於現有的規則，你要創造新的。自製浸泡酒、實驗性配方、分子調酒——你的廚房就是實驗室。',
-    cocktails: ['Paper Plane', 'Last Word', '自創配方'],
+    cocktails: [{ name: 'Paper Plane', slug: 'paper-plane' }, { name: 'Last Word', slug: 'last-word' }, { name: '自創配方' }],
     spirits: ['Mezcal', 'Absinthe', 'Chartreuse'],
     bars: ['The Aviary', 'Lyaness'],
   },
@@ -199,7 +200,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#14B8A6]/50',
     description:
       '你永遠在尋找下一個驚喜。每到一個新城市，第一件事就是找當地最好的酒吧。你的口袋名單比大多數人的調酒知識還豐富。',
-    cocktails: ['Negroni Sbagliato', 'Vieux Carré', '當地特色調酒'],
+    cocktails: [{ name: 'Negroni Sbagliato', slug: 'negroni-sbagliato' }, { name: 'Vieux Carré', slug: 'vieux-carre' }, { name: '當地特色調酒' }],
     spirits: ['Amaro', 'Vermouth', '各國特色烈酒'],
     bars: ['Atlas', 'Coa'],
   },
@@ -214,7 +215,7 @@ const profiles: PersonalityProfile[] = [
     borderAccent: 'border-[#6366F1]/50',
     description:
       '你把喝酒視為一種冥想。一杯 Scotch neat，一張好的黑膠唱片，一個人的深夜——這就是你的完美。',
-    cocktails: ['Scotch Neat', 'Sazerac', 'Rob Roy'],
+    cocktails: [{ name: 'Scotch Neat' }, { name: 'Sazerac', slug: 'sazerac' }, { name: 'Rob Roy' }],
     spirits: ['Single Malt Scotch', 'Cognac'],
     bars: ['Star Bar Ginza', 'Bar Benfiddich'],
   },
@@ -233,15 +234,6 @@ const keyLabels: Record<PersonalityKey, string> = {
 
 function emptyScores(): Record<PersonalityKey, number> {
   return { Classic: 0, Tropical: 0, Party: 0, Creative: 0, Explorer: 0, Contemplative: 0 }
-}
-
-/* ─── Slug helper for cocktail links ─────────────────────────────── */
-
-function toSlug(name: string): string {
-  return name
-    .toLowerCase()
-    .replace(/[^a-z0-9\u4e00-\u9fff]+/g, '-')
-    .replace(/(^-|-$)/g, '')
 }
 
 /* ─── Component ──────────────────────────────────────────────────── */
@@ -485,16 +477,24 @@ export default function PersonalityPage() {
             </h3>
             <p className="font-mono text-xs text-charcoal-500 mb-4">Signature Cocktails</p>
             <div className="flex flex-wrap gap-2">
-              {result.cocktails.map((c) => (
+              {result.cocktails.map(({ name, slug }) => slug ? (
                 <Link
-                  key={c}
-                  href={`/recipes/${toSlug(c)}`}
+                  key={name}
+                  href={`/recipes/${slug}`}
                   className={`inline-block px-4 py-2 rounded-full text-sm border transition-all duration-200
                     hover:scale-105 ${result.borderAccent} ${result.bgAccent}`}
                   style={{ color: result.color }}
                 >
-                  {c}
+                  {name}
                 </Link>
+              ) : (
+                <span
+                  key={name}
+                  className={`inline-block px-4 py-2 rounded-full text-sm border ${result.borderAccent} ${result.bgAccent}`}
+                  style={{ color: result.color }}
+                >
+                  {name}
+                </span>
               ))}
             </div>
           </div>

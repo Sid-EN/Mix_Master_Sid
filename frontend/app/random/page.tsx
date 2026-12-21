@@ -1,6 +1,6 @@
 'use client'
 
-import { clientUrl } from '@/lib/api'
+import { loadRecipeData } from '@/lib/recipeData'
 import { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import Link from 'next/link'
 
@@ -456,19 +456,10 @@ export default function RandomRoulettePage() {
 
   /* Fetch recipes */
   useEffect(() => {
-    async function fetchRecipes() {
-      try {
-        const res = await fetch(clientUrl('/api/v1/recipes?limit=200'))
-        if (!res.ok) throw new Error('Failed')
-        const data = await res.json()
-        setAllRecipes(data.items || [])
-      } catch {
-        setAllRecipes([])
-      } finally {
-        setLoading(false)
-      }
-    }
-    fetchRecipes()
+    loadRecipeData()
+      .then(data => setAllRecipes(data.recipes as unknown as ApiRecipe[]))
+      .catch(() => setAllRecipes([]))
+      .finally(() => setLoading(false))
   }, [])
 
   /* Filter recipes */

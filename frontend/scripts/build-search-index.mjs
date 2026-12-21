@@ -78,7 +78,9 @@ const summaries = read('classic_recipes.json').map(r =>
  *
  * 派對規劃需要每項材料的 slug、用量與單位（摘要檔沒有這些），
  * 口味統計需要風味數值與標籤，配方比較器另外需要難度與風味關鍵字；
- * 三者都不需要步驟、典故與描述文字，
+ * 隨機轉盤、情境酒單、我的收藏與風味輪還要顯示評分、杯型與一句描述，
+ * 情境酒單與風味輪並以描述文字比對關鍵字。
+ * 都不需要步驟、典故與小技巧，
  * 因此另外產一份精簡版，只在真正需要的頁面才載入。
  */
 const detailRecipes = read('classic_recipes.json').map(r => ({
@@ -87,7 +89,13 @@ const detailRecipes = read('classic_recipes.json').map(r => ({
   nameZh: r.nameZh ?? '',
   nameEn: r.nameEn ?? '',
   method: r.method ?? '',
+  glassType: r.glassType ?? '',
+  glassImage: r.glassImage ?? '',
   difficulty: r.difficulty ?? null,
+  balanceScore: r.balanceScore ?? null,
+  grade: r.grade ?? '',
+  description: r.description ?? '',
+  descriptionZh: r.descriptionZh ?? '',
   tags: r.tags ?? [],
   flavorProfile: r.flavorProfile
     ? {
@@ -96,6 +104,7 @@ const detailRecipes = read('classic_recipes.json').map(r => ({
         bitter: r.flavorProfile.bitter ?? null,
         punch: r.flavorProfile.punch ?? null,
         primaryFlavors: r.flavorProfile.primaryFlavors ?? [],
+        description: r.flavorProfile.description ?? '',
       }
     : null,
   ingredients: (r.ingredients ?? []).map(ing => ({
@@ -114,9 +123,13 @@ const ingredientNames = Object.fromEntries(
  *
  * 「我的酒櫃」需要分類、酒精度、顏色與風味標籤才能列出可調配方；
  * 靜態版沒有 /api/v1/ingredients 可呼叫，原本整頁停在「無法載入資料庫」。
- * 原始檔有 25 個欄位共 175 KB，這裡只取用得到的 7 個。
+ * 風味輪另外以次分類、香氣與口感比對風味。
+ * 原始檔有 25 個欄位共 175 KB，這裡只取用得到的 10 個。
  */
-const CATALOGUE_FIELDS = ['id', 'name', 'nameZh', 'category', 'abv', 'colorHex', 'flavorTags']
+const CATALOGUE_FIELDS = [
+  'id', 'name', 'nameZh', 'category', 'subcategory', 'abv', 'colorHex',
+  'flavorTags', 'aroma', 'taste',
+]
 const ingredientCatalogue = ingredients.map(i =>
   Object.fromEntries(CATALOGUE_FIELDS.filter(f => f in i).map(f => [f, i[f]])),
 )

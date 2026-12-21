@@ -8,6 +8,7 @@ import XPBar from '../XPBar'
 import LanguageSwitcher from '../LanguageSwitcher'
 import AccountLink from '../AccountLink'
 import { useTheme } from '../ThemeContext'
+import { IS_STATIC } from '@/lib/staticMode'
 
 /* ── All nav items (used by mobile + mega menu) ─────────── */
 const NAV_ITEMS = [
@@ -150,7 +151,7 @@ function MegaMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void })
               <ul className="space-y-1">
                 {col.items.map(item => (
                   <li key={item.href}>
-                    <a
+                    <Link
                       href={item.href}
                       onClick={onClose}
                       className="group flex items-start gap-3 px-3 py-2.5 -mx-3 rounded-lg
@@ -167,7 +168,7 @@ function MegaMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void })
                           {item.desc}
                         </p>
                       </div>
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -178,14 +179,19 @@ function MegaMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void })
         {/* Bottom bar */}
         <div className="mt-6 pt-5 border-t border-charcoal-700/50 flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <a href="/docs" target="_blank" rel="noopener noreferrer"
-               className="font-mono text-[11px] text-charcoal-500 hover:text-neon-cyan transition-colors tracking-wider">
-              📖 API Docs ↗
-            </a>
-            <Link href="/health"
-               className="font-mono text-[11px] text-charcoal-500 hover:text-green-400 transition-colors tracking-wider">
-              💚 Status
-            </Link>
+            {/* /docs 與 /health 由後端提供，靜態版沒有這兩頁 */}
+            {!IS_STATIC && (
+              <>
+                <a href="/docs" target="_blank" rel="noopener noreferrer"
+                   className="font-mono text-[11px] text-charcoal-500 hover:text-neon-cyan transition-colors tracking-wider">
+                  📖 API Docs ↗
+                </a>
+                <a href="/health"
+                   className="font-mono text-[11px] text-charcoal-500 hover:text-green-400 transition-colors tracking-wider">
+                  💚 Status
+                </a>
+              </>
+            )}
           </div>
           <p className="font-mono text-[10px] text-charcoal-600 tracking-widest">
             MIXMASTER v1.0 · PHASE 1.5
@@ -231,13 +237,14 @@ function MobileMenu({
             {col.title} <span className="text-charcoal-600">{col.titleEn}</span>
           </p>
           {col.items.map(item => (
-            <a key={item.href} href={item.href}
+            /* 用戶端換頁不會重新載入導覽列，選單必須自己關閉 */
+            <Link key={item.href} href={item.href} onClick={onClose}
                className="flex items-center gap-3 px-6 py-3 text-sm text-text-secondary
                           hover:text-neon-amber hover:bg-bg-tertiary transition-colors">
               <span className="text-base">{item.icon}</span>
               <span className="flex-1">{item.label}</span>
               <span className="text-[10px] text-charcoal-600 tracking-wider">{item.desc}</span>
-            </a>
+            </Link>
           ))}
         </div>
       ))}
@@ -255,11 +262,13 @@ function MobileMenu({
           <span>{theme === 'dark' ? '☀️' : '🌙'}</span>
           {theme === 'dark' ? '切換淺色模式' : '切換深色模式'}
         </button>
-        <a href="/docs" target="_blank" rel="noopener noreferrer"
-           className="flex items-center gap-3 px-6 py-3.5 text-sm text-text-secondary
-                      hover:text-neon-cyan hover:bg-bg-tertiary transition-colors">
-          <span>📖</span> API 文件 ↗
-        </a>
+        {!IS_STATIC && (
+          <a href="/docs" target="_blank" rel="noopener noreferrer"
+             className="flex items-center gap-3 px-6 py-3.5 text-sm text-text-secondary
+                        hover:text-neon-cyan hover:bg-bg-tertiary transition-colors">
+            <span>📖</span> API 文件 ↗
+          </a>
+        )}
       </div>
     </div>
   )
@@ -299,11 +308,11 @@ export default function Navbar() {
               { href: '/my-bar',  icon: '🍸', en: 'MY BAR' },
               { href: '/academy', icon: '🎓', en: 'ACADEMY' },
             ].map(link => (
-              <a key={link.href} href={link.href}
+              <Link key={link.href} href={link.href}
                  className="px-3 py-2 font-mono text-[11px] tracking-[0.15em] text-charcoal-500
                             hover:text-neon-amber transition-colors duration-200 uppercase">
                 <span className="mr-1">{link.icon}</span>{link.en}
-              </a>
+              </Link>
             ))}
 
             {/* Divider */}
@@ -361,12 +370,14 @@ export default function Navbar() {
 
             <AccountLink />
 
-            <a href="/docs" target="_blank" rel="noopener noreferrer"
-               className="ml-1 px-2.5 py-1 border border-charcoal-700 font-mono text-[10px]
-                          text-charcoal-500 hover:border-neon-cyan hover:text-neon-cyan
-                          transition-colors tracking-widest rounded-sm">
-              API ↗
-            </a>
+            {!IS_STATIC && (
+              <a href="/docs" target="_blank" rel="noopener noreferrer"
+                 className="ml-1 px-2.5 py-1 border border-charcoal-700 font-mono text-[10px]
+                            text-charcoal-500 hover:border-neon-cyan hover:text-neon-cyan
+                            transition-colors tracking-widest rounded-sm">
+                API ↗
+              </a>
+            )}
           </div>
 
           {/* Mobile Toggle */}

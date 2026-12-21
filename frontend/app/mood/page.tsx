@@ -1,6 +1,6 @@
 'use client';
 
-import { clientUrl } from '@/lib/api'
+import { loadRecipeData } from '@/lib/recipeData'
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 
@@ -230,9 +230,8 @@ export default function MoodPage() {
 
   /* Fetch all recipes once on mount */
   useEffect(() => {
-    fetch(clientUrl('/api/v1/recipes?limit=200'))
-      .then((res) => (res.ok ? res.json() : { items: [] }))
-      .then((data) => setAllRecipes(data.items ?? []))
+    loadRecipeData()
+      .then((data) => setAllRecipes(data.recipes as unknown as RecipeItem[]))
       .catch(() => setAllRecipes([]));
   }, []);
 

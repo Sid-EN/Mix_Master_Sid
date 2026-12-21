@@ -29,6 +29,7 @@ describe('loadIngredients', () => {
     expect(await loadIngredients()).toEqual([{
       id: 'tanqueray-gin', name: 'Tanqueray Gin', nameZh: '坦奎瑞琴酒',
       category: 'gin', abv: 47.3, colorHex: '#E8F4F8', flavorTags: ['juniper'],
+      subcategory: '', aroma: [], taste: [],
     }])
   })
 
@@ -37,6 +38,7 @@ describe('loadIngredients', () => {
     expect(await loadIngredients()).toEqual([{
       id: 'x', name: '', nameZh: '', category: 'other',
       abv: null, colorHex: null, flavorTags: [],
+      subcategory: '', aroma: [], taste: [],
     }])
   })
 
