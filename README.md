@@ -143,7 +143,7 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 - 🎨 **雙主題切換** — 暗色 Cyberpunk Speakeasy ／ 亮色 Luxury Lounge
 - ♿ **無障礙** — axe-core 全站 52 頁 0 違規（深淺兩主題皆是）；
   文字色階符合 WCAG AA、可見焦點樣式、跳至主要內容、尊重減少動態效果
-- 📱 **PWA 與完整離線** — 可主動下載全部配方，沒有網路也讀得到未曾造訪的頁面
+- 📱 **PWA 與完整離線** — 安裝後自動下載，沒有網路也讀得到未曾造訪的頁面
 - 🔗 **分享** — 權杖連結、QR code 與 SVG 下載
 - 🔍 **SEO** — 每頁獨立 metadata、Open Graph 預覽圖、配方結構化資料、sitemap
 - ✨ **頁面轉場動畫** + Skeleton Loading
@@ -322,7 +322,7 @@ bash start.sh                    # 前後端一起
 帳號與跨裝置同步功能則需要 PostgreSQL，由 [`docker-compose.yml`](docker-compose.yml) 提供。
 
 只有資料庫進容器，前後端仍直接跑在主機上。這是刻意的取捨：本專案每次改動
-要跑 447 項 pytest、397 項 Jest 與 199 項 Playwright，把前後端也裝進容器
+要跑 447 項 pytest、416 項 Jest 與 199 項 Playwright，把前後端也裝進容器
 會讓每次改一行程式都得等重建。部署平台也都自行從原始碼建置，不需要映像。
 
 ```bash
@@ -533,11 +533,15 @@ MixMaster 支援三種語言，透過 `I18nProvider` 實現客戶端國際化：
 MixMaster 是完整的 Progressive Web App：
 
 - **可安裝** — 支援「新增至主畫面」，獨立視窗模式 (`standalone`)
-- **離線支援** — Service Worker 快取策略：
-  - 靜態資源：Cache First
-  - API / 動態內容：Network First
-  - 導航：離線 Fallback 頁面
-- **快取版本** — `mixmaster-v1`，自動更新
+- **離線支援** — 展示版安裝後會在背景自動下載整個站台（約 2 MB），
+  之後沒有網路也能使用每一頁；未安裝也可在儀表板的「離線閱讀」手動下載。
+  iPhone／iPad 加入主畫面後需先連網開啟一次。
+- **快取策略**：
+  - 帶雜湊的 JS／CSS：Cache First
+  - 頁面、資料檔與 API：Network First；頁面與資料檔等待超過 3 秒即改用快取
+  - 沒有快取的頁面：離線 Fallback 頁面
+- **自動更新** — 建置期產生 `precache-manifest.json`，記錄每個檔案的內容雜湊，
+  改版後只補下載有變動的部分
 - **App Metadata** — 主題色 `#F5A623`，背景色 `#0A0A0F`
 - **圖示** — SVG + PNG (192px, 512px, maskable)
 
@@ -627,11 +631,11 @@ MixMaster 是完整的 Progressive Web App：
 | 資料完整性 | `tests/data/` | 16 | 材料與配方資料的隱含契約：slug 可解析、單位已知、值域合理 |
 | 引擎單元 | `tests/backend/test_balance_model.py` 等 | — | 單位換算、酸度、風味總量、家族判定、評分、替代品排序 |
 | API 整合 | `tests/backend/` | — | 全端點狀態碼、分頁、limit 邊界、404、CRUD、速率限制 |
-| 前端單元 | `frontend/__tests__/` | 340 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
+| 前端單元 | `frontend/__tests__/` | 416 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
 | 端對端 | `tests/e2e/` | 168 | 全頁面冒煙（含 console error 與失敗請求）、關鍵旅程、離線、無障礙 |
 | 跨實作一致性 | `tests/fixtures/` | — | 搜尋規則、單位換算、QR 編碼各有一份對照基準，防止前後端悄悄分歧 |
 
-後端合計 447 項、前端 397 項、E2E 199 項。
+後端合計 447 項、前端 416 項、E2E 199 項。
 
 無障礙另以 axe-core 掃描（`tests/e2e/a11y.spec.ts`，20 頁）；
 文字對比可用 `python3 scripts/check_contrast.py` 驗算。
@@ -661,8 +665,16 @@ node scripts/audit-reachability.mjs / /recipes /glossary
 # 逐頁檢查靜態版（GitHub Pages）是否真的能用。
 # 寫死 API 呼叫的頁面在本機與 CI 都正常——兩者都跑得起後端——
 # 部署上去卻只剩一行「載入失敗」。此檢查已納入 CI（靜態版檢查）。
-cd frontend && npm run build:static && python3 -m http.server 4321 --directory out &
-node scripts/audit-static-build.mjs / /compare/ /my-bar/ /tools/cost/
+# 必須以子路徑測試：在根路徑下，漏掉 /<repo> 前綴的連結也會通過。
+(cd frontend && NEXT_PUBLIC_BASE_PATH=/Mix_Master_Sid npm run build:static)
+mkdir -p /tmp/pages && cp -r frontend/out /tmp/pages/Mix_Master_Sid
+python3 -m http.server 4321 --directory /tmp/pages &
+AUDIT_BASE=http://127.0.0.1:4321/Mix_Master_Sid \
+  node scripts/audit-static-build.mjs / /compare/ /my-bar/ /tools/cost/
+
+# 安裝後真的關掉伺服器，逐頁確認離線可用（已納入 CI）。
+# Playwright 的 setOffline 擋不到 Service Worker 的請求，用它測會誤判為正常。
+node scripts/audit-offline.mjs frontend/out /Mix_Master_Sid
 ```
 
 ```bash
@@ -905,7 +917,7 @@ gh release create v2.6.1 --title "v2.6.1 — 簡述" --notes-file <(...)
 > 既有版本的 tag 與 Release 均已建立，可於
 > [Releases](https://github.com/Sid-EN/Mix_Master_Sid/releases) 檢視。
 
-**目前版本：`2.7.0`**
+**目前版本：`2.9.1`**
 
 ---
 
@@ -990,7 +1002,7 @@ curl http://localhost:8000/health
 <details>
 <summary><strong>Q: 可以離線使用嗎？</strong></summary>
 
-是的！MixMaster 是 PWA 應用程式，首次載入後靜態頁面可離線瀏覽。API 功能需要網路連線。
+是的！安裝為應用程式後會自動下載整個站台，之後不需網路即可使用；帳號、同步等需要後端的功能仍需連線。
 </details>
 
 <details>
