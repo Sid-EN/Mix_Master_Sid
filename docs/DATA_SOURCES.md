@@ -39,6 +39,10 @@ v2.10.0 起新增的資料一律附上來源；查不到來源的欄位寧可留
 - `ingredients.json`：`sources`（逐欄位）
 - `spirits_knowledge.json`：`sources`
 
+USDA 的數值取自官方提供下載的 SR Legacy 資料集，連結中的數字即 FDC ID。
+2026-12-21 檢查時，USDA 網站的食品明細頁對所有編號都回報載入錯誤；
+若連結打不開，可[下載資料集](https://fdc.nal.usda.gov/download-datasets/)後以 FDC ID 查詢。
+
 ## 3. 推算與估計的數值
 
 新增的原料以三個欄位說明每個數字從何而來：
