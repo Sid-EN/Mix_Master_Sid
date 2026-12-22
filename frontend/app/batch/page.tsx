@@ -6,7 +6,7 @@ import Link from 'next/link'
 import ComboBox from '@/components/ComboBox'
 import StaticModeNotice from '@/components/StaticModeNotice'
 import { IS_STATIC } from '@/lib/staticMode'
-import { userMessage } from '@/lib/errorMessage'
+import { isOfflineResponse, OfflineError, userMessage } from '@/lib/errorMessage'
 import { METHOD_ICON, METHOD_ZH } from '@/lib/method'
 import { formatAmount } from '@/lib/units'
 
@@ -94,7 +94,11 @@ function BatchCalculator() {
 
     const endpoint = mode === 'cocktail' ? `${API}/recipes?limit=500` : `${API}/prep?limit=100`
     fetch(endpoint, { cache: 'no-store' })
-      .then(r => { if (!r.ok) throw new Error('載入失敗'); return r.json() })
+      .then(r => {
+        if (isOfflineResponse(r)) throw new OfflineError()
+        if (!r.ok) throw new Error('載入失敗')
+        return r.json()
+      })
       .then(data => {
         if (mode === 'cocktail') setRecipes(data.items ?? [])
         else setPreps(data.items ?? [])

@@ -35,6 +35,27 @@ function isOpaque(message: string): boolean {
   return NETWORK_ERRORS.some(n => m.includes(n))
 }
 
+/** 與 public/sw.js 的 OFFLINE_DETAIL 相同 */
+export const OFFLINE_MESSAGE = '目前沒有網路連線，這項功能需要連線到伺服器'
+
+/**
+ * 是否為 Service Worker 在沒有網路、也沒有快取時代為產生的回應。
+ *
+ * 它是一般的 503，不會讓 fetch 拋錯，上面的網路錯誤判斷攔不到；
+ * 不分辨的話，離線時只能顯示「載入失敗，請稍後再試」，像是功能壞了。
+ */
+export function isOfflineResponse(res: Response): boolean {
+  return res.headers.get('x-mixmaster-offline') === '1'
+}
+
+/** 離線造成的失敗；訊息即 OFFLINE_MESSAGE */
+export class OfflineError extends Error {
+  constructor() {
+    super(OFFLINE_MESSAGE)
+    this.name = 'OfflineError'
+  }
+}
+
 /**
  * @param err      catch 到的東西（可能不是 Error）
  * @param fallback 說明「哪一個動作」失敗的訊息，例如「登入失敗」

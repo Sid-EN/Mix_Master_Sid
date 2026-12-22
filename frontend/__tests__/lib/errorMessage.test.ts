@@ -4,7 +4,36 @@
  * 先前各處直接顯示 err.message，網路失敗時使用者會在中文介面裡
  * 看到 "Failed to fetch"——既看不懂，也不知道該重試。
  */
-import { userMessage } from '@/lib/errorMessage'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { isOfflineResponse, OFFLINE_MESSAGE, OfflineError, userMessage } from '@/lib/errorMessage'
+
+/**
+ * 離線時 Service Worker 代為回應的 503（public/sw.js 的 networkFirst）。
+ * 頁面必須分得出它與伺服器錯誤，否則只能顯示「載入失敗，請稍後再試」。
+ */
+describe('離線回應', () => {
+  const response = (headers: Record<string, string>) =>
+    ({ headers: { get: (name: string) => headers[name.toLowerCase()] ?? null } }) as unknown as Response
+
+  it('認得 Service Worker 標明的離線回應', () => {
+    expect(isOfflineResponse(response({ 'x-mixmaster-offline': '1' }))).toBe(true)
+  })
+
+  it('伺服器自己回的錯誤不算離線', () => {
+    expect(isOfflineResponse(response({ 'content-type': 'application/json' }))).toBe(false)
+  })
+
+  it('OfflineError 的訊息原樣顯示給使用者', () => {
+    expect(userMessage(new OfflineError(), '清單載入失敗')).toBe(OFFLINE_MESSAGE)
+  })
+
+  it('與 Service Worker 使用相同的標頭與說明', () => {
+    const sw = readFileSync(join(__dirname, '..', '..', 'public', 'sw.js'), 'utf-8')
+    expect(sw).toContain("'X-MixMaster-Offline': '1'")
+    expect(sw).toContain(`const OFFLINE_DETAIL = '${OFFLINE_MESSAGE}'`)
+  })
+})
 
 describe('userMessage', () => {
   it.each([

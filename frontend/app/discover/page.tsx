@@ -10,8 +10,15 @@ import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useAuth } from '@/components/AuthContext'
 import { clientUrl } from '@/lib/api'
+import { isOfflineResponse, OfflineError } from '@/lib/errorMessage'
 import { IS_STATIC } from '@/lib/staticMode'
 import StaticModeNotice from '@/components/StaticModeNotice'
+
+/** 離線時說清楚是沒有網路，而不是籠統的載入失敗 */
+function ensureOk(res: Response) {
+  if (isOfflineResponse(res)) throw new OfflineError()
+  if (!res.ok) throw new Error('載入失敗')
+}
 
 type Tab = 'recipes' | 'creators' | 'feed'
 type Sort = 'recent' | 'rating' | 'name'
@@ -62,13 +69,13 @@ function DiscoverPageInner() {
     const params = new URLSearchParams({ sort, limit: '50' })
     if (query.trim()) params.set('q', query.trim())
     const res = await fetch(clientUrl(`/api/v1/discover/recipes?${params}`))
-    if (!res.ok) throw new Error('載入失敗')
+    ensureOk(res)
     setRecipes((await res.json()).items)
   }, [sort, query])
 
   const loadCreators = useCallback(async () => {
     const res = await fetch(clientUrl('/api/v1/discover/creators?limit=50'))
-    if (!res.ok) throw new Error('載入失敗')
+    ensureOk(res)
     setCreators((await res.json()).items)
   }, [])
 
@@ -84,7 +91,7 @@ function DiscoverPageInner() {
     if (!token) { setFeed([]); return }
     const res = await fetch(clientUrl('/api/v1/discover/feed?limit=50'),
       { headers: authHeaders() })
-    if (!res.ok) throw new Error('載入失敗')
+    ensureOk(res)
     setFeed((await res.json()).items)
   }, [token, authHeaders])
 
@@ -98,7 +105,9 @@ function DiscoverPageInner() {
       : tab === 'creators' ? Promise.all([loadCreators(), loadFollowing()])
       : loadFeed()
     work
-      .catch(() => { if (!cancelled) setError('資料載入失敗，請稍後再試') })
+      .catch(e => {
+        if (!cancelled) setError(e instanceof OfflineError ? e.message : '資料載入失敗，請稍後再試')
+      })
       .finally(() => { if (!cancelled) setLoading(false) })
     return () => { cancelled = true }
   }, [ready, tab, loadRecipes, loadCreators, loadFollowing, loadFeed])

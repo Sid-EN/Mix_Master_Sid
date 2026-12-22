@@ -284,12 +284,21 @@ async function routeDataHandler(event) {
   return (await networkWithFallback(event, giveUp, patience())) || Response.error();
 }
 
+/**
+ * 沒有網路也沒有快取時代為回應。
+ *
+ * 頁面看到的是一般的 503，分不出是沒網路還是伺服器出錯，只能顯示籠統的「載入失敗」。
+ * 以標頭標明是離線（lib/errorMessage.ts 的 isOfflineResponse），
+ * detail 則讓直接顯示伺服器訊息的地方也能說清楚。
+ */
+const OFFLINE_DETAIL = '目前沒有網路連線，這項功能需要連線到伺服器';
+
 async function networkFirst(event, slowMs) {
   return (
     (await networkWithFallback(event, () => findCached(event.request), slowMs, RUNTIME_CACHE)) ||
-    new Response('{"error":"offline"}', {
+    new Response(JSON.stringify({ error: 'offline', detail: OFFLINE_DETAIL }), {
       status: 503,
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'X-MixMaster-Offline': '1' },
     })
   );
 }
