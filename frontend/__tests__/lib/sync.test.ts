@@ -191,6 +191,63 @@ describe('syncOnLogin', () => {
   })
 })
 
+/**
+ * 登出、刪除帳號或變更密碼後，舊權杖已失效。
+ * 迴歸：刪除帳號後，登入當下那次同步仍以舊權杖上傳，得到 401。
+ */
+describe('取消同步', () => {
+  const puts = () => (global.fetch as jest.Mock).mock.calls
+    .filter(([, init]) => init?.method === 'PUT')
+
+  it('取得伺服器資料後才登出：不再上傳，也不寫回本機', async () => {
+    setLocal('my-bar', ['gin'])
+    const controller = new AbortController()
+    mockFetch(url => {
+      if (url.endsWith('/sync')) {
+        controller.abort()                          // 回應抵達前使用者已登出
+        return { favorites: { negroni: {} } }
+      }
+      return {}
+    })
+    const { pulled, pushed } = await syncOnLogin(TOKEN, controller.signal)
+    expect(puts()).toEqual([])
+    expect(pushed).toEqual([])
+    expect(pulled).toEqual([])
+    expect(localStorage.getItem('mixmaster-favorites')).toBeNull()
+  })
+
+  it('已取消時不發出任何請求', async () => {
+    setLocal('my-bar', ['gin'])
+    mockFetch(() => ({}))
+    const controller = new AbortController()
+    controller.abort()
+    expect(await syncOnLogin(TOKEN, controller.signal)).toEqual({ pulled: [], pushed: [] })
+    expect(await flushDirty(TOKEN, controller.signal)).toEqual([])
+    expect(global.fetch).not.toHaveBeenCalled()
+    // 沒送出的變更維持待同步，下次登入再上傳
+    expect(isDirty('my-bar')).toBe(true)
+  })
+
+  it('上傳途中登出：剩下的項目不再送出', async () => {
+    setLocal('my-bar', ['gin'])
+    setLocal('favorites', { negroni: {} })
+    const controller = new AbortController()
+    global.fetch = jest.fn(() => {
+      controller.abort()                            // 第一筆送出後使用者登出
+      return Promise.resolve({ ok: true, status: 200, json: async () => ({}) } as Response)
+    }) as any
+    await flushDirty(TOKEN, controller.signal)
+    expect(puts()).toHaveLength(1)
+  })
+
+  it('請求帶上取消訊號，進行中的也能中止', async () => {
+    mockFetch(() => ({}))
+    const controller = new AbortController()
+    await pushKey(TOKEN, 'my-bar', ['gin'], controller.signal)
+    expect((global.fetch as jest.Mock).mock.calls[0][1].signal).toBe(controller.signal)
+  })
+})
+
 describe('clearSyncState', () => {
   it('清除後所有本機資料重新視為待同步', async () => {
     setLocal('my-bar', ['gin'])

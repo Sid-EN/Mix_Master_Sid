@@ -630,11 +630,11 @@ MixMaster 是完整的 Progressive Web App：
 | 資料完整性 | `tests/data/` | 18 | 材料與配方資料的隱含契約：slug 可解析、單位已知、值域合理 |
 | 引擎單元 | `tests/backend/test_balance_model.py` 等 | — | 單位換算、酸度、風味總量、家族判定、評分、替代品排序 |
 | API 整合 | `tests/backend/` | — | 全端點狀態碼、分頁、limit 邊界、404、CRUD、速率限制 |
-| 前端單元 | `frontend/__tests__/` | 442 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
+| 前端單元 | `frontend/__tests__/` | 447 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
 | 端對端 | `tests/e2e/` | 202 | 全頁面冒煙（含 console error 與失敗請求）、關鍵旅程、離線、無障礙 |
 | 跨實作一致性 | `tests/fixtures/` | — | 搜尋規則、單位換算、QR 編碼各有一份對照基準，防止前後端悄悄分歧 |
 
-後端合計 467 項、前端 442 項、E2E 202 項。
+後端合計 467 項、前端 447 項、E2E 202 項。
 
 無障礙另以 axe-core 掃描（`tests/e2e/a11y.spec.ts`，20 頁）；
 文字對比可用 `python3 scripts/check_contrast.py` 驗算。

@@ -40,9 +40,15 @@ function writeLocal(key: SyncKey, value: unknown): void {
   }
 }
 
-async function authed(path: string, token: string, init: RequestInit = {}) {
+/*
+ * signal：登出、刪除帳號或變更密碼後，舊權杖已失效，進行中的同步必須停下。
+ * 否則剩下的上傳仍帶著舊權杖送出，只會得到 401，
+ * 變更密碼的情況下還可能在新權杖的同步之後才抵達。
+ */
+async function authed(path: string, token: string, init: RequestInit = {}, signal?: AbortSignal) {
   return fetch(clientUrl(path), {
     ...init,
+    signal,
     headers: {
       ...(init.body ? { 'Content-Type': 'application/json' } : {}),
       ...init.headers,
@@ -51,13 +57,16 @@ async function authed(path: string, token: string, init: RequestInit = {}) {
   })
 }
 
-/** 將單一項目寫入伺服器；失敗不拋出，避免打斷使用者操作。 */
-export async function pushKey(token: string, key: SyncKey, value: unknown): Promise<boolean> {
+/** 將單一項目寫入伺服器；失敗或已取消時不拋出，避免打斷使用者操作。 */
+export async function pushKey(
+  token: string, key: SyncKey, value: unknown, signal?: AbortSignal,
+): Promise<boolean> {
+  if (signal?.aborted) return false
   try {
     const res = await authed(`/api/v1/sync/${key}`, token, {
       method: 'PUT',
       body: JSON.stringify({ value }),
-    })
+    }, signal)
     return res.ok
   } catch {
     return false
@@ -65,9 +74,12 @@ export async function pushKey(token: string, key: SyncKey, value: unknown): Prom
 }
 
 /** 取得伺服器上的全部同步資料。 */
-export async function pullAll(token: string): Promise<Partial<Record<SyncKey, unknown>>> {
+export async function pullAll(
+  token: string, signal?: AbortSignal,
+): Promise<Partial<Record<SyncKey, unknown>>> {
+  if (signal?.aborted) return {}
   try {
-    const res = await authed('/api/v1/sync', token)
+    const res = await authed('/api/v1/sync', token, {}, signal)
     if (!res.ok) return {}
     return await res.json()
   } catch {
@@ -124,13 +136,14 @@ export function clearSyncState(): void {
 }
 
 /** 將本機所有有未同步變更的項目推送至伺服器。 */
-export async function flushDirty(token: string): Promise<SyncKey[]> {
+export async function flushDirty(token: string, signal?: AbortSignal): Promise<SyncKey[]> {
   const flushed: SyncKey[] = []
   for (const key of SYNCABLE_KEYS) {
+    if (signal?.aborted) break
     if (!isDirty(key)) continue
     const value = readLocal(key)
     if (value === undefined) continue
-    if (await pushKey(token, key, value)) {
+    if (await pushKey(token, key, value, signal)) {
       markSynced(key, value)
       flushed.push(key)
     }
@@ -147,18 +160,22 @@ export async function flushDirty(token: string): Promise<SyncKey[]> {
  * 刻意不做欄位級合併——各項資料形狀不一（陣列、字典、紀錄清單），
  * 通用的合併規則反而容易產生使用者無法預期的結果。
  */
-export async function syncOnLogin(token: string): Promise<{ pulled: SyncKey[]; pushed: SyncKey[] }> {
-  const remote = await pullAll(token)
+export async function syncOnLogin(
+  token: string, signal?: AbortSignal,
+): Promise<{ pulled: SyncKey[]; pushed: SyncKey[] }> {
+  const remote = await pullAll(token, signal)
   const pulled: SyncKey[] = []
   const pushed: SyncKey[] = []
 
   for (const key of SYNCABLE_KEYS) {
+    // 已登出：不再上傳，也不把前一位使用者的資料寫回本機
+    if (signal?.aborted) break
     const localValue = readLocal(key)
     const remoteValue = remote[key]
 
     // 本機有未上傳的變更時一律以本機為準，否則會覆寫使用者剛做的修改
     if (localValue !== undefined && isDirty(key)) {
-      if (await pushKey(token, key, localValue)) {
+      if (await pushKey(token, key, localValue, signal)) {
         markSynced(key, localValue)
         pushed.push(key)
       }

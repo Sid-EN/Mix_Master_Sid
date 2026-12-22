@@ -30,10 +30,12 @@ export default function SyncAgent() {
 
     let timer: ReturnType<typeof setTimeout> | null = null
     let disposed = false
+    // 登出或換權杖（變更密碼）時取消進行中的同步：舊權杖已失效，送出只會得到 401
+    const controller = new AbortController()
 
     const flush = () => {
       if (disposed) return
-      flushDirty(token).catch(() => {
+      flushDirty(token, controller.signal).catch(() => {
         /* 離線或伺服器暫時無回應；變更仍標記為未同步，下次再試 */
       })
     }
@@ -63,7 +65,7 @@ export default function SyncAgent() {
 
     // 登入當下先做一次合併（本機有未同步變更則上傳，否則取回伺服器資料），
     // 完成後才開始監聽後續變更，避免與其他同步路徑競態。
-    syncOnLogin(token)
+    syncOnLogin(token, controller.signal)
       .then(({ pulled, pushed }) => {
         if (disposed) return
         document.dispatchEvent(
@@ -76,6 +78,7 @@ export default function SyncAgent() {
 
     return () => {
       disposed = true
+      controller.abort()
       if (timer) clearTimeout(timer)
       localStorage.setItem = original
       localStorage.removeItem = originalRemove

@@ -111,6 +111,26 @@ describe('錯誤處理', () => {
   })
 })
 
+describe('登出', () => {
+  it('登入當下的同步還沒完成就登出：不以舊權杖上傳', async () => {
+    // 迴歸：註冊後立刻刪除帳號，取回伺服器資料後仍上傳本機變更，得到 401
+    localStorage.setItem('mixmaster-my-bar', '["gin"]')
+    let respond: (value: unknown) => void = () => undefined
+    global.fetch = jest.fn((url: unknown) => (String(url).endsWith('/sync')
+      ? new Promise(resolve => { respond = resolve })
+      : Promise.resolve({ ok: true, status: 200, json: async () => ({}) } as Response))) as any
+
+    const { rerender } = render(<SyncAgent />)
+    mockToken = null
+    rerender(<SyncAgent />)
+    await act(async () => { respond({ ok: true, status: 200, json: async () => ({}) }) })
+    await act(async () => { jest.advanceTimersByTime(2000) })
+
+    const puts = (global.fetch as jest.Mock).mock.calls.filter(c => c[1]?.method === 'PUT')
+    expect(puts).toEqual([])
+  })
+})
+
 describe('卸載', () => {
   it('卸載後不再發出請求', async () => {
     const { unmount } = render(<SyncAgent />)
