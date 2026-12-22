@@ -720,6 +720,7 @@ E2E（啟動前後端後跑 Playwright）。
 | `POST /api/v1/auth/forgot-password` | 申請重設連結 |
 | `POST /api/v1/auth/reset-password` | 以權杖設定新密碼 |
 | `PATCH /api/v1/auth/me` | 更新顯示名稱 |
+| `POST /api/v1/auth/delete-account` | 永久刪除帳號與所有資料（需密碼） |
 
 ### 使用者配方與分享
 

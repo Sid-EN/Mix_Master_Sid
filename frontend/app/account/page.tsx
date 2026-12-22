@@ -11,6 +11,7 @@ import { SYNC_EVENT } from '@/components/SyncAgent'
 import PasswordSettings from '@/components/PasswordSettings'
 import BackupSettings from '@/components/BackupSettings'
 import NotificationSettings from '@/components/NotificationSettings'
+import DeleteAccount from '@/components/DeleteAccount'
 import { userMessage } from '@/lib/errorMessage'
 
 type Mode = 'login' | 'register'
@@ -151,6 +152,14 @@ function AccountPageInner() {
         >
           登出
         </button>
+
+        <div className="h-10" />
+        <DeleteAccount
+          onDeleted={() => {
+            setPassword('')
+            setSyncNote('帳號已刪除。這台裝置上的資料仍保留在瀏覽器中。')
+          }}
+        />
         <div className="h-16" />
       </main>
     )

@@ -124,6 +124,10 @@ class UpdateProfileRequest(BaseModel):
     model_config = {"populate_by_name": True}
 
 
+class DeleteAccountRequest(BaseModel):
+    password: str = Field(..., max_length=128)
+
+
 @router.post("/change-password", response_model=TokenResponse, summary="變更密碼")
 async def change_password(
     body: ChangePasswordRequest,
@@ -209,3 +213,24 @@ async def update_profile(
     db.commit()
     db.refresh(user)
     return _to_out(user)
+
+
+@router.post("/delete-account", status_code=status.HTTP_204_NO_CONTENT, summary="刪除帳號")
+async def delete_account(
+    body: DeleteAccountRequest,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+) -> None:
+    """
+    永久刪除帳號與其所有資料：同步資料、配方與版本歷史、分享連結、
+    評分、留言、追蹤關係與推播訂閱，無法復原。
+
+    須再次輸入密碼，避免他人趁裝置未上鎖時刪除。
+    評分、留言與追蹤沒有掛在 User 的關聯上，由資料表的 ON DELETE CASCADE 移除。
+    """
+    if not verify_password(body.password, user.password_hash):
+        raise HTTPException(status.HTTP_400_BAD_REQUEST, detail="密碼不正確")
+    user_id = user.id
+    db.delete(user)
+    db.commit()
+    logger.info("帳號已刪除（id=%s）", user_id)

@@ -62,6 +62,33 @@ test.describe('帳號設定', () => {
     await expect(page.locator('section:has-text("帳號設定") p[role=alert]')).toContainText(/不正確/)
   })
 
+  test('刪除帳號後回到登入畫面，帳號無法再登入', async ({ page, request, errors }) => {
+    const email = uniqueEmail()
+    await registerVia(page, email, 'first-password')
+    await page.click('button:has-text("刪除帳號…")')
+    await page.locator('section:has-text("刪除帳號") input[type=password]').fill('first-password')
+    await page.click('button:has-text("永久刪除帳號")')
+
+    await expect(page.getByText('帳號已刪除')).toBeVisible({ timeout: 10_000 })
+    await expect(page.locator('button[role=tab][aria-selected="true"]')).toHaveText('登入')
+    const res = await request.post('/api/v1/auth/login', { data: { email, password: 'first-password' } })
+    expect(res.status(), '已刪除的帳號不應仍可登入').toBe(401)
+    assertClean(errors)
+  })
+
+  test('刪除帳號時密碼錯誤會提示且不刪除', async ({ page, request }) => {
+    const email = uniqueEmail()
+    await registerVia(page, email, 'first-password')
+    await page.click('button:has-text("刪除帳號…")')
+    await page.locator('section:has-text("刪除帳號") input[type=password]').fill('wrong-password')
+    await page.click('button:has-text("永久刪除帳號")')
+
+    await expect(page.locator('section:has-text("刪除帳號") p[role=alert]')).toContainText('密碼不正確')
+    await expect(page.getByText('我的帳號')).toBeVisible()
+    const res = await request.post('/api/v1/auth/login', { data: { email, password: 'first-password' } })
+    expect(res.status()).toBe(200)
+  })
+
   test('登出後表單回到登入模式', async ({ page }) => {
     await registerVia(page, uniqueEmail(), 'first-password')
     await page.click('text=登出')
