@@ -921,7 +921,7 @@ gh release create v2.6.1 --title "v2.6.1 — 簡述" --notes-file <(...)
 > 既有版本的 tag 與 Release 均已建立，可於
 > [Releases](https://github.com/Sid-EN/Mix_Master_Sid/releases) 檢視。
 
-**目前版本：`2.11.0`**
+**目前版本：`2.12.0`**
 
 ---
 
