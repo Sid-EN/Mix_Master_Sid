@@ -32,6 +32,22 @@ test.describe('Service Worker 離線快取', () => {
     expect((await request.get('/offline.html')).status()).toBe(200)
   })
 
+  test('離線清單涵蓋每一頁與其 JS、CSS', async ({ request }) => {
+    // 安裝後依此下載整個站台；少了它，沒看過的頁面離線時只會看到離線頁
+    const res = await request.get('/precache-manifest.json')
+    expect(res.status()).toBe(200)
+    const { files, build } = await res.json() as { files: [string][]; build?: string }
+    const urls = files.map(([url]) => url)
+    expect(build, '完整版以 build 判斷是否需要重新下載').toBeTruthy()
+    expect(urls).toEqual(expect.arrayContaining([
+      '', 'recipes', 'recipes/classic-negroni', 'prep', 'academy/spirits', 'tools/abv',
+      'glossary', 'offline.html', 'recipe-data.json',
+    ]))
+    expect(urls.some(url => url.startsWith('_next/static/chunks/')), '缺少 JS').toBe(true)
+    expect(urls.some(url => url.endsWith('.css')), '缺少 CSS').toBe(true)
+    expect(urls.filter(url => url.includes('[')), '動態路由應已展開').toEqual([])
+  })
+
   test('已造訪的配方頁在離線時仍可由快取提供', async ({ page, context }) => {
     test.skip(!(await serviceWorkerReady(page)),
       'Service Worker 僅於正式建置註冊，開發模式跳過')

@@ -1,23 +1,31 @@
 /**
  * 離線稽核：安裝後關掉網路，確認每一頁都還能用。
  *
- * 用法：node scripts/audit-offline.mjs <匯出目錄> [/<repo>]
+ * 用法：
+ *   靜態版：node scripts/audit-offline.mjs <匯出目錄> [/<repo>]
+ *   完整版：node scripts/audit-offline.mjs --upstream http://127.0.0.1:6880
  *
  * 為什麼自己開伺服器，而不用 Playwright 的 context.setOffline：
  * 後者擋不到 Service Worker 發出的請求，離線功能全壞時測試仍會通過。
  * 這裡直接把伺服器關掉，得到的才是使用者拔掉網路後的結果。
+ * 完整版由 next start 提供，改在前面架一層轉送，關掉轉送即等同斷網。
  */
-import { createServer } from 'node:http'
+import { createServer, request as forwardRequest } from 'node:http'
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
 import { chromium } from '@playwright/test'
 
-const [dir, base = ''] = process.argv.slice(2)
-if (!dir || !existsSync(join(dir, 'precache-manifest.json'))) {
+const args = process.argv.slice(2)
+const upstream = args[0] === '--upstream' && args[1] ? new URL(args[1]) : null
+const [dir, base = ''] = upstream ? [] : args
+if (!upstream && (!dir || !existsSync(join(dir, 'precache-manifest.json')))) {
   console.error('用法：node scripts/audit-offline.mjs <匯出目錄> [/<repo>]')
+  console.error('      node scripts/audit-offline.mjs --upstream <完整版網址>')
   console.error('目錄中須有 build:static 產生的 precache-manifest.json')
   process.exit(1)
 }
+// 靜態版的網址帶結尾斜線（trailingSlash: true），完整版沒有
+const slash = upstream ? '' : '/'
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
@@ -25,8 +33,24 @@ const TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 }
 
+/** 完整版：原樣轉給 next start */
+function forward(req, res) {
+  const out = forwardRequest({
+    host: upstream.hostname,
+    port: upstream.port,
+    path: req.url,
+    method: req.method,
+    headers: { ...req.headers, host: upstream.host },
+  }, response => {
+    res.writeHead(response.statusCode, response.headers)
+    response.pipe(res)
+  })
+  out.on('error', () => res.destroy())
+  req.pipe(out)
+}
+
 /** 模擬 GitHub Pages：站台在子路徑、目錄補斜線、找不到時回 404.html */
-const server = createServer((req, res) => {
+const server = createServer(upstream ? forward : (req, res) => {
   const { pathname } = new URL(req.url, 'http://localhost')
   const send = (status, file) => {
     res.writeHead(status, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream' })
@@ -50,9 +74,25 @@ const server = createServer((req, res) => {
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
 const site = `http://127.0.0.1:${server.address().port}${base}`
 
-const { files } = JSON.parse(readFileSync(join(dir, 'precache-manifest.json'), 'utf-8'))
-const pages = files.map(([url]) => url).filter(url => url === '' || url.endsWith('/'))
+async function upstreamManifest() {
+  const response = await fetch(`${site}/precache-manifest.json`)
+  if (!response.ok) {
+    console.error(`取不到完整版的離線清單：${response.status}`)
+    process.exit(1)
+  }
+  return response.json()
+}
+const { files, build } = upstream
+  ? await upstreamManifest()
+  : JSON.parse(readFileSync(join(dir, 'precache-manifest.json'), 'utf-8'))
+// 頁面：首頁、結尾斜線（靜態版）或沒有副檔名（完整版）
+const pages = files.map(([url]) => url).filter(url =>
+  url === '' || url.endsWith('/') || (!url.startsWith('_next/') && !/\.[a-z0-9]+$/i.test(url)))
 const problems = []
+if (upstream && !build) problems.push('完整版的離線清單缺少 build')
+if (upstream && !files.some(([url]) => url.startsWith('_next/static/'))) {
+  problems.push('完整版的離線清單沒有 JS 與 CSS')
+}
 const browser = await chromium.launch()
 
 /** 讓頁面以為自己是安裝後開啟的 */
@@ -63,9 +103,15 @@ const pretendInstalled = context => context.addInitScript(() => {
     : original(query)
 })
 
-const offlineCount = page => page.evaluate(async () => {
+/** 已下載的項目數，以及下載完成時記下的版本（只有完整版會記） */
+const offlineState = page => page.evaluate(async () => {
   const cache = await caches.open('mixmaster-offline')
-  return (await cache.keys()).filter(k => !k.url.endsWith('/__offline-meta__')).length
+  const keys = await cache.keys()
+  const meta = keys.find(k => k.url.endsWith('/__offline-meta__'))
+  return {
+    count: keys.length - (meta ? 1 : 0),
+    build: meta ? (await (await cache.match(meta)).json()).build : undefined,
+  }
 })
 
 const phone = { viewport: { width: 390, height: 844 } }
@@ -74,12 +120,14 @@ await pretendInstalled(installed)
 const first = await installed.newPage()
 await first.goto(`${site}/`, { waitUntil: 'networkidle' })
 
-let count = 0
-for (let waited = 0; waited < 90 && count < files.length; waited++) {
+// 完整版的清單只列檔案，數量到了不代表下載完畢；以完成時記下的版本為準
+const finished = state => state.count >= files.length && (!upstream || state.build === build)
+let state = { count: 0 }
+for (let waited = 0; waited < 180 && !finished(state); waited++) {
   await first.waitForTimeout(1000)
-  count = await offlineCount(first)
+  state = await offlineState(first)
 }
-if (count < files.length) problems.push(`安裝後未自動下載完整：${count} / ${files.length}`)
+if (!finished(state)) problems.push(`安裝後未自動下載完整：${state.count} / ${files.length}`)
 await first.close()
 
 // 未安裝的訪客：只在站內點過連結，沒有整頁載入過配方頁
@@ -87,8 +135,8 @@ const visitor = await browser.newContext(phone)
 const visit = await visitor.newPage()
 await visit.goto(`${site}/`, { waitUntil: 'networkidle' })
 await visit.evaluate(() => navigator.serviceWorker.ready.then(() => true))
-await visit.locator('a[href$="/glossary/"]').first().click()
-await visit.waitForURL('**/glossary/')
+await visit.locator(`a[href$="/glossary${slash}"]`).first().click()
+await visit.waitForURL(`**/glossary${slash}`)
 await visit.waitForTimeout(3000)
 await visit.close()
 
@@ -140,14 +188,14 @@ for (const font of ['Playfair Display', 'Inter', 'Fira Code']) {
 try {
   await app.goto(`${site}/`, { waitUntil: 'load' })
   await app.getByRole('button', { name: '☰' }).click({ timeout: 5000 })
-  await app.locator('nav a[href$="/random/"]').first().click({ timeout: 5000 })
-  await app.waitForURL('**/random/', { timeout: 15_000 })
+  await app.locator(`nav a[href$="/random${slash}"]`).first().click({ timeout: 5000 })
+  await app.waitForURL(`**/random${slash}`, { timeout: 15_000 })
 } catch {
   problems.push('離線時點選單沒有換頁')
 }
 
 const revisit = await visitor.newPage()
-await inspect(revisit, 'glossary/')
+await inspect(revisit, `glossary${slash}`)
 
 await browser.close()
 if (problems.length) {

@@ -4,6 +4,8 @@
  * - /shared/[token] 與 /recipes/mine/[slug]/versions：網址取決於執行期才存在的
  *   token 與配方，建置期無從得知
  * - proxy.ts：在伺服器上攔截請求，靜態站台沒有伺服器，Next 不支援兩者並存
+ * - /precache-manifest.json：完整版的離線清單。靜態版匯出後另由
+ *   finalise-static.mjs 依 out/ 產生附內容雜湊的同名清單
  *
  * 還原步驟由 build:static 以 `;` 串接，即使建置失敗也會執行。
  */
@@ -18,6 +20,7 @@ const parked = join(here, '..', '.parked-routes')
 const SERVER_ONLY = [
   join('app', 'shared'),
   join('app', 'recipes', 'mine', '[slug]'),
+  join('app', 'precache-manifest.json'),
   'proxy.ts',
 ]
 

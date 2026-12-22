@@ -353,9 +353,11 @@ self.addEventListener('notificationclick', (event) => {
    下載整個站台，之後即使沒有網路也讀得到未曾造訪的頁面。
    安裝為應用程式時自動進行，也可由使用者在儀表板主動下載。
 
-   靜態版的清單由建置期產生（precache-manifest.json），每個檔案附上內容雜湊：
-   已有且相同的略過，因此中斷後能接續、改版後只補差異。
-   完整版沒有清單，由頁面傳入網址，再從 HTML 找出所需的 JS 與 CSS。 */
+   兩種版本都依建置期產生的清單（precache-manifest.json）下載：
+   - 靜態版的每個檔案附上內容雜湊：已有且相同的略過，因此中斷後能接續、改版後只補差異。
+   - 完整版的頁面在建置期還沒產生、算不出雜湊，改以整份清單的 build 判斷：
+     與上次下載完成時相同就整份略過，不同就重新下載頁面；
+     檔名帶雜湊的 JS 與 CSS 內容不會變，已有的仍略過。 */
 
 async function readMeta() {
   const saved = await caches.match(OFFLINE_META, { cacheName: OFFLINE_CACHE });
@@ -375,15 +377,21 @@ async function hashOf(buffer) {
     .slice(0, 16);
 }
 
-/** 取得一個檔案並存入離線快取；回傳它還需要的資源（僅完整版的 HTML 會有）。 */
+/**
+ * 取得一個檔案並存入離線快取；回傳它還需要的資源（僅完整版的 HTML 會有）。
+ *
+ * 完整版的清單已列出全部 JS 與 CSS，從 HTML 找資源只是保險：
+ * 清單漏列時，至少頁面本身引用到的不會缺。
+ */
 async function downloadOne(cache, { url, rev }) {
-  if (rev) {
-    const existing = await cache.match(url);
-    if (existing && existing.headers.get('x-offline-rev') === rev) return [];
-  }
-
   // 檔名帶雜湊的資源內容不會變；其餘必須跳過 HTTP 快取，確保存進去的是最新內容
   const immutable = url.startsWith(path('/_next/static/'));
+
+  if (rev || immutable) {
+    const existing = await cache.match(url);
+    if (existing && (!rev || existing.headers.get('x-offline-rev') === rev)) return [];
+  }
+
   const response = await fetch(url, { cache: immutable ? 'default' : 'reload' });
   if (!response.ok) throw new Error(`${response.status} ${url}`);
 
@@ -404,11 +412,11 @@ let cancelDownload = false;
 const watchers = new Set();
 
 /** 同時只跑一份；安裝後的自動下載與手動按下的下載會共用同一份進度。 */
-function downloadForOffline(urls, reply) {
+function downloadForOffline(reply) {
   watchers.add(reply);
   if (!activeDownload) {
     cancelDownload = false;
-    activeDownload = runDownload(urls, (message) => watchers.forEach((w) => w(message)))
+    activeDownload = runDownload((message) => watchers.forEach((w) => w(message)))
       .finally(() => {
         activeDownload = null;
         watchers.clear();
@@ -417,23 +425,26 @@ function downloadForOffline(urls, reply) {
   return activeDownload;
 }
 
-async function runDownload(urls, report) {
+async function runDownload(report) {
   let done = 0;
   let failed = 0;
   let total = 0;
   try {
-    await writeMeta({ wanted: true });
+    const meta = await readMeta();
+    // 保留上次下載完成的 build：這次若中途失敗，下次仍知道哪一版是完整的
+    await writeMeta({ ...meta, wanted: true });
 
-    let queue;
-    if (urls) {
-      queue = urls.map((url) => ({ url }));
-    } else {
-      const response = await fetch(OFFLINE_MANIFEST, { cache: 'no-cache' });
-      if (!response.ok) throw new Error('找不到離線清單');
-      const { files } = await response.json();
-      queue = files.map(([url, rev]) => ({ url: path(`/${url}`), rev }));
-    }
+    const response = await fetch(OFFLINE_MANIFEST, { cache: 'no-cache' });
+    if (!response.ok) throw new Error('找不到離線清單');
+    const { files, build } = await response.json();
+    const queue = files.map(([url, rev]) => ({ url: path(`/${url}`), rev }));
     total = queue.length;
+
+    // 完整版：這一版已完整下載過。每次開啟都會呼叫，不能每次都重抓上百頁
+    if (build && meta && meta.build === build) {
+      report({ type: 'OFFLINE_DONE', done: total, total, failed: 0 });
+      return;
+    }
 
     const cache = await caches.open(OFFLINE_CACHE);
     const wanted = new Set([OFFLINE_META, ...queue.map((item) => item.url)]);
@@ -461,6 +472,7 @@ async function runDownload(urls, report) {
     if (failed === 0 && !cancelDownload) {
       const stale = (await cache.keys()).filter((k) => !wanted.has(new URL(k.url).pathname));
       await Promise.all(stale.map((k) => cache.delete(k)));
+      if (build) await writeMeta({ wanted: true, build });
     }
   } catch {
     failed++;
@@ -494,7 +506,7 @@ self.addEventListener('message', (event) => {
   };
 
   if (data.type === 'DOWNLOAD_OFFLINE') {
-    event.waitUntil(downloadForOffline(Array.isArray(data.urls) ? data.urls : null, reply));
+    event.waitUntil(downloadForOffline(reply));
   } else if (data.type === 'OFFLINE_STATUS') {
     event.waitUntil(offlineStatus(reply));
   } else if (data.type === 'CLEAR_OFFLINE') {

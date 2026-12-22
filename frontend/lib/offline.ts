@@ -7,9 +7,10 @@
  *
  * 下載的內容存在獨立的快取，不會被執行期快取的淘汰機制清掉——
  * 特意下載的東西不該因為多逛了幾頁就消失。
+ *
+ * 要下載哪些檔案由建置期產生的清單決定（precache-manifest.json），兩種版本相同：
+ * 靜態版見 scripts/finalise-static.mjs，完整版見 app/precache-manifest.json/route.ts。
  */
-import { IS_STATIC } from './staticMode'
-
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
 export interface OfflineProgress {
@@ -76,34 +77,12 @@ export async function offlineCount(): Promise<number | null> {
 }
 
 /**
- * 要下載的網址清單（完整版用；靜態版改用建置期產生的清單）。
- *
- * 配方詳情頁與其資料檔；靜態版的路徑帶結尾斜線（trailingSlash: true），
- * 少了它 GitHub Pages 會回 301 而存進快取的是重新導向，離線時打不開。
- */
-export function offlineUrls(slugs: string[], trailingSlash: boolean): string[] {
-  const suffix = trailingSlash ? '/' : ''
-  return [
-    `${BASE_PATH}/`,
-    `${BASE_PATH}/recipes${suffix}`,
-    `${BASE_PATH}/search-index.json`,
-    `${BASE_PATH}/recipes-summary.json`,
-    `${BASE_PATH}/recipe-data.json`,
-    `${BASE_PATH}/ingredients.json`,
-    ...slugs.map(slug => `${BASE_PATH}/recipes/${slug}${suffix}`),
-  ]
-}
-
-/**
- * 開始下載，並在過程中回報進度。
+ * 下載整個站台，並在過程中回報進度。
  *
  * 分批抓取而非一次全部併發：一口氣送出上百個請求會拖垮行動網路，
  * 也會讓進度顯示變成毫無資訊的「等待中」。
- *
- * urls 為 null 時由 Service Worker 讀取靜態版的清單，下載整個站台。
  */
 export async function downloadOffline(
-  urls: string[] | null,
   onProgress: (p: OfflineProgress) => void,
 ): Promise<OfflineProgress> {
   const worker = await activeWorker()
@@ -124,7 +103,7 @@ export async function downloadOffline(
       onProgress(progress)
       if (progress.finished) resolve(progress)
     }
-    worker.postMessage({ type: 'DOWNLOAD_OFFLINE', urls }, [channel.port2])
+    worker.postMessage({ type: 'DOWNLOAD_OFFLINE' }, [channel.port2])
   })
 }
 
@@ -136,12 +115,12 @@ export async function downloadOffline(
  * 使用者清除過離線內容則不再自動下載。
  */
 export async function ensureOffline(installed = isStandalone()): Promise<void> {
-  if (!IS_STATIC || !isSupported() || !navigator.onLine) return
+  if (!isSupported() || !navigator.onLine) return
   const status = await offlineStatus()
   if (!status || !(status.wanted ?? installed)) return
   // 請瀏覽器在空間不足時不要清掉；不支援或被拒絕都不影響下載
   if (installed) navigator.storage?.persist?.().catch(() => undefined)
-  await downloadOffline(null, () => undefined)
+  await downloadOffline(() => undefined)
 }
 
 /**

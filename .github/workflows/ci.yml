@@ -285,6 +285,7 @@ jobs:
           done
 
       - name: 建置並啟動前端
+        id: frontend
         working-directory: frontend
         env:
           # 後端固定綁在 IPv4；讓前端與 rewrite 代理都直接指向 127.0.0.1，
@@ -302,6 +303,11 @@ jobs:
         env:
           E2E_BASE_URL: http://127.0.0.1:6880
         run: npx playwright test --project=chromium
+
+      # E2E 失敗時照樣執行，兩邊的結果都看得到
+      - name: 離線檢查（安裝後關閉連線，逐頁開啟）
+        if: ${{ !cancelled() && steps.frontend.outcome == 'success' }}
+        run: node scripts/audit-offline.mjs --upstream http://127.0.0.1:6880
 
       - name: 伺服器輸出
         if: always()

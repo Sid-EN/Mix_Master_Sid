@@ -530,15 +530,17 @@ MixMaster 支援三種語言，透過 `I18nProvider` 實現客戶端國際化：
 MixMaster 是完整的 Progressive Web App：
 
 - **可安裝** — 支援「新增至主畫面」，獨立視窗模式 (`standalone`)
-- **離線支援** — 展示版安裝後會在背景自動下載整個站台（約 2 MB），
+- **離線支援** — 安裝為應用程式後會在背景自動下載整個站台（約 2 MB），
   之後沒有網路也能使用每一頁；未安裝也可在儀表板的「離線閱讀」手動下載。
+  展示版與完整版相同，完整版只有帳號、同步、配方引擎與探索等需要伺服器的功能仍須連網。
   iPhone／iPad 加入主畫面後需先連網開啟一次。
 - **快取策略**：
   - 帶雜湊的 JS／CSS：Cache First
   - 頁面、資料檔與 API：Network First；頁面與資料檔等待超過 3 秒即改用快取
   - 沒有快取的頁面：離線 Fallback 頁面
-- **自動更新** — 建置期產生 `precache-manifest.json`，記錄每個檔案的內容雜湊，
-  改版後只補下載有變動的部分
+- **自動更新** — 建置期產生 `precache-manifest.json`：展示版記錄每個檔案的內容雜湊，
+  改版後只補下載有變動的部分；完整版記錄這一版的識別碼，改版後重新下載頁面，
+  檔名帶雜湊的 JS 與 CSS 已有的就略過
 - **App Metadata** — 主題色 `#F5A623`，背景色 `#0A0A0F`
 - **圖示** — SVG + PNG (192px, 512px, maskable)
 
@@ -625,14 +627,14 @@ MixMaster 是完整的 Progressive Web App：
 
 | 層級 | 位置 | 數量 | 說明 |
 |---|---|---|---|
-| 資料完整性 | `tests/data/` | 16 | 材料與配方資料的隱含契約：slug 可解析、單位已知、值域合理 |
+| 資料完整性 | `tests/data/` | 18 | 材料與配方資料的隱含契約：slug 可解析、單位已知、值域合理 |
 | 引擎單元 | `tests/backend/test_balance_model.py` 等 | — | 單位換算、酸度、風味總量、家族判定、評分、替代品排序 |
 | API 整合 | `tests/backend/` | — | 全端點狀態碼、分頁、limit 邊界、404、CRUD、速率限制 |
-| 前端單元 | `frontend/__tests__/` | 420 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
-| 端對端 | `tests/e2e/` | 168 | 全頁面冒煙（含 console error 與失敗請求）、關鍵旅程、離線、無障礙 |
+| 前端單元 | `frontend/__tests__/` | 438 | lib 純函式與元件；含同步、登入、收藏、搜尋、QR、口味統計 |
+| 端對端 | `tests/e2e/` | 202 | 全頁面冒煙（含 console error 與失敗請求）、關鍵旅程、離線、無障礙 |
 | 跨實作一致性 | `tests/fixtures/` | — | 搜尋規則、單位換算、QR 編碼各有一份對照基準，防止前後端悄悄分歧 |
 
-後端合計 447 項、前端 420 項、E2E 199 項。
+後端合計 467 項、前端 438 項、E2E 202 項。
 
 無障礙另以 axe-core 掃描（`tests/e2e/a11y.spec.ts`，20 頁）；
 文字對比可用 `python3 scripts/check_contrast.py` 驗算。
@@ -672,6 +674,8 @@ AUDIT_BASE=http://127.0.0.1:4321/Mix_Master_Sid \
 # 安裝後真的關掉伺服器，逐頁確認離線可用（已納入 CI）。
 # Playwright 的 setOffline 擋不到 Service Worker 的請求，用它測會誤判為正常。
 node scripts/audit-offline.mjs frontend/out /Mix_Master_Sid
+# 完整版：對執行中的 next start 檢查（在前面架一層轉送，檢查時關掉轉送）
+node scripts/audit-offline.mjs --upstream http://127.0.0.1:6880
 ```
 
 ```bash
