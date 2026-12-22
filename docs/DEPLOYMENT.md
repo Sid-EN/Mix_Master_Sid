@@ -2,10 +2,10 @@
 
 本專案有兩種部署形態，共用同一份程式碼，以建置期的環境變數區分。
 
-| 形態 | 平台 | 功能 | 現況 |
-|---|---|---|---|
-| **公開展示版** | GitHub Pages | 靜態內容 | ✅ 已設定 |
-| **完整版** | Vercel + Render + Neon | 全部 | ⬜ 設定已備妥，待建立帳號 |
+| 形態 | 平台 | 網址 | 功能 | 現況 |
+|---|---|---|---|---|
+| **公開展示版** | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 靜態內容 | ✅ 已上線 |
+| **完整版** | Vercel + Render + Neon | <https://mix-master-sid.vercel.app> | 全部 | ✅ 已上線（後端 `https://mixmaster-api.onrender.com`） |
 
 ---
 
