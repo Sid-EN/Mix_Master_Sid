@@ -105,7 +105,7 @@ Add New → Project → 匯入本 repo，**Root Directory 設為 `frontend`**
 |---|---|
 | `API_BASE_URL` | Render 的網址，例如 `https://mixmaster-api.onrender.com` |
 | `PROXY_SECRET` | 與 Render 後台的同名變數相同 |
-| `NEXT_PUBLIC_SITE_URL` | 前端網址，用於 sitemap 與分享預覽 |
+| `NEXT_PUBLIC_SITE_URL` | 前端網址，用於 sitemap 與分享預覽。未設定時改用 Vercel 提供的正式網域 `VERCEL_PROJECT_PRODUCTION_URL`（專案須允許存取系統環境變數；有自訂網域時取最短的一個） |
 
 `NEXT_PUBLIC_STATIC_MODE` **不要設定**，否則會建置成展示版。
 `API_BASE_URL` 於建置時寫入，變更後需重新部署才會生效。

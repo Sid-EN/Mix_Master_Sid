@@ -22,11 +22,30 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || ''
  * Open Graph 的 url 與 image 必須是絕對路徑，社群平台才抓得到——
  * 相對路徑會讓分享預覽變成空白。靜態版與完整版的網域不同，
  * 因此由建置期環境變數決定。
+ *
+ * 在 Vercel 上未設定 NEXT_PUBLIC_SITE_URL 時，改用平台提供的正式網域
+ * VERCEL_PROJECT_PRODUCTION_URL（不含 https://），否則 sitemap、robots.txt
+ * 與分享預覽都會指向 localhost。只在伺服器端與建置期讀取，瀏覽器端沒有這個值。
  */
-export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (BASE_PATH ? `https://sid-en.github.io${BASE_PATH}` : 'http://localhost:6880')
-).replace(/\/$/, '')
+type SiteEnv = Partial<Record<
+  'NEXT_PUBLIC_SITE_URL' | 'VERCEL_PROJECT_PRODUCTION_URL' | 'NEXT_PUBLIC_BASE_PATH', string>>
+
+// 逐一寫出 process.env.X：Next 只會替字面寫出的 NEXT_PUBLIC_* 代入建置期的值
+export function resolveSiteUrl(env: SiteEnv = {
+  NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+  VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL,
+  NEXT_PUBLIC_BASE_PATH: process.env.NEXT_PUBLIC_BASE_PATH,
+}): string {
+  const basePath = env.NEXT_PUBLIC_BASE_PATH || ''
+  const vercel = env.VERCEL_PROJECT_PRODUCTION_URL
+  return (
+    env.NEXT_PUBLIC_SITE_URL ||
+    (vercel ? `https://${vercel}` : '') ||
+    (basePath ? `https://sid-en.github.io${basePath}` : 'http://localhost:6880')
+  ).replace(/\/$/, '')
+}
+
+export const SITE_URL = resolveSiteUrl()
 
 /** 站內路徑轉為含 basePath 的絕對網址 */
 export function absoluteUrl(path = '/'): string {

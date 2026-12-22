@@ -6,7 +6,31 @@
  * 2. 頁面一旦自行宣告 openGraph，就不會繼承根層的分享預覽圖。
  * 兩者都不會有錯誤訊息，只會讓搜尋結果與分享預覽悄悄變差。
  */
-import { OG_IMAGE, SITE_NAME, absoluteUrl, pageMetadata, recipeJsonLd, summarise } from '@/lib/seo'
+import { OG_IMAGE, SITE_NAME, absoluteUrl, pageMetadata, recipeJsonLd, resolveSiteUrl, summarise } from '@/lib/seo'
+
+describe('resolveSiteUrl', () => {
+  it('優先採用明確設定的網址，並去掉結尾斜線', () => {
+    expect(resolveSiteUrl({
+      NEXT_PUBLIC_SITE_URL: 'https://example.com/',
+      VERCEL_PROJECT_PRODUCTION_URL: 'mix.vercel.app',
+    })).toBe('https://example.com')
+  })
+
+  it('Vercel 上未設定時改用平台的正式網域', () => {
+    // 迴歸：完整版的 sitemap 與 robots.txt 曾指向 localhost
+    expect(resolveSiteUrl({ VERCEL_PROJECT_PRODUCTION_URL: 'mix-master-sid.vercel.app' }))
+      .toBe('https://mix-master-sid.vercel.app')
+  })
+
+  it('GitHub Pages 依 basePath 推得網址', () => {
+    expect(resolveSiteUrl({ NEXT_PUBLIC_BASE_PATH: '/Mix_Master_Sid' }))
+      .toBe('https://sid-en.github.io/Mix_Master_Sid')
+  })
+
+  it('本機開發退回 localhost', () => {
+    expect(resolveSiteUrl({})).toBe('http://localhost:6880')
+  })
+})
 
 describe('absoluteUrl', () => {
   it('產生絕對網址', () => {
