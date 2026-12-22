@@ -251,8 +251,9 @@
       "highball"
     ],
     "iba": false,
-    "story": "琴湯尼的歷史可追溯至十九世紀英國殖民印度時期，英國軍官為了服用抗瘧疾的奎寧（通寧水的主要成分），將苦澀的藥水與琴酒混合飲用。這個出於實用目的的組合，意外創造了史上最受歡迎的長飲調酒，從殖民地酒吧流傳到全世界。",
-    "origin": "British India, 1850s",
+    "story": "琴湯尼源自十九世紀駐守英屬印度的英國軍官。十八世紀時，蘇格蘭醫師 George Cleghorn 研究如何以治療瘧疾的奎寧來預防這種疾病；軍官們在含有奎寧的通寧水裡加入糖與琴酒，讓這帖藥更容易入口，這杯調酒就此誕生。琴酒與通寧水的比例各家不同，多數配方介於 1:1 到 1:3 之間，通常以萊姆片或萊姆角裝飾。",
+    "storySource": "https://en.wikipedia.org/wiki/Gin_and_tonic",
+    "origin": "British India, 19th century",
     "flavorProfile": {
       "primaryFlavors": [
         "juniper",
@@ -476,8 +477,9 @@
       "stirred"
     ],
     "iba": false,
-    "story": "梅斯卡爾尼格羅尼是 2000 年代精釀調酒復興浪潮中的產物，當梅斯卡爾從墨西哥瓦哈卡的傳統蒸餾酒躍升為全球調酒師的新寵時，將其代入尼格羅尼的等比配方成為自然而然的實驗。煙燻風味與 Campari 的苦橙意外地產生了迷人的化學反應。",
-    "origin": "USA/Mexico, 2000s",
+    "story": "沒有人記得第一杯梅斯卡爾尼格羅尼是誰調的。Punch 為此訪問了多位調酒師：Death & Co. 的 Phil Ward 並未宣稱是自己首創，Joaquín Simó 則記得在 Death & Co. 開業初期就喝過。到了 2009 年，這杯酒已是調酒師圈子人人知道的配方。Simó 認為它是 2000 年代末自然演變的結果：苦味的尼格羅尼與常帶煙燻味的梅斯卡爾同時走紅，而尼格羅尼等比例的結構讓梅斯卡爾替換琴酒輕而易舉，也容易在各家酒吧複製流傳。",
+    "storySource": "https://punchdrink.com/articles/mezcal-negronis-world-cocktail-recipe/",
+    "origin": "USA, late 2000s",
     "flavorProfile": {
       "primaryFlavors": [
         "smoke",
@@ -1103,82 +1105,6 @@
     "ibaUrl": "https://iba-world.com/iba-cocktail/last-word/"
   },
   {
-    "id": "corpse-reviver-2",
-    "slug": "corpse-reviver-2",
-    "type": "classic",
-    "nameEn": "Corpse Reviver #2",
-    "nameZh": "殭屍復活者二號",
-    "method": "shake",
-    "glassType": "coupe",
-    "difficulty": 3,
-    "balanceScore": 91.0,
-    "grade": "A",
-    "description": "The legendary hangover cure from the Savoy. Four equal parts with an absinthe rinse.",
-    "descriptionZh": "薩佛伊飯店的傳奇解酒方。四等份加上苦艾酒潤杯。",
-    "ingredients": [
-      {
-        "slug": "tanqueray-gin",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "triple-sec",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "fresh-lemon-juice",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "dry-vermouth",
-        "amount": 0.75,
-        "unit": "oz"
-      }
-    ],
-    "steps": [
-      "取一個 Coupe 杯，加入少量苦艾酒潤杯，旋轉覆蓋杯壁後倒掉。",
-      "在 Shaker 中加入足量冰塊。",
-      "量入琴酒 ¾ oz、橙酒 ¾ oz、檸檬汁 ¾ oz、不甜香艾酒 ¾ oz。",
-      "用力搖盪 12 秒至充分冷卻。",
-      "雙重過濾倒入潤過苦艾酒的 Coupe 杯。",
-      "以橙皮捲裝飾。"
-    ],
-    "garnish": "橙皮捲（Orange Twist）",
-    "tags": [
-      "classic",
-      "gin",
-      "equal-parts",
-      "vintage"
-    ],
-    "iba": true,
-    "story": "殭屍復活者二號出自 1930 年 Harry Craddock 在倫敦薩佛伊飯店（The Savoy）出版的經典著作《The Savoy Cocktail Book》。書中 Craddock 幽默地警告：「連續喝四杯就能讓殭屍再次倒下。」這杯酒屬於「殭屍復活者」系列——一類專門設計用來治療宿醉的調酒。二號是系列中最著名的版本，苦艾酒潤杯帶來的茴香餘韻是它的標誌性特徵。在二十一世紀的調酒復興運動中，它重新獲得了應有的經典地位。",
-    "origin": "England (London), 1930s",
-    "flavorProfile": {
-      "primaryFlavors": [
-        "citrus",
-        "anise",
-        "herbal"
-      ],
-      "acid": 0.65,
-      "sweet": 0.45,
-      "bitter": 0.15,
-      "punch": 0.55,
-      "description": "檸檬的明亮酸度與橙酒的柑橘甜韻並駕齊驅，不甜香艾酒增添草本深度，苦艾酒潤杯留下若有似無的茴香尾韻。"
-    },
-    "glassImage": "🍸",
-    "tips": "苦艾酒潤杯只需極少量——用噴霧瓶噴灑杯內是最精準的做法。四種等量材料的品質同等重要，任何一種劣質材料都會暴露無遺。搖盪後立即飲用，這杯酒在最冰涼的狀態下風味最佳。",
-    "pairings": [
-      "英式早午餐拼盤",
-      "煙燻鮭魚班尼迪克蛋",
-      "帕馬森起司薄片",
-      "杏仁可頌"
-    ],
-    "ibaCategory": "contemporary",
-    "ibaUrl": "https://iba-world.com/iba-cocktail/corpse-reviver-2/"
-  },
-  {
     "id": "jungle-bird",
     "slug": "jungle-bird",
     "type": "classic",
@@ -1778,8 +1704,9 @@
       "intermediate"
     ],
     "iba": false,
-    "story": "多倫多雞尾酒首次出現在 1922 年 Robert Vermeire 的《Cocktails: How to Mix Them》中，以加拿大城市命名，暗示使用加拿大威士忌。這杯酒在很長一段時間裡鮮為人知，直到二十一世紀雞尾酒復興運動中，Fernet-Branca 在調酒界的人氣爆發（尤其在舊金山的調酒師圈子裡，Fernet 幾乎成為行業暗語），Toronto 才被重新挖掘出來。它本質上是一杯用 Fernet 替換部分苦精的 Old Fashioned，但那一小份量的 Fernet 帶來了驚人的複雜度。",
-    "origin": "Canada/Europe, 1922",
+    "story": "這杯酒最早以「Fernet Cocktail」之名，記載於 Robert Vermeire 1922 年版的《Cocktails: How to Mix Them》，當時是干邑或裸麥威士忌搭配等量的 Fernet-Branca。名稱取自加拿大城市多倫多。今日的做法以裸麥威士忌為基底，只加少量 Fernet-Branca，再以糖或糖漿與安格仕苦精調和，用柳橙片或橙皮裝飾。",
+    "storySource": "https://en.wikipedia.org/wiki/Toronto_(cocktail)",
+    "origin": "First recorded 1922",
     "flavorProfile": {
       "primaryFlavors": [
         "menthol",
@@ -2573,8 +2500,8 @@
     "difficulty": 1,
     "balanceScore": 91.0,
     "grade": "A",
-    "description": "Raymond Chandler's cocktail of choice. Gin and lime — crisp, clean, and devastatingly simple.",
-    "descriptionZh": "Raymond Chandler 的最愛。琴酒與萊姆——清脆、乾淨、簡單到令人折服。",
+    "description": "The cocktail quoted in Raymond Chandler's The Long Goodbye. Gin and lime — crisp, clean, and devastatingly simple.",
+    "descriptionZh": "Raymond Chandler 小說《漫長的告別》裡的那杯酒。琴酒與萊姆——清脆、乾淨、簡單到令人折服。",
     "ingredients": [
       {
         "slug": "tanqueray-gin",
@@ -2607,8 +2534,8 @@
       "beginner"
     ],
     "iba": false,
-    "story": "琴蕾的起源與英國皇家海軍的壞血病預防有關。十九世紀後期，海軍軍醫 Thomas Gimlette 爵士據說鼓勵水手們將配給的琴酒與 Rose's 萊姆汁混合飲用，以確保他們攝取足夠的維他命 C。Raymond Chandler 在 1953 年的偵探小說《漫長的告別》中寫道：「一杯真正的琴蕾應該是一半琴酒、一半 Rose's 萊姆汁，別無他物。」現代版本使用新鮮萊姆汁取代了 Rose's，讓這杯酒從甜膩的懷舊飲品變成了清爽優雅的經典。",
-    "origin": "British Royal Navy, late 1800s",
+    "story": "Gimlet 的名稱有幾種說法。最直接的解釋是來自鑽小孔用的手鑽（gimlet）；另一說認為英國皇家海軍軍醫 Thomas Gimlette 爵士推出這杯酒，好讓同袍服用萊姆汁預防壞血病，但他的訃聞與名人錄都沒有提到這件事。1930 年的《The Savoy Cocktail Book》以琴酒與萊姆甘露各半調製；Raymond Chandler 在 1953 年的小說《漫長的告別》中也寫道：「真正的 Gimlet 是一半琴酒、一半 Rose's 萊姆汁，別無他物。」現代配方大多沒那麼甜、琴酒比例更高；本頁採用新鮮萊姆汁加糖漿的做法。",
+    "storySource": "https://en.wikipedia.org/wiki/Gimlet_(cocktail)",
     "flavorProfile": {
       "primaryFlavors": [
         "lime",
@@ -3186,7 +3113,8 @@
       "advanced"
     ],
     "iba": false,
-    "story": "血與沙以 1922 年由 Rudolph Valentino 主演的鬥牛電影《Blood and Sand》命名，酒譜首次出現在 1930 年 Harry Craddock 的《The Savoy Cocktail Book》中。這杯酒長期以來備受爭議——許多調酒師認為蘇格蘭威士忌和柳橙汁的搭配很奇怪，甚至稱它為「不該成功但偏偏成功了」的酒。在雞尾酒復興運動中，調酒師們重新審視這杯酒，發現使用高品質的材料（尤其是新鮮現榨柳橙汁和好的櫻桃利口酒）時，四種看似不搭的材料確實能達到出人意料的和諧。",
+    "story": "名稱取自 Rudolph Valentino 於 1922 年主演的鬥牛電影《Blood and Sand》，酒譜最早見於 1930 年出版的《The Savoy Cocktail Book》。四種材料等量：蘇格蘭威士忌、甜香艾酒、Cherry Heering 櫻桃利口酒與柳橙汁（維基百科所列的配方使用血橙汁）。",
+    "storySource": "https://en.wikipedia.org/wiki/Blood_and_Sand_(cocktail)",
     "origin": "London, 1930",
     "flavorProfile": {
       "primaryFlavors": [
@@ -3413,8 +3341,9 @@
       "beginner"
     ],
     "iba": false,
-    "story": "哈維撞牆的故事帶有濃厚的 1970 年代加州文化色彩。據說有一位名叫 Harvey 的衝浪者在曼哈頓海灘的一場衝浪比賽中失利後，跑到當地酒吧猛灌加了 Galliano 的螺絲起子（Screwdriver），喝醉後不斷撞到牆壁，因此得名。但更可信的版本是，這杯酒其實是 Galliano 品牌在 1970 年代精心策劃的行銷活動，他們聘請了推銷員 George Bednar 在全美酒吧推廣這個配方，並製作了著名的「Harvey Wallbanger」卡通形象。無論如何，它成為了 1970 年代美國酒吧文化的標誌性飲品。",
-    "origin": "California, 1970s",
+    "story": "這杯酒一般認為出自康乃狄克州哈特福的調酒師 Donato「Duke」Antone 之手。1969 年，Galliano 的進口商 McKesson Imports 以它展開行銷活動，由行銷總監 George Bednar 主導，並請插畫家 Bill Young 繪製名為 Harvey Wallbanger 的衝浪手卡通形象；廣告一路延續到 1970 年代，這杯酒也在當時的美國大受歡迎。另有一說稱它是以洛杉磯 Sunset Strip 一家酒吧的衝浪手常客命名，但這個故事多半被認為是杜撰的。",
+    "storySource": "https://en.wikipedia.org/wiki/Harvey_Wallbanger",
+    "origin": "USA, late 1960s",
     "flavorProfile": {
       "primaryFlavors": [
         "orange",
@@ -3519,85 +3448,6 @@
     "ibaUrl": "https://iba-world.com/iba-cocktail/porn-star-martini/"
   },
   {
-    "id": "penicillin-okinawa",
-    "slug": "penicillin-okinawa",
-    "type": "classic",
-    "nameEn": "Penicillin (Okinawa Variation)",
-    "nameZh": "盤尼西林（沖繩變奏）",
-    "method": "shake",
-    "glassType": "rocks_glass",
-    "difficulty": 3,
-    "balanceScore": 93.0,
-    "grade": "A",
-    "description": "A Japanese twist on the modern classic. Nikka whisky, honey-ginger, lemon, and a Laphroaig float — East meets peat.",
-    "descriptionZh": "現代經典的日式變奏。Nikka 威士忌、蜂蜜薑汁、檸檬與 Laphroaig 漂浮——東方遇上泥煤。",
-    "ingredients": [
-      {
-        "slug": "nikka-coffey-grain",
-        "amount": 2.0,
-        "unit": "oz"
-      },
-      {
-        "slug": "honey-syrup",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "fresh-lemon-juice",
-        "amount": 0.75,
-        "unit": "oz"
-      },
-      {
-        "slug": "ginger-syrup",
-        "amount": 0.25,
-        "unit": "oz"
-      },
-      {
-        "slug": "laphroaig-scotch",
-        "amount": 0.25,
-        "unit": "oz"
-      }
-    ],
-    "steps": [
-      "在 Shaker 中加入足量冰塊。",
-      "量入日本威士忌 2 oz、蜂蜜糖漿 ¾ oz、檸檬汁 ¾ oz、薑汁糖漿 ¼ oz。",
-      "用力搖盪 12-15 秒至充分冷卻。",
-      "雙重過濾倒入放有大冰塊的 Rocks Glass。",
-      "用吧匙背面將 Laphroaig ¼ oz 輕輕漂浮在表面。",
-      "以糖漬薑片裝飾。"
-    ],
-    "garnish": "糖漬薑片（Candied Ginger）",
-    "tags": [
-      "modern-classic",
-      "shaken",
-      "whisky",
-      "advanced"
-    ],
-    "iba": false,
-    "story": "盤尼西林由紐約 Milk & Honey 的 Sam Ross 在 2005 年創作，被譽為二十一世紀最偉大的新經典雞尾酒。原版使用調和蘇格蘭威士忌搭配 Islay 單一麥芽漂浮。這個沖繩變奏版本以日本威士忌（如 Nikka Coffey Grain）取代調和蘇格蘭，其柔順細膩的質地與蜂蜜薑汁的搭配帶來了更優雅的東方風韻，同時保留 Laphroaig 的泥煤煙燻漂浮作為點睛之筆。名為「沖繩」是致敬日本威士忌產業將蘇格蘭傳統與東方美學融合的精神，如同這杯酒本身——東方的柔與西方的烈，在杯中找到了完美的平衡。",
-    "origin": "New York, 2005 (variation)",
-    "flavorProfile": {
-      "primaryFlavors": [
-        "honey",
-        "ginger",
-        "peat smoke"
-      ],
-      "acid": 0.6,
-      "sweet": 0.45,
-      "bitter": 0.15,
-      "punch": 0.7,
-      "description": "蜂蜜的溫潤甜度與薑的辛辣暖意交融，日本威士忌的柔順細膩在中段展開，Laphroaig 漂浮的泥煤煙燻在表面如狼煙般升起，每一口都先感受煙燻再進入甜蜜。"
-    },
-    "glassImage": "🥃",
-    "tips": "Laphroaig 的漂浮是這杯酒的靈魂——它的泥煤煙燻香氣在你舉杯時直衝鼻腔，為整體風味增添了煙燻維度。薑汁糖漿可以自製（鮮薑汁與糖 1:1 混合），比市售的風味更鮮明。日本威士忌的選擇要柔順細膩，讓它與蜂蜜薑汁自然融合，不要選太強勢的。",
-    "pairings": [
-      "薑汁燒豬肉",
-      "味噌烤鱈魚",
-      "蜂蜜柚子蛋糕",
-      "煙燻鰻魚壽司"
-    ]
-  },
-  {
     "id": "negroni-sbagliato",
     "slug": "negroni-sbagliato",
     "type": "classic",
@@ -3644,8 +3494,9 @@
       "beginner"
     ],
     "iba": false,
-    "story": "Negroni Sbagliato（義大利語「sbagliato」意為「錯誤的」）誕生於 1972 年米蘭的 Bar Basso，調酒師 Mirko Stocchetto 在忙碌中不小心拿了一瓶氣泡酒而非琴酒——這個美麗的錯誤創造了一杯全新的經典。Bar Basso 至今仍以超大號的 Negroni Sbagliato 聞名於世。2022 年，演員 Emma D'Arcy 在一段採訪中被問到最喜歡的飲品時回答「Negroni Sbagliato... with prosecco in it」，這段影片在 TikTok 上爆紅，讓這杯酒在全球的搜索量暴增 7,400%，成為當年最具病毒傳播力的雞尾酒時刻。",
-    "origin": "Milan, 1972",
+    "story": "Sbagliato 在義大利語中是「弄錯了」的意思。根據 Gambero Rosso 的報導，這杯酒由米蘭 Bar Basso 的調酒師 Mirko Stocchetto 發明，源自一次失誤：尼格羅尼裡的琴酒被換成了氣泡酒。報導記載的年份是 1968 年，其他資料則常寫作 1972 年。Stocchetto 習慣用大號酒杯盛裝，十分引人注目。",
+    "storySource": "https://www.gamberorossointernational.com/news/rip-mirko-stocchetto-the-barman-responsible-for-the-negroni-sbagliato",
+    "origin": "Milan (Bar Basso), 1968 or 1972",
     "flavorProfile": {
       "primaryFlavors": [
         "bitter orange",

@@ -72,7 +72,7 @@
       ],
       "garnish": "Lime wedge or cucumber slice",
       "tips": "Pouring the tonic slowly down the side of the glass is what preserves the carbonation — never stir it vigorously. Use the largest ice you can; big cubes melt slowly and won't over-dilute the drink.",
-      "story": "The Gin & Tonic dates to nineteenth-century British India, where officers mixed their bitter anti-malarial quinine with gin to make it palatable. A thoroughly practical combination that accidentally produced the most popular long drink in history, spreading from colonial bars to the whole world.",
+      "story": "The gin and tonic began with British military officers stationed in nineteenth-century British India. In the eighteenth century the Scottish doctor George Cleghorn had studied how quinine, a traditional cure for malaria, could also prevent the disease; the officers took to adding sugar and gin to their quinine tonic water to make the medicine more palatable, and the cocktail was born. Ratios vary, with most recipes calling for between 1:1 and 1:3, and it is usually garnished with a slice or wedge of lime.",
       "pairings": [
         "Salt and pepper chicken",
         "Fish and chips",
@@ -132,7 +132,7 @@
       ],
       "garnish": "Flamed orange peel",
       "tips": "To flame the peel, warm the skin side with a lighter first, then squeeze so the oils burst through the flame and caramelise over the drink. Choose a mezcal with moderate smoke so it doesn't bury everything else.",
-      "story": "The Mezcal Negroni came out of the craft cocktail revival of the 2000s. As mezcal rose from a traditional Oaxacan spirit to a bartender's favourite, dropping it into the Negroni's equal-parts formula was a natural experiment — and the smoke turned out to have remarkable chemistry with Campari's bitter orange.",
+      "story": "Nobody remembers who mixed the first mezcal Negroni. Punch put the question to several bartenders: Phil Ward of Death & Co. stakes no claim to it, while Joaquín Simó remembers drinking one in Death & Co.'s early days. By 2009 it had become a recipe every bartender knew. Simó sees it as an organic evolution of the late 2000s, as the bitter Negroni and often-smoky mezcal grew popular at the same time — and the Negroni's equal-parts template made swapping mezcal for gin easy, and easy to copy from bar to bar.",
       "pairings": [
         "Smoked meat board",
         "Dark chocolate",
@@ -307,27 +307,6 @@
       ]
     }
   },
-  "corpse-reviver-2": {
-    "en": {
-      "steps": [
-        "Rinse a coupe with a little absinthe, swirl to coat and discard the excess.",
-        "Fill a shaker with plenty of ice.",
-        "Measure in ¾ oz each of gin, orange liqueur, lemon juice and dry vermouth.",
-        "Shake hard for 12 seconds until well chilled.",
-        "Double-strain into the absinthe-rinsed coupe.",
-        "Garnish with an orange twist."
-      ],
-      "garnish": "Orange twist",
-      "tips": "The absinthe rinse needs only a trace — an atomiser is the most precise way to do it. With four equal parts, the quality of every ingredient shows; a poor one has nowhere to hide. Serve immediately, as this drink is at its best ice cold.",
-      "story": "The Corpse Reviver #2 comes from Harry Craddock's 1930 Savoy Cocktail Book, written at London's Savoy Hotel. Craddock wryly warned that 'four of these taken in swift succession will unrevive the corpse again'. It belongs to the Corpse Reviver family of hangover cures, and its absinthe rinse — leaving a whisper of anise on the finish — is its signature. The twenty-first century cocktail revival restored it to the canon.",
-      "pairings": [
-        "English brunch board",
-        "Eggs Benedict with smoked salmon",
-        "Shaved Parmesan",
-        "Almond croissant"
-      ]
-    }
-  },
   "jungle-bird": {
     "en": {
       "steps": [
@@ -486,7 +465,7 @@
       ],
       "garnish": "Orange twist",
       "tips": "Fernet-Branca is ferociously assertive — ¼ oz is plenty, and more will ruin it. If you're unsure whether you like Fernet, taste a little neat first. The whole balance rests on the demerara syrup offsetting the bitterness, so that ratio is the thing to get right.",
-      "story": "The Toronto first appears in Robert Vermeire's 1922 Cocktails: How to Mix Them, named for the Canadian city and implying Canadian whisky. It languished in obscurity until the twenty-first century revival, when Fernet-Branca's popularity exploded among bartenders — particularly in San Francisco, where it became something of an industry handshake. It is essentially an Old Fashioned with Fernet standing in for some of the bitters, and that small measure adds startling complexity.",
+      "story": "The drink was first recorded as the Fernet Cocktail in Robert Vermeire's 1922 edition of Cocktails: How to Mix Them, made with cognac or rye whisky and an equal measure of Fernet-Branca. It is named after the Canadian city of Toronto. Today's version uses rye whisky as the base with only a small measure of Fernet-Branca, balanced with sugar or simple syrup and Angostura bitters, and garnished with an orange slice or twist.",
       "pairings": [
         "Dark chocolate mint truffles",
         "Smoked meat board",
@@ -712,7 +691,7 @@
       ],
       "garnish": "Lime wheel",
       "tips": "With only three ingredients, each one has to be good. The lime must be freshly squeezed — juice more than four hours old loses noticeably. There are two camps on proportions: traditionalists use Rose's lime cordial (already sweetened), moderns use fresh lime plus syrup. Try both and pick your side.",
-      "story": "The Gimlet's origins lie in the Royal Navy's fight against scurvy. In the late nineteenth century, Surgeon Rear-Admiral Sir Thomas Gimlette is said to have encouraged sailors to mix their gin ration with Rose's lime juice to get enough vitamin C. Raymond Chandler wrote in The Long Goodbye (1953) that 'a real gimlet is half gin and half Rose's Lime Juice and nothing else'. The modern fresh-lime version turned a sweet nostalgia drink into a crisp and elegant classic.",
+      "story": "There are several explanations for the name. The most obvious is the gimlet, a tool for boring small holes; another holds that the Royal Navy surgeon Sir Thomas Gimlette introduced the drink to get his messmates to take lime juice against scurvy, though neither his obituaries nor Who Was Who mention it. The 1930 Savoy Cocktail Book makes it with half gin and half lime cordial, and Raymond Chandler's 1953 novel The Long Goodbye says \"a real gimlet is half gin and half Rose's lime juice and nothing else.\" Modern recipes are usually less sweet, with more gin; this page uses fresh lime juice and simple syrup.",
       "pairings": [
         "Chilled prawns",
         "Vietnamese summer rolls",
@@ -878,7 +857,7 @@
       ],
       "garnish": "Orange twist",
       "tips": "The orange juice must be freshly squeezed — made with carton juice this is simply a different, worse drink. Cherry Heering is preferable to maraschino for a fuller flavour. A blended Scotch is fine; heavy peat is not wanted here.",
-      "story": "Blood & Sand is named for the 1922 bullfighting film starring Rudolph Valentino, and first appears in Harry Craddock's 1930 Savoy Cocktail Book. It has long divided opinion — many bartenders find Scotch and orange juice an odd pairing and call it the drink that shouldn't work but does. The revival prompted a fresh look, and with good ingredients, especially fresh orange and a proper cherry liqueur, the four unlikely parts do reach a surprising harmony.",
+      "story": "It was named after Rudolph Valentino's 1922 bullfighter film Blood and Sand, and the recipe first appeared in the 1930 Savoy Cocktail Book. It uses equal parts of Scotch whisky, sweet vermouth, Cherry Heering and orange juice (the recipe on Wikipedia uses blood orange juice).",
       "pairings": [
         "Spanish jamón",
         "Roasted pepper tapas",
@@ -941,7 +920,7 @@
       ],
       "garnish": "Orange slice",
       "tips": "The Galliano must float rather than be stirred in — its vanilla and anise register best at the surface, right under your nose. Fresh orange juice is far better than carton. This is really an upgraded Screwdriver, and that half ounce of Galliano is precisely what makes it interesting.",
-      "story": "The Harvey Wallbanger comes wrapped in 1970s California. The story goes that a surfer named Harvey, having lost a contest at Manhattan Beach, drowned his sorrows in Galliano-laced Screwdrivers and kept walking into walls on the way out. The likelier version is that it was a carefully engineered Galliano marketing campaign: the brand hired salesman George Bednar to push the recipe across American bars, complete with a cartoon Harvey. Either way it became an emblem of 1970s American bar culture.",
+      "story": "The cocktail is credited to Donato \"Duke\" Antone, a mixologist from Hartford, Connecticut. In 1969 McKesson Imports, the importer of Galliano, built a marketing campaign around it, led by marketing director George Bednar, with a cartoon surfer named Harvey Wallbanger drawn by illustrator Bill Young; the ads ran into the 1970s, when the drink was very popular in the United States. Another story says it was named after a surfer who frequented a bar on the Sunset Strip in Los Angeles, but that account is generally considered a fabrication.",
       "pairings": [
         "French toast with orange sauce",
         "Panna cotta",
@@ -971,27 +950,6 @@
       ]
     }
   },
-  "penicillin-okinawa": {
-    "en": {
-      "steps": [
-        "Fill a shaker with plenty of ice.",
-        "Measure in 2 oz Japanese whisky, ¾ oz honey syrup, ¾ oz lemon juice and ¼ oz ginger syrup.",
-        "Shake hard for 12–15 seconds until well chilled.",
-        "Double-strain over a large ice cube in a rocks glass.",
-        "Float ¼ oz Laphroaig over the back of a bar spoon.",
-        "Garnish with candied ginger."
-      ],
-      "garnish": "Candied ginger",
-      "tips": "The Laphroaig float is the soul of the drink — the peat smoke hits your nose as you lift the glass and adds a whole dimension. Homemade ginger syrup (fresh juice and sugar, 1:1) is sharper than shop-bought. Choose a soft, refined Japanese whisky so it blends with the honey and ginger rather than fighting them.",
-      "story": "The Penicillin was created by Sam Ross at Milk & Honey in New York in 2005 and is widely regarded as the greatest new classic of the twenty-first century. The original uses blended Scotch with an Islay float. This Okinawa variation swaps in a Japanese whisky such as Nikka Coffey Grain, whose gentler texture gives the honey and ginger a more elegant, eastern character while keeping the Laphroaig float as the finishing stroke. The name honours the way Japanese whisky married Scottish tradition to eastern aesthetics — much as this drink balances eastern softness against western fire.",
-      "pairings": [
-        "Ginger pork",
-        "Miso-glazed cod",
-        "Honey yuzu cake",
-        "Smoked eel sushi"
-      ]
-    }
-  },
   "negroni-sbagliato": {
     "en": {
       "steps": [
@@ -1005,7 +963,7 @@
       ],
       "garnish": "Orange slice",
       "tips": "Add the Prosecco last and handle it gently to keep the bubbles alive. Don't over-stir — one or two soft lifts is enough. It is much lower in alcohol than a standard Negroni, which makes it an ideal aperitivo. Use a good brut Prosecco; anything sweet loses the bitter-sweet balance.",
-      "story": "The Negroni Sbagliato — Italian for 'mistaken Negroni' — was born at Bar Basso in Milan in 1972, when bartender Mirko Stocchetto reached for a bottle of sparkling wine instead of gin in the rush. The happy accident produced a new classic, and Bar Basso is still known for its oversized version. In 2022 the actor Emma D'Arcy answered an interview question about their favourite drink with 'Negroni Sbagliato… with prosecco in it'; the clip went viral on TikTok and searches for the drink rose by 7,400%, making it the most contagious cocktail moment of the year.",
+      "story": "Sbagliato means \"mistaken\" in Italian. According to Gambero Rosso, the drink was invented by bartender Mirko Stocchetto at Bar Basso in Milan, and it began as a mistake: sparkling wine took the place of the Negroni's gin. The report dates it to 1968, though many other sources give 1972. Stocchetto served it in large glasses that drew people's attention.",
       "pairings": [
         "Italian aperitivo snacks",
         "Parma ham with melon",

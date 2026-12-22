@@ -22,7 +22,7 @@
 ![License](https://img.shields.io/badge/License-MIT-F5A623?style=flat)
 ![Pages](https://img.shields.io/badge/Pages-60+-purple)
 ![A11y](https://img.shields.io/badge/axe--core-0_violations-2ECC71)
-![Recipes](https://img.shields.io/badge/Recipes-114-orange)
+![Recipes](https://img.shields.io/badge/Recipes-112-orange)
 
 </div>
 
@@ -54,14 +54,14 @@
 
 ## 🎯 功能總覽
 
-MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析引擎**與**互動式學習系統**，涵蓋 **50+ 頁面**、**114 道經典配方**、**207 種原料**，提供從入門到進階的完整調酒體驗。
+MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析引擎**與**互動式學習系統**，涵蓋 **50+ 頁面**、**112 道經典配方**、**207 種原料**，提供從入門到進階的完整調酒體驗。
 
 ### 🧪 核心功能
 
 | 功能 | 說明 |
 |------|------|
 | **智慧風味引擎** | 15 維風味向量 + Sigmoid 平衡模型，AI 生成創意配方 |
-| **配方庫** | 114 道經典配方（含 IBA 官方酒譜與出處），支援進階篩選、風味評分、替代原料建議 |
+| **配方庫** | 112 道經典配方（含 IBA 官方酒譜與出處），支援進階篩選、風味評分、替代原料建議 |
 | **配方比較器** | Radar Chart 多配方視覺化對比 |
 | **批量計算器** | 派對規模批量配方換算 |
 | **隨機配方** | 命運轉盤式隨機推薦 |
@@ -166,7 +166,7 @@ MixMaster 是一個全端調酒知識與創作平台，結合 **AI 風味分析�
 │   NumPy · Pydantic · SQLAlchemy              │
 ├─────────────────────────────────────────────┤
 │                   Data                        │
-│  Static JSON (114 recipes · 207 ingredients)  │
+│  Static JSON (112 recipes · 207 ingredients)  │
 │   Knowledge Bases (spirits · wine)            │
 │   PostgreSQL 16 (Phase 2)                     │
 └─────────────────────────────────────────────┘
@@ -220,7 +220,7 @@ Mix_Master/
 │   │   ├── flavor_wheel.py       # 15 維風味向量引擎
 │   │   └── name_generator.py     # 雙語配方命名器
 │   ├── data/                 # 靜態資料
-│   │   ├── classic_recipes.json  # 114 經典配方
+│   │   ├── classic_recipes.json  # 112 經典配方
 │   │   ├── ingredients.json      # 207 原料資料庫
 │   │   ├── prep_recipes.json     # 18 備料配方
 │   │   ├── flavor_wheel.json     # 風味輪定義
@@ -412,7 +412,7 @@ npx next dev -H 0.0.0.0 -p 6880
 
 | 資料集 | 數量 | 說明 |
 |--------|------|------|
-| 經典配方 | 114 | 完整配方含步驟、風味評分、杯具、裝飾；出處見 [資料來源](docs/DATA_SOURCES.md) |
+| 經典配方 | 112 | 完整配方含步驟、風味評分、杯具、裝飾；出處見 [資料來源](docs/DATA_SOURCES.md) |
 | 原料資料庫 | 207 | 11 類別：基酒、利口酒、果汁、糖漿、苦精、Mixer… |
 | 備料配方 | 18 | 自製糖漿、苦精、浸漬液 |
 | 風味維度 | 15 | citrus, tropical, berry, stone_fruit, herbal, floral, spicy, earthy, smoky, nutty, vanilla, caramel, bitter, umami, oak |
@@ -552,7 +552,7 @@ MixMaster 是完整的 Progressive Web App：
 |------|------|------|
 | `/` | 首頁 | 動態 Hero、粒子背景、每日之選、季節推薦 |
 | `/engine` | 風味引擎 | AI 配方生成器 |
-| `/recipes` | 配方庫 | 114 道配方、進階篩選 |
+| `/recipes` | 配方庫 | 112 道配方、進階篩選 |
 | `/recipes/[slug]` | 配方詳情 | 風味評分、替代原料、食物搭配 |
 | `/prep` | 備料工坊 | 糖漿、苦精、浸漬液 |
 | `/prep/[slug]` | 備料詳情 | 步驟教學 |
@@ -788,7 +788,7 @@ JWT，效期 7 天。登入失敗時不區分「帳號不存在」與「密碼�
 
 | 形態 | 平台 | 網址 | 功能 | 現況 |
 |---|---|---|---|---|
-| 公開展示版 | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 114 道配方、學院、搜尋、各項計算器 | ✅ 已上線 |
+| 公開展示版 | GitHub Pages | <https://sid-en.github.io/Mix_Master_Sid/> | 112 道配方、學院、搜尋、各項計算器 | ✅ 已上線 |
 | 完整版 | Vercel + Render + Neon | — | 全部（含帳號與同步） | ⬜ 設定已備妥，待上線 |
 
 展示版為靜態站台，帳號、同步、分享、社群與智慧配方引擎需要後端，
