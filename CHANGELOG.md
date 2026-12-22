@@ -26,6 +26,31 @@
 
 ---
 
+## [2.10.1] — 2026-12-22
+
+移除兩道有問題的配方，並替 7 道原有配方補上查證過的典故出處。配方由 114 道變為 112 道。
+
+### 移除
+
+- **`corpse-reviver-2`**：與 Corpse Reviver No.2（`corpse-reviver-no2`）重複，
+  且把配方中的 Lillet 誤寫成不甜香艾酒。保留正確的版本。
+- **沖繩版 Penicillin（`penicillin-okinawa`）**：查不到任何出處。
+
+### 修正
+
+- **7 道配方的典故沒有出處，部分內容與資料不符**。琴湯尼、梅斯卡爾尼格羅尼、
+  Toronto、Gimlet、Blood and Sand、Harvey Wallbanger 與 Negroni Sbagliato
+  依 Wikipedia、Punch 與 Gambero Rosso 改寫並附上來源，中英文同步更新：
+  - Harvey Wallbanger 原本的曼哈頓海灘衝浪手故事與資料不符，改為
+    Donato「Duke」Antone 與 1969 年 Galliano 進口商的行銷活動。
+  - Toronto 最早是以「Fernet Cocktail」之名記載，基酒為裸麥威士忌。
+  - Gimlet 與 Gimlette 爵士的關聯只是其中一種說法，且查無佐證。
+  - Negroni Sbagliato 的年份有 1968 與 1972 兩種記載。
+  - 刪去查不到依據的描述，例如搜尋量暴增 7,400%、「史上最受歡迎的長飲」。
+- 發源地欄位隨之訂正；Gimlet 查不到可靠的發源地，改為留空。
+
+---
+
 ## [2.10.0] — 2026-12-21
 
 配方由 51 道增為 114 道，原料由 121 種增為 207 種；新增內容都附上出處。
